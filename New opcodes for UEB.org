@@ -1,0 +1,201 @@
+
+* New/Changed opcodes
+emph = {caps, ital, bold, under, script, trans1, trans2, trans3, trans4, trans5}
+
+- firstword{{emph}}
+- lastwordbefore{{emph}}
+- lastwordafter{{emph}}
+- len{{emph}}phrase
+- firstletter{{emph}}
+- lastletter{{emph}}
+- singleletter{{emph}}
+- {{emph}}word
+- {{emph}}wordstop
+
+** nocontractsign [dots]
+This sign is set when Liblouis comes across a contraction (set with the 
+contraction opcode) that is "standing alone" (section 2.6, page 15).
+
+The nocontractsign is the grade 1 mode indicator. It replaces the
+letsign and nolet{{emph}} opcodes, which still remain.
+
+** seqdelimiter [chars]
+Sets a character attribute on all the listed characters such that they will 
+designate a valid beginning and ending to a letter sequence used to determine 
+when a letter sequence is "standing alone".  Spaces do not need to be listed as 
+they are automatically delimiters.  For example, in UEB (section 2.6.1 page 
+15), any hyphen or dash count as delimiters.  This opcode can be used several 
+times, but the characters must have already been defined.
+
+** seqbeforechars [chars]
+Sets a character attribute on all listed characters such that they may appear 
+between a beginning sequence delimiter and the letter sequence itself.  For 
+example, in UEB (2.6.2, page 15), opening parenthesis and opening quotations 
+and such are allowed.  This opcode can be used several times, but the 
+characters must have already been defined.
+
+** seqafterchars [chars]
+Same as seqbeforechars except the characters can be between an ending sequence 
+delimiter and the letter sequence itself.  For example, in UEB (2.6.3, page 
+16), closing parenthesis and closing quotations and such are allowed.
+
+** seqafterpattern [string]
+Specifies that a specific string of characters can be between an ending 
+sequence delimiter and the letter sequence itself.  For example, in UEB 
+(section 2.6.4, page 18), the 'd, 's, 'll, 've, etc. can be after a letter 
+sequence provided the overall sequence is "standing alone".  This opcode is 
+used multiple times, once per pattern.
+
+** numericnocontchars [chars]
+Sets a character attribute on all the listed characters such that they will 
+have the nocontractsign set when numeric mode ends.  This is used for instances 
+when a letter a-j follows a digit, it must have the nocontractsign sign set 
+(section 6.5.2, page 62).
+
+** *modechars
+I was thinking about an opcode to specify which characters do not reset a word.
+Currently, everything that isn't a letter will break a word. As far as I can
+tell this is handled in a single function resolveEmphasisResets() that is
+called only for caps. Thus, the behavior for emphasis is slightly different.
+
+As an example, the word E.T.A. should have one capsign in front of it because
+the period doesn't cancel caps. This doesn't work currently, however it does
+work for emphasis, presumably because word_reset isn't handled the same way.
+
+* Deprecated opcodes
+
+- capsign
+- begcaps
+- lenbegcaps
+- endcaps
+
+I mapped begcaps/endcaps to capsword/capswordstop.
+
+* Behavior
+
+If a single character is marked, the singleletter{{emph}} symbol in inserted.
+
+If len{{emph}}phrase is not set or 0, or the number of consecutive
+words marked is less than len{{emph}}phrase, then all words are marked
+with the {{emph}}word symbol if it is defined. The {{emph}}word symbol
+does not have to start at a beginning of the first word. If the last
+word is not completely marked, the {{emph}}wordstop symbol is inserted
+where the markings stop if it is defined. If the first word has only
+the last character marked, or the last word has only the first
+character marked, then the singleletter{{emph}} symbol is inserted
+instead.
+
+If the number of consecutive words marked is greater or equal to
+len{{emph}}phrase, then the passage is marked. If firstword{{emph}} is
+not defined, then the firstletter{{emph}} and lastletter{{emph}}
+symbols are inserted accordingly. If firstword{{emph}} is defined,
+then the firstword{{emph}}, lastwordbefore{{emph}} or
+lastwordafter{{emph}} symbols are inserted. firstword{{emph}} is
+inserted at the beginning of the first word and lastwordbefore{{emph}}
+is inserted before the last word, or lastwordafter{{emph}} is inserted
+after the last word. You should not define both lastwordbefore{{emph}}
+and lastwordafter{{emph}}.
+
+Note that any situation that is not covered above will default to the 
+firstletter{{emph}} and lastletter{{emph}} being used if they are defined.
+
+Words and characters are determined by characters defined as letters.  If the 
+emphasis markings do not start at the beginning of a word it is shifted to the 
+beginning of the first word.  If the emphasis markings do not end at a word 
+end, it is shifted to the end of the last word.
+
+Characters marked as capital are merged with other characters marked as 
+capitals if the characters between them are defined as spaces.  The other 
+attributes do not do this.
+
+---
+
+In order to better transcribe what the standard expects the behavior has been 
+changed.  The previous description of behavior is no longer valid.  Also 
+first/last word before/after is not implemented but will be soon.
+
+A passage_break and word_reset have been added to the typeforms to give the 
+user better control over how LibLouis transcribes.  The passage_break will 
+cause a passage to restart at that point.  A word_reset causes a character to 
+be treated like a hyphen or apostrophe, although LibLouis does not require them 
+for hyphens, apostrophes, etc.
+
+* Changes
+
+** Fixed the behavior of emphasis opcodes
+** Extended the set of opcodes to cover more use cases
+** Handle capitalization like other emphasis
+** Handle script indication like other emphasis
+** Added 5 other typeform indications (correspond to 5 transcriber-defined indicators in UEB)
+X = {ital, bold, under, caps, script, trans1, trans2, trans3, trans4, trans5}
+
+- firstword{{emph}}
+- lastwordbefore{{emph}}
+- lastwordafter{{emph}}
+- len{{emph}}phrase
+- firstletter{{emph}}
+- lastletter{{emph}}
+- singleletter{{emph}}
+- {{emph}}word
+- {{emph}}wordstop
+
+** Introduced the typeform bits ~passage_break~ and ~word_reset~
+
+Introduced the typeform bits ~passage_break~ and ~word_reset~ to give
+the user more control.
+
+** numeric mode
+Added the opcode numericmodechars for indicating that a character does
+not terminate the numeric mode.
+
+** letsign
+Added various opcodes as a replacement for letsign.
+
+- nocontractsign
+- seqdelimiter
+- seqbeforechars
+- seqafterchars
+- seqafterpattern
+- numericnocontchars
+
+** Changed input-output mapping for end indicators.
+** Deprecated some opcodes.
+
+capsign
+begcaps
+lenbegcaps
+endcaps
+
+** Handling of grade 1
+In order to fix numeric mode on Liblouis, I had to deal with how
+Liblouis handles grade 1 mode.
+
+* Backtranslation
+
+The opcodes begcaps and endcaps do not behave consistently between
+forward and backward translation if punctuation characters like - are
+involved.
+
+With ~en-us-g2.ctb~, you could try the combination USB-cable (yes, I
+know it is not spelled like that in English, but pick a better example
+yourself).
+
+USB-cable translates to ,,usb-ca# which then back-translates to
+USB-CABLE (all caps)
+
+Besides, in many languages we don't have a specific endcaps marker
+other than letsign or the presence of a punctuation character.
+
+I would suggest the following:
+
+1. Behavior should be consistent for begcaps between forward and backward
+translation.
+
+2. A new opcode called "autoendcaps characters". When this opcode is used,
+the characters following autoendcaps imply the end of a sequence of capital
+letters without the need for any further marker. It tells the translator to
+use a new begcaps sign if another sequence of capital letters follows. It
+also tells the back-translator to end the sequence of capital letters when
+one of the characters after autoendcaps is encountered.
+
+Best regards bue
