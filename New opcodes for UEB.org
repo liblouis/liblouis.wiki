@@ -1,5 +1,6 @@
 
 * New/Changed opcodes
+** Emphasis opcodes
 emph = {caps, ital, bold, under, script, trans1, trans2, trans3, trans4, trans5}
 
 - firstword{{emph}}
@@ -52,7 +53,7 @@ have the nocontractsign set when numeric mode ends.  This is used for instances
 when a letter a-j follows a digit, it must have the nocontractsign sign set 
 (section 6.5.2, page 62).
 
-** *modechars
+** {{emph}}modechars
 I was thinking about an opcode to specify which characters do not reset a word.
 Currently, everything that isn't a letter will break a word. As far as I can
 tell this is handled in a single function resolveEmphasisResets() that is
@@ -61,6 +62,7 @@ called only for caps. Thus, the behavior for emphasis is slightly different.
 As an example, the word E.T.A. should have one capsign in front of it because
 the period doesn't cancel caps. This doesn't work currently, however it does
 work for emphasis, presumably because word_reset isn't handled the same way.
+
 
 * Deprecated opcodes
 
@@ -188,14 +190,12 @@ other than letsign or the presence of a punctuation character.
 
 I would suggest the following:
 
-1. Behavior should be consistent for begcaps between forward and backward
-translation.
-
-2. A new opcode called "autoendcaps characters". When this opcode is used,
-the characters following autoendcaps imply the end of a sequence of capital
-letters without the need for any further marker. It tells the translator to
-use a new begcaps sign if another sequence of capital letters follows. It
-also tells the back-translator to end the sequence of capital letters when
-one of the characters after autoendcaps is encountered.
-
-Best regards bue
+1. Behavior should be consistent for begcaps between forward and
+   backward translation.
+2. A new opcode called "autoendcaps characters". When this opcode is
+   used, the characters following autoendcaps imply the end of a
+   sequence of capital letters without the need for any further
+   marker. It tells the translator to use a new begcaps sign if
+   another sequence of capital letters follows. It also tells the
+   back-translator to end the sequence of capital letters when one of
+   the characters after autoendcaps is encountered.
