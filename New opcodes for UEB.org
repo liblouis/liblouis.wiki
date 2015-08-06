@@ -1,3 +1,8 @@
+- [[#new/changed-opcodes][New/Changed opcodes]]
+- [[#deprecated-opcodes][Deprecated opcodes]]
+- [[#behavior][Behavior]]
+- [[#Changes][Changes]]
+- [[#backtranslation][Backtranslation]]
 
 * New/Changed opcodes
 ** Emphasis opcodes
@@ -62,7 +67,6 @@ called only for caps. Thus, the behavior for emphasis is slightly different.
 As an example, the word E.T.A. should have one capsign in front of it because
 the period doesn't cancel caps. This doesn't work currently, however it does
 work for emphasis, presumably because word_reset isn't handled the same way.
-
 
 * Deprecated opcodes
 
