@@ -1,11 +1,5 @@
-- [[#newchanged-opcodes][New/Changed opcodes]]
-- [[#deprecated-opcodes][Deprecated opcodes]]
-- [[#behavior][Behavior]]
-- [[#Changes][Changes]]
-- [[#backtranslation][Backtranslation]]
-
-* New/Changed opcodes
-** Emphasis opcodes
+* Capital/emphasis indicators
+** New/changed opcodes
 emph = {caps, ital, bold, under, script, trans1, trans2, trans3, trans4, trans5}
 
 - firstword{{emph}}
@@ -18,67 +12,9 @@ emph = {caps, ital, bold, under, script, trans1, trans2, trans3, trans4, trans5}
 - {{emph}}word
 - {{emph}}wordstop
 
-** nocontractsign [dots]
-This sign is set when Liblouis comes across a contraction (set with the 
-contraction opcode) that is "standing alone" (section 2.6, page 15).
-
-The nocontractsign is the grade 1 mode indicator. It replaces the
-letsign and nolet{{emph}} opcodes, which still remain.
-
-** seqdelimiter [chars]
-Sets a character attribute on all the listed characters such that they will 
-designate a valid beginning and ending to a letter sequence used to determine 
-when a letter sequence is "standing alone".  Spaces do not need to be listed as 
-they are automatically delimiters.  For example, in UEB (section 2.6.1 page 
-15), any hyphen or dash count as delimiters.  This opcode can be used several 
-times, but the characters must have already been defined.
-
-** seqbeforechars [chars]
-Sets a character attribute on all listed characters such that they may appear 
-between a beginning sequence delimiter and the letter sequence itself.  For 
-example, in UEB (2.6.2, page 15), opening parenthesis and opening quotations 
-and such are allowed.  This opcode can be used several times, but the 
-characters must have already been defined.
-
-** seqafterchars [chars]
-Same as seqbeforechars except the characters can be between an ending sequence 
-delimiter and the letter sequence itself.  For example, in UEB (2.6.3, page 
-16), closing parenthesis and closing quotations and such are allowed.
-
-** seqafterpattern [string]
-Specifies that a specific string of characters can be between an ending 
-sequence delimiter and the letter sequence itself.  For example, in UEB 
-(section 2.6.4, page 18), the 'd, 's, 'll, 've, etc. can be after a letter 
-sequence provided the overall sequence is "standing alone".  This opcode is 
-used multiple times, once per pattern.
-
-** numericnocontchars [chars]
-Sets a character attribute on all the listed characters such that they will 
-have the nocontractsign set when numeric mode ends.  This is used for instances 
-when a letter a-j follows a digit, it must have the nocontractsign sign set 
-(section 6.5.2, page 62).
-
-** {{emph}}modechars
-I was thinking about an opcode to specify which characters do not reset a word.
-Currently, everything that isn't a letter will break a word. As far as I can
-tell this is handled in a single function resolveEmphasisResets() that is
-called only for caps. Thus, the behavior for emphasis is slightly different.
-
-As an example, the word E.T.A. should have one capsign in front of it because
-the period doesn't cancel caps. This doesn't work currently, however it does
-work for emphasis, presumably because word_reset isn't handled the same way.
-
-* Deprecated opcodes
-
-- capsign
-- begcaps
-- lenbegcaps
-- endcaps
-
-I mapped begcaps/endcaps to capsword/capswordstop.
-
-* Behavior
-
+*** Behavior
+Mike (Feb 2):
+#+BEGIN_QUOTE
 If a single character is marked, the singleletter{{emph}} symbol in inserted.
 
 If len{{emph}}phrase is not set or 0, or the number of consecutive
@@ -113,9 +49,10 @@ end, it is shifted to the end of the last word.
 Characters marked as capital are merged with other characters marked as 
 capitals if the characters between them are defined as spaces.  The other 
 attributes do not do this.
+#+END_QUOTE
 
----
-
+Mike (Feb 11):
+#+BEGIN_QUOTE
 In order to better transcribe what the standard expects the behavior has been 
 changed.  The previous description of behavior is no longer valid.  Also 
 first/last word before/after is not implemented but will be soon.
@@ -125,59 +62,173 @@ user better control over how LibLouis transcribes.  The passage_break will
 cause a passage to restart at that point.  A word_reset causes a character to 
 be treated like a hyphen or apostrophe, although LibLouis does not require them 
 for hyphens, apostrophes, etc.
+#+END_QUOTE
 
-* Changes
+TODO: Explain in more detail how words are determined
+- difference between capitals vs. emphasis
+- difference between counting words vs. determining the start of "words" where
+  indicators must be inserted (e.g. MERRY-GO-ROUND MASSACRE)
+- difference between languages (e.g. UEB vs. Dutch)
 
-** Fixed the behavior of emphasis opcodes
-** Extended the set of opcodes to cover more use cases
-** Handle capitalization like other emphasis
-** Handle script indication like other emphasis
-** Added 5 other typeform indications (correspond to 5 transcriber-defined indicators in UEB)
-X = {ital, bold, under, caps, script, trans1, trans2, trans3, trans4, trans5}
+*** Note about the difference between capitals and emphasis
+Indication of capitals and indication of emphasis have a lot in common, and
+therefore it makes a lot of sense to solve both problems in a similar
+way. However there are important differences that we have to be aware of.
 
-- firstword{{emph}}
-- lastwordbefore{{emph}}
-- lastwordafter{{emph}}
-- len{{emph}}phrase
-- firstletter{{emph}}
-- lastletter{{emph}}
-- singleletter{{emph}}
-- {{emph}}word
-- {{emph}}wordstop
+- attributes used for the capitalization is inherent in the text and does not
+  need to be passed in as an argument
+- difference in how words are determined and which characters cancel
+  emphasis/capitalization
+- liblouis handles capitalization in reverse as well as forward translation
 
-** Introduced the typeform bits ~passage_break~ and ~word_reset~
+*** capsmodechars & emphmodechars
+Because how words are determined and which characters cancel
+emphasis/capitalization differs between languages, and between emphasis and
+capitalization, Davy has proposed these two new opcodes. The names were chosen
+because of the similarity with "numericmodechars", and because the name
+"nowordresetchars" that Mike suggested is not appropriate (TODO: explain
+why). The reason to not further split "emph" into {{emph}} is to keep things
+simple initially.
 
-Introduced the typeform bits ~passage_break~ and ~word_reset~ to give
-the user more control.
+Davy:
+#+BEGIN_QUOTE
+I was thinking about an opcode to specify which characters do not reset a word.
+Currently, everything that isn't a letter will break a word. As far as I can
+tell this is handled in a single function resolveEmphasisResets() that is
+called only for caps. Thus, the behavior for emphasis is slightly different.
 
-** numeric mode
-Added the opcode numericmodechars for indicating that a character does
-not terminate the numeric mode.
+As an example, the word E.T.A. should have one capsign in front of it because
+the period doesn't cancel caps. This doesn't work currently, however it does
+work for emphasis, presumably because word_reset isn't handled the same way.
+#+END_QUOTE
 
-** letsign
-Added various opcodes as a replacement for letsign.
+*** Idea of opcode unification
+See https://github.com/liblouis/liblouis/issues/99
 
-- nocontractsign
-- seqdelimiter
-- seqbeforechars
-- seqafterchars
-- seqafterpattern
-- numericnocontchars
+This change is quite independent of the exact workings of the opcodes, and could
+be done at the end when all other code is stable. As explained in the gh issue,
+it will have an impact on how applications are to use liblouis.
 
-** Changed input-output mapping for end indicators.
-** Deprecated some opcodes.
+** Deprecated opcodes
+- capsign
+- begcaps
+- lenbegcaps
+- endcaps
 
-capsign
-begcaps
-lenbegcaps
-endcaps
+Note that the meaning of firstword*, lastword*before, lastword*after,
+firstletter* and lastletter* has most likely changed, and it may not be easy to
+make them behave exactly as before. Also some of these opcodes may not have been
+implemented yet (which ones?). To avoid confusion Bert suggests to drop opcodes
+that are not needed.
 
-** Handling of grade 1
-In order to fix numeric mode on Liblouis, I had to deal with how
-Liblouis handles grade 1 mode.
+begcaps/endcaps is currently mapped to firstlettercaps/lastlettercaps, although
+Mike thinks they should be deprecated. Bert and Arend think these opcodes had
+catchy names and it would be shame to deprecate them if they can be easily
+mapped to new opcodes, even if that means they get a slighly different
+meaning. The same is true for capsign (could be mapped to singlelettercaps?).
+
+** Changes in API
+The typeform array has changed to an array of unsigned short. It now accepts the
+typeform bits "passage_break" and "word_reset" to give the user more control.
+
+* Number indicator
+** New opcodes
+*** numericmodechars
+
+Bert suggests to change the name to nummodechars because it's shorter.
+
+** Deprecated opcodes
+- decpoint?
+
+Can decpoint simply become an alias for numericmodechars, or is it more complex?
+
+* Grade 1 indicator
+In UEB, the grade 1 indicator sign has a second purpose, namely to cancel
+numeric mode when a letter a-j follows.
+
+Dutch braille has a similar sign called the "herstelteken" ("cancel sign") or
+"sleutelteken eerste betekenis" ("first meaning sign"), which has several
+purposes, one of them also being to cancel numeric mode when a letter a-j
+follows. (A second purpose is to cancel emphasis or capitalization.)
+
+Would it make sense to either rename "nocontractsign" to the more general
+"cancelsign", or else to split nocontractsign into "nocontractsign" +
+"nonumsign"? The reason for the latter is that there may be languages for which
+different signs are used for these two purposes. The definition of
+numericnocontchars would then become: "Sets a character attribute on all the
+listed characters such that they will have the nonumsign set when numeric mode
+ends."
+
+** New opcodes
+*** nocontractsign [dots]
+This sign is set when Liblouis comes across a contraction (set with the
+contraction opcode) that is "standing alone" (section 2.6, page 15).
+
+The nocontractsign is the grade 1 mode indicator. It replaces the letsign and
+nolet* opcodes, which still remain.
+
+Bert suggest to change the name to nocontsign because it's shorter and it is
+more in accordance with numericnocontchars.
+
+*** seqdelimiter [chars]
+Sets a character attribute on all the listed characters such that they will 
+designate a valid beginning and ending to a letter sequence used to determine 
+when a letter sequence is "standing alone".  Spaces do not need to be listed as 
+they are automatically delimiters.  For example, in UEB (section 2.6.1 page 
+15), any hyphen or dash count as delimiters.  This opcode can be used several 
+times, but the characters must have already been defined.
+
+*** seqbeforechars [chars]
+Sets a character attribute on all listed characters such that they may appear 
+between a beginning sequence delimiter and the letter sequence itself.  For 
+example, in UEB (2.6.2, page 15), opening parenthesis and opening quotations 
+and such are allowed.  This opcode can be used several times, but the 
+characters must have already been defined.
+
+*** seqafterchars [chars]
+Same as seqbeforechars except the characters can be between an ending sequence 
+delimiter and the letter sequence itself.  For example, in UEB (2.6.3, page 
+16), closing parenthesis and closing quotations and such are allowed.
+
+*** seqafterpattern [string]
+Specifies that a specific string of characters can be between an ending 
+sequence delimiter and the letter sequence itself.  For example, in UEB 
+(section 2.6.4, page 18), the 'd, 's, 'll, 've, etc. can be after a letter 
+sequence provided the overall sequence is "standing alone".  This opcode is 
+used multiple times, once per pattern.
+
+*** numericnocontchars [chars]
+Sets a character attribute on all the listed characters such that they will 
+have the nocontractsign set when numeric mode ends.  This is used for instances 
+when a letter a-j follows a digit, it must have the nocontractsign sign set 
+(section 6.5.2, page 62).
+
+Bert suggests to change the name to numnocontchars because it is shorter.
+
+*** Note about UEB specificness of seqdelimiter, seqbeforechars, seqafterchars and seqafterpattern
+The concept of "standing alone" is really specific to UEB. Bert suggests we add
+a prefix to UEB specific opcodes. "seqlimiter" could mean so many other things
+than what is meant here. By using opcodes such as "ueb-seqdelimiter" we can
+reserve generic names for generic features. The definition of nocontractsign
+could be changed so that "standing alone" is replaced by whatever the default
+behavior is when seqdelimiter, seqbeforechars, seqafterchars and seqafterpattern
+are not defined.
+
+** Deprecated opcodes
+- letsign, noletsign, noletsignbefore, noletsignafter?
+
+Mike says "nocontractsign replaces the letsign and nolet* opcodes, which still
+remain". If the original letsign is superseded by nocontractsign, letsign could
+become an alias for nocontractsign. However if nocontractsign does not
+completely cover letsign, a possibility is to limit the behavior of letsign to
+things that nocontractsign can not do.
 
 * Backtranslation
+This complete indicator redesign could be an opportunity to address the problem
+of backtranslation right from the start.
 
+Bue (Aug 1):
+#+BEGIN_QUOTE
 The opcodes begcaps and endcaps do not behave consistently between
 forward and backward translation if punctuation characters like - are
 involved.
@@ -203,3 +254,4 @@ I would suggest the following:
    another sequence of capital letters follows. It also tells the
    back-translator to end the sequence of capital letters when one of
    the characters after autoendcaps is encountered.
+#+END_QUOTE
