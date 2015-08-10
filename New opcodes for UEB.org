@@ -13,7 +13,7 @@ emph = {caps, ital, bold, under, script, trans1, trans2, trans3, trans4, trans5}
 - {{emph}}wordstop
 
 *** Behavior
-Mike (Feb 2):
+Mike (Feb 2 [[http://www.freelists.org/post/liblouis-liblouisxml/CapitalEmphasis-update][Capital/Emphasis update]]):
 #+BEGIN_QUOTE
 If a single character is marked, the singleletter{{emph}} symbol in inserted.
 
@@ -64,11 +64,17 @@ be treated like a hyphen or apostrophe, although LibLouis does not require them
 for hyphens, apostrophes, etc.
 #+END_QUOTE
 
+Davy had some doubts regarding the part saying "If the emphasis markings do not
+start at the beginning of a word…", whether this is expected behavior or not.
+
 TODO: Explain in more detail how words are determined
 - difference between capitals vs. emphasis
 - difference between counting words vs. determining the start of "words" where
-  indicators must be inserted (e.g. MERRY-GO-ROUND MASSACRE)
+  indicators must be inserted (see "MERRY-GO-ROUND MASSACRE" example)
 - difference between languages (e.g. UEB vs. Dutch)
+
+Davy fixed an issue in Mike's code regarding lencapsphrase (see the "CHECK 123
+123 123" example in [[http://www.freelists.org/post/liblouis-liblouisxml/UEB-patches-Summary-of-issues-with-examples][UEB patches: Summary of issues with examples]]).
 
 *** Note about the difference between capitals and emphasis
 Indication of capitals and indication of emphasis have a lot in common, and
@@ -86,11 +92,27 @@ Because how words are determined and which characters cancel
 emphasis/capitalization differs between languages, and between emphasis and
 capitalization, Davy has proposed these two new opcodes. The names were chosen
 because of the similarity with "numericmodechars", and because the name
-"nowordresetchars" that Mike suggested is not appropriate (TODO: explain
-why). The reason to not further split "emph" into {{emph}} is to keep things
+"nowordresetchars" (that Mike prefers) is not so great because it suggests a
+hard word_reset (set by the user) would be cancelled, while word_reset should
+still have ultimate priority. capsmodechars/emphmodechars are for specifying the
+default behavior for auto-detection, word_reset is for overriding the default
+behavior. The reason to not further split "emph" into {{emph}} is to keep things
 simple initially.
 
-Davy:
+capsmodechars and emphmodechars don't influence how words are counted, only
+where emphasis indicators are inserted in the middle of words.
+
+In order to support both UEB and Dutch, the default behavior of emphasis vs.
+capitals differs. The defaults can be overwritten with capsmodechars and
+emphmodechars. When defined, capsmodechars and emphmodechars behave the same
+way.
+
+The capsmodechars and emphmodechars opcodes need some more refinement in order
+to deal correctly with all the corner cases, see issue [[https://github.com/liblouis/liblouis/issues/116][#116]]. Davy gave up on
+emphmodechars and reverted what he had because it was too hard to introduce new
+functionality without breaking existing stuff.
+
+Davy (Jun 30 [[http://www.freelists.org/post/liblouis-liblouisxml/word-reset-as-opcode-was-RE-Re-Chat-between-APH-and-Nordic-Braille-in-DAISY-Pipeline-2-project][word_reset as opcode]]):
 #+BEGIN_QUOTE
 I was thinking about an opcode to specify which characters do not reset a word.
 Currently, everything that isn't a letter will break a word. As far as I can
@@ -116,16 +138,22 @@ it will have an impact on how applications are to use liblouis.
 - endcaps
 
 Note that the meaning of firstword*, lastword*before, lastword*after,
-firstletter* and lastletter* has most likely changed, and it may not be easy to
-make them behave exactly as before. Also some of these opcodes may not have been
-implemented yet (which ones?). To avoid confusion Bert suggests to drop opcodes
-that are not needed.
+firstletter* and lastletter* has most likely changed, and it may not be easy
+(probably impossible) to make them behave exactly as before. Also some of these
+opcodes may not have been implemented yet even (which ones?). To avoid confusion
+Bert suggests to drop opcodes that are not needed, and to point users to
+documentation that includes instructions for migrating to the new opcodes. We
+probably can't guarantee that these intructions will work in 100% of the cases,
+so we should also clearly advice users to cover your new tables with test data.
 
-begcaps/endcaps is currently mapped to firstlettercaps/lastlettercaps, although
-Mike thinks they should be deprecated. Bert and Arend think these opcodes had
-catchy names and it would be shame to deprecate them if they can be easily
-mapped to new opcodes, even if that means they get a slighly different
-meaning. The same is true for capsign (could be mapped to singlelettercaps?).
+Mike mapped begcaps/endcaps to firstlettercaps/lastlettercaps, although he
+thinks they should be deprecated. Bert and Arend think these opcodes had catchy
+names and it would be shame to deprecate them if they can be easily mapped to
+new opcodes, even if that means they get a slighly different meaning. The same
+is true for capsign (could be mapped to singlelettercaps?).
+
+Later Davy mapped begcaps/endcaps to capsword/capswordstop because this looks to
+be more akin to the old behavior.
 
 ** Changes in API
 The typeform array has changed to an array of unsigned short. It now accepts the
@@ -134,13 +162,33 @@ typeform bits "passage_break" and "word_reset" to give the user more control.
 * Number indicator
 ** New opcodes
 *** numericmodechars
-
 Bert suggests to change the name to nummodechars because it's shorter.
 
 ** Deprecated opcodes
-- decpoint?
+The behavior of decpoint had changed after we merged Mike's work. Davy has
+restored the behavior by making decpoint imply numericmodechars. It should be
+double checked that this is in fact the behavior from before. We should also
+find out whether we even need decpoint, or whether it could be replaced
+completely with e.g. a combination of begnum and midnum. By the way there should
+probably be a begmidnum, just like begmidword.
 
-Can decpoint simply become an alias for numericmodechars, or is it more complex?
+In the Dutch table decpoint is only used for comma. Using it for period and
+colon would be semantically incorrect. Period and colon are number grouping
+characters. midnum is used for them.
+
+** Issues
+A remaining problem (not introduced by Mike) is that, at least in Dutch, an
+emphasis sign cancels a number (see e.g. [[https://github.com/snaekobbi/liblouis/blob/09dbf0e926bfd094cbf28ac88dcf7c2855f5ad33/tests/harness/nl_common.json#L471][nl_common.json#L471]]) but liblouis
+currently does not do this. The problem is exposed if you add the rule
+~numericnocontchars abcdefghij~ (see below), then "3de" with "de" emphasised
+will result in both a nocontractsign and an emphasis sign. The same problem
+exist for the capital sign which should also end a number, but this case is not
+exposed by ~numericnocontchars abcdefghij~ because it doesn't have the capital
+letters ~ABCDEFGHIJ~.
+
+Depending on what the expected behavior is for other languages than Dutch, it
+could be hard-coded, or a new opcode called "emphendsnum <emphclass>" could be
+introduced (would depend on [[https://github.com/liblouis/liblouis/issues/99][opcode unification feature]]).
 
 * Grade 1 indicator
 In UEB, the grade 1 indicator sign has a second purpose, namely to cancel
@@ -204,6 +252,12 @@ when a letter a-j follows a digit, it must have the nocontractsign sign set
 (section 6.5.2, page 62).
 
 Bert suggests to change the name to numnocontchars because it is shorter.
+
+Davy ended up not using the numericnocontchars opcode at all for the Dutch table
+because it didn't make life easier with regards to the 'refertes' test case
+([[https://github.com/snaekobbi/liblouis/blob/09dbf0e926bfd094cbf28ac88dcf7c2855f5ad33/tests/harness/nl_common.json#L264][nl_common.json#L264]]). Also the "emphasis sign cancels number" issue (see above)
+may have had something to do with it. We should find out what we can do to make
+this opcode more useful.
 
 *** Note about UEB specificness of seqdelimiter, seqbeforechars, seqafterchars and seqafterpattern
 The concept of "standing alone" is really specific to UEB. Bert suggests we add
