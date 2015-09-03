@@ -25,7 +25,7 @@ like to include. For table improvements we also want test data to
 ensure quality. So if you want your table included in the release
 please provide test data.
 
-* Will my improvements be in the next release
+* Will my improvements be in the next release?
 
 If there is a pull request and all the tests pass then it save to say
 that it will be in the next release. If you send a patch to the
