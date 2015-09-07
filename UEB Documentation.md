@@ -1,3 +1,26 @@
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-generate-toc again -->
+**Table of Contents**
+
+- [New opcodes](#new-opcodes)
+- [New Attributes](#new-attributes)
+- [New/changed opcodes and attributes](#newchanged-opcodes-and-attributes)
+    - [Capital/emphasis indicators](#capitalemphasis-indicators)
+    - [Sequence Delimiters](#sequence-delimiters)
+        - [seqdelimiter [chars]](#seqdelimiter-chars)
+        - [seqbeforechars [chars]](#seqbeforechars-chars)
+        - [seqafterchars [chars]](#seqafterchars-chars)
+        - [seqafterpattern [string]](#seqafterpattern-string)
+    - [Misc](#misc)
+        - [numericmodechars [chars]](#numericmodechars-chars)
+        - [numericnocontchars [chars]](#numericnocontchars-chars)
+        - [nocontractsign [dots]](#nocontractsign-dots)
+    - [Attributes](#attributes)
+        - [word_reset](#wordreset)
+        - [passage_break](#passagebreak)
+
+<!-- markdown-toc end -->
+
+
 ### New opcodes
 
 - firstwordcaps
