@@ -182,13 +182,13 @@ Same as seqbeforechars except the characters can be between an ending sequence d
 
 ### seqafterpattern [string]
 
-Specifies that a specific string of characters can be between an ending sequence delimiter and the letter sequence itself.  For example, in UEB (section 2.6.4, page 18), the 'd, 's, 'll, 've, etc. can be after a letter sequence provided the overall sequence is "standing alone".  This opcode is xused multiple times, once per pattern.
+Specifies that a specific string of characters can be between an ending sequence delimiter and the letter sequence itself.  For example, in UEB (section 2.6.4, page 18), the 'd, 's, 'll, 've, etc. can be after a letter sequence provided the overall sequence is "standing alone".  This opcode is used multiple times, once per pattern.
 
 ## Misc
 
 ### numericmodechars [chars]
 
-Sets a character attribute on all the listed characters such that when they are followed by a digit, then start muneric mode.  If they are followed by another character set by numericmodechars, then checking continues until a digit or non-digit if found.
+Sets a character attribute on all the listed characters such that when they are followed by a digit, then start numeric mode.  If they are followed by another character set by numericmodechars, then checking continues until a digit or non-digit if found.
 
 ### numericnocontchars [chars]
 
