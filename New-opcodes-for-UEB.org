@@ -11,6 +11,8 @@
      - [[#deprecated-opcodes][Deprecated opcodes]]
  - [[#backtranslation][Backtranslation]]
 
+See also [[UEB-Documentation][UEB Documentation]]
+
 * Capital/emphasis indicators
 ** New/changed opcodes
 emph = {caps, ital, bold, under, script, trans1, trans2, trans3, trans4, trans5}
