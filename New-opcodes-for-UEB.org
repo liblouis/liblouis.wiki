@@ -2,6 +2,7 @@
  - [[#capitalemphasis-indicators][Capital/emphasis indicators]]
      - [[#newchanged-opcodes][New/changed opcodes]]
      - [[#deprecated-opcodes][Deprecated opcodes]]
+     - [[#aliased-opcodes][Aliased opcodes]]
      - [[#changes-in-api][Changes in API]]
  - [[#number-indicator][Number indicator]]
      - [[#new-opcodes][New opcodes]]
@@ -193,6 +194,17 @@ is true for capsign (could be mapped to singlelettercaps?).
 
 Later Davy mapped begcaps/endcaps to capsword/capswordstop because this looks to
 be more akin to the old behavior.
+
+** Aliased opcodes
+- begital and endital map to firstletterital and lastletterital, respectively
+- begbold and endbold map to firstletterbold and lastletterbold, respectively
+- begunder and endunder map to firstletterunder and lastletterunder, respectively
+- italsign maps to lastworditalbefore (why?)
+- boldsign maps to lastwordboldbefore (why?)
+- undersign maps to lastwordunderbefore (why?)
+- capsign maps to singlelettercaps
+- begcaps and endcaps map to capsword and capswordstop, respectively (should ital/bold/under be the same?)
+- lenbegcaps is still a separate opcode (what does this opcode do?)
 
 ** Changes in API
 The typeform array has changed to an array of unsigned short. It now accepts the
