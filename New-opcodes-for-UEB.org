@@ -198,12 +198,14 @@ be more akin to the old behavior.
 ** Aliased opcodes
 - begital and endital map to firstletterital and lastletterital, respectively
 - begbold and endbold map to firstletterbold and lastletterbold, respectively
-- begunder and endunder map to firstletterunder and lastletterunder, respectively
+- begunder and endunder map to firstletterunder and lastletterunder,
+  respectively
 - italsign maps to lastworditalbefore (why?)
 - boldsign maps to lastwordboldbefore (why?)
 - undersign maps to lastwordunderbefore (why?)
 - capsign maps to singlelettercaps
-- begcaps and endcaps map to capsword and capswordstop, respectively (should ital/bold/under be the same?)
+- begcaps and endcaps map to capsword and capswordstop, respectively
+  (should ital/bold/under be the same?)
 - lenbegcaps is still a separate opcode (what does this opcode do?)
 
 ** Changes in API
