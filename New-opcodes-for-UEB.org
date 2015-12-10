@@ -27,6 +27,14 @@ emph = {caps, ital, bold, under, script, trans1, trans2, trans3, trans4, trans5}
 - {{emph}}word
 - {{emph}}wordstop
 
+*** Terminology
+Because these new opcodes were primarily introduced to better support UEB, it is helpful to give some of its terminology. Based on The Rules of Unified English Braille, 2nd edition:
+- Letters-sequence: an unbroken string of alphabetic signs preceded and followed by non-alphabetic signs, including space.
+- Symbols-sequence: an unbroken string of braille signs, whether alphabetic or non-alphabetic, preceded and followed by space.
+- Indicator: a braille sign that does not directly represent a print symbol but that indicates how subsequent braille sign(s) are to be interpreted.
+- Passage: three or more symbols-sequences.
+- Word indicator: initiates a mode which extends over the next letters-sequence in the case of the capitals indicator or over the next symbols-sequence in the case of other indicators (such as emphasis indicators).
+
 *** Behavior
 Mike (Feb 2 [[http://www.freelists.org/post/liblouis-liblouisxml/CapitalEmphasis-update][Capital/Emphasis update]]):
 #+BEGIN_QUOTE
@@ -100,7 +108,12 @@ way. However there are important differences that we have to be aware of.
   need to be passed in as an argument
 - difference in how words are determined and which characters cancel
   emphasis/capitalization
-- liblouis handles capitalization in reverse as well as forward translation
+- liblouis handles capitalization in backward as well as forward translation, emphasis is not fully handled in backtranslation
+
+In UEB, the way capital indicators are placed differs from the way emphasis
+indicators are placed (see the definition of word indicator). The Dutch braille
+standard does not make this distinction, leading to the need for additional
+opcodes such as capsmodechars & emphmodechars.
 
 *** capsmodechars & emphmodechars
 Because how words are determined and which characters cancel
@@ -138,6 +151,8 @@ As an example, the word E.T.A. should have one capsign in front of it because
 the period doesn't cancel caps. This doesn't work currently, however it does
 work for emphasis, presumably because word_reset isn't handled the same way.
 #+END_QUOTE
+
+Another corner case is punctuation at the end of sentences where the last word is emphasized in some way but the final punctuation is not, for example the "kolmen sanan testi" test for the Finnish table. The braille dots defined with lastletter{{emph}} are inserted after the last emphasized letter in this case. One question is if this is the appropriate behavior for the majority of braille tables. Another question is if one opcode emphmodechars can be used to define the behavior for non-letter characters, or if "punctuation at end of word" should be a separate case. TODO: how does {{emph}}wordstop deal with this?
 
 *** Idea of opcode unification
 See https://github.com/liblouis/liblouis/issues/99
