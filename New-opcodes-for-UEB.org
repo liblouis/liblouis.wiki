@@ -151,6 +151,15 @@ it will have an impact on how applications are to use liblouis.
 - begcaps
 - lenbegcaps
 - endcaps
+- italsign
+- begital
+- endital
+- boldsign
+- begbold
+- endbold
+- undersign
+- begunder
+- endunder
 
 Note that the meaning of firstword*, lastword*before, lastword*after,
 firstletter* and lastletter* has most likely changed, and it may not be easy
