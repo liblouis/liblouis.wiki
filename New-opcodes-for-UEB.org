@@ -228,7 +228,7 @@ The descriptions below are based on emphasis, but differences between emphasis a
 
 The opcodes are described incrementally: first single opcodes, then combinations of the opcodes described thus far. This is not an exhaustive list. The terminology in this section has been used very loosely. It is not to be interpreted exactly as in The Rules of Unified English Braille.
 
-len{{emph}}phrase:
+*** len{{emph}}phrase
 - Defines the inclusive number of words in a phrase for:
   - firstletter{{emph}} and lastletter{{emph}}.
   - {{emph}}word and {{emph}}wordstop.
@@ -239,13 +239,13 @@ len{{emph}}phrase:
   - Setting it to 0 is illegal.
   - Not including it yields the default.
 
-singleletterit{{emph}}:
+*** singleletterit{{emph}}
 - Inserts an emphasis indicator before every single symbol.
 - A single symbol is any symbol with a typeform that is distinct from the ones around it, including the beginning or end of input.
 - For capitalization, this means any symbol defined as uppercase surrounded by non-uppercase symbols.
 - Multiple symbols with the same typeforms are never marked.
 
-firstletter{{emph}} and lastletter{{emph}}:
+*** firstletter{{emph}} and lastletter{{emph}}
 - For capitalization, if no other capitalization opcodes are defined firstlettercaps and lastlettercaps are ignored.
 - Inserts an emphasis indicator before every first symbol and after every last symbol with the same typeform:
   - For capitalization, this is only done if lencapsphrase is defined.
@@ -261,7 +261,7 @@ firstletter{{emph}} and lastletter{{emph}}:
   - For capitalization, single symbols are marked with singlelettercaps for phrases with less than lencapsphrase words, else firstlettercaps and lastlettercaps are used.todo
   - For emphasis, single symbols are marked with singleletter{{emph}}.
 
-{{emph}}word and {{emph}}wordstop:
+*** {{emph}}word and {{emph}}wordstop
 - Inserts an emphasis indicator before every first symbol and after every last symbol with the same typeform.
 - Not used to mark single symbols.
 - The start indicator is repeated before the first symbol after every sequence of whitespace.
@@ -275,7 +275,7 @@ firstletter{{emph}} and lastletter{{emph}}:
   - For emphasis, when {{emph}}word and {{emp}}wordstop don't apply, such as for emphasized phrases of non-letters.
   - When len{{emph}}phrase is set, for phrases with at least that many words.
 
-firstword{{emph}}, lastword{{emph}}before and lastword{{emph}}after:
+*** firstword{{emph}}, lastword{{emph}}before and lastword{{emph}}after
 - For capitalization the behavior is different than for emphasis:
   - If no other capitalization opcodes are defined firstwordcaps, lastwordcapsbefore and lastwordcapsafter are ignored.
   - If lencapsphrase is defined firstword{{emph}}, lastword{{emph}}after and lastword{{emph}}before are used for phrases with at least lencapsphrase words.
