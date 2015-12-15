@@ -4,6 +4,7 @@
      - [[#deprecated-opcodes][Deprecated opcodes]]
      - [[#aliased-opcodes][Aliased opcodes]]
      - [[#changes-in-api][Changes in API]]
+     - [[#observations-in-actual-use][Observations in actual use]]
  - [[#number-indicator][Number indicator]]
      - [[#new-opcodes][New opcodes]]
      - [[#deprecated-opcodes][Deprecated opcodes]]
@@ -211,6 +212,102 @@ be more akin to the old behavior.
 ** Changes in API
 The typeform array has changed to an array of unsigned short. It now accepts the
 typeform bits "passage_break" and "word_reset" to give the user more control.
+
+** Observations in actual use
+The following applies mostly to emphasis as indicated by typeforms. That is, everything except capitalization. The difference:
+- Emphasized sequences are determined by the typeforms of the individual symbols, except:
+  - Whitespace symbols with different typeforms than the symbols on either side do not always end an emphasized sequence.
+- Capitalized sequences are determined based on whether a symbol is defined as uppercase, lowercase, or neither:
+  - An uppercase symbol starts a capitalized sequence.
+  - A lowercase symbol ends a capitalized sequence.
+  - Any other symbol following an uppercase symbol may cause:
+   - End of uppercase indicators to be inserted for symbols that preceed it depending on the opcodes being used.
+   - More uppercase indicators to be inserted for uppercase symbols that follow it depending on the opcodes being used.
+
+The descriptions below are based on emphasis, but differences between emphasis and capitalization are also indicated. In general, the phrase "distinct typeforms" can also be understood to mean "a change from/to lowercase/uppercase".
+
+The opcodes are described incrementally: first single opcodes, then combinations of the opcodes described thus far. This is not an exhaustive list. The terminology in this section has been used very loosely. It is not to be interpreted exactly as in The Rules of Unified English Braille.
+
+len{{emph}}phrase:
+- Defines the inclusive number of words in a phrase for:
+  - firstletter{{emph}} and lastletter{{emph}}.
+  - {{emph}}word and {{emph}}wordstop.
+- Defaults to:
+  - Not used for capitalization.
+  - 4 for emphasis.
+- Can't be turned off:
+  - Setting it to 0 is illegal.
+  - Not including it yields the default.
+
+singleletterit{{emph}}:
+- Inserts an emphasis indicator before every single symbol.
+- A single symbol is any symbol with a typeform that is distinct from the ones around it, including the beginning or end of input.
+- For capitalization, this means any symbol defined as uppercase surrounded by non-uppercase symbols.
+- Multiple symbols with the same typeforms are never marked.
+
+firstletter{{emph}} and lastletter{{emph}}:
+- For capitalization, if no other capitalization opcodes are defined firstlettercaps and lastlettercaps are ignored.
+- Inserts an emphasis indicator before every first symbol and after every last symbol with the same typeform:
+  - For capitalization, this is only done if lencapsphrase is defined.
+- The end indicator is always inserted, including at the end of input.
+- If either opcode is missing the other is still used.
+- Also applied in the middle of words.
+- The emphasis indicator is repeated after whitespace with a distinct typeform from the words on either side:
+- len{{emph}}phrase has no effect:
+  - For capitalization, it is required for these opcodes to do anything.
+- Without singleletter{{emph}}:
+  - Also applied for single symbols.
+- With singleletter{{emph}}:
+  - For capitalization, single symbols are marked with singlelettercaps for phrases with less than lencapsphrase words, else firstlettercaps and lastlettercaps are used.todo
+  - For emphasis, single symbols are marked with singleletter{{emph}}.
+
+{{emph}}word and {{emph}}wordstop:
+- Inserts an emphasis indicator before every first symbol and after every last symbol with the same typeform.
+- Not used to mark single symbols.
+- The start indicator is repeated before the first symbol after every sequence of whitespace.
+- Also applied in the middle of words if the emphasized sequence starts and ends with a letter.
+- The end indicator is only used between two non-whitespace symbols, if they have distinct typeforms.
+- Not used if the entire emphasized phrase contains a sequence of non-letters surrounded by whitespace on both sides.
+- If {{emph}}wordstop is missing {{emph}}word is still used.
+- If {{emph}}word is missing {{emph}}wordstop is not used.
+- If len{{emph}}phrase is set {{emph}}word is not used for phrases with at least that many words unless {{emph}}wordstop is also applicable in that phrase.
+- If firstletter{{emph}} and lastletter{{emph}} are also defined {{emph}}word and {{emph}}wordstop are used, except:
+  - For emphasis, when {{emph}}word and {{emp}}wordstop don't apply, such as for emphasized phrases of non-letters.
+  - When len{{emph}}phrase is set, for phrases with at least that many words.
+
+firstword{{emph}}, lastword{{emph}}before and lastword{{emph}}after:
+- For capitalization the behavior is different than for emphasis:
+  - If no other capitalization opcodes are defined firstwordcaps, lastwordcapsbefore and lastwordcapsafter are ignored.
+  - If lencapsphrase is defined firstword{{emph}}, lastword{{emph}}after and lastword{{emph}}before are used for phrases with at least lencapsphrase words.
+- Can insert an indicator in the middle of a word if no other emphasis opcodes are defined.
+- If lastword{{emph}}before and lastword{{emph}}after are both defined lastword{{emph}}after is used.
+- If lastword{{emph}}before and lastword{{emph}}after are missing firstword{{emph}} is still used.
+- If firstword{{emph}} is missing lastword{{emph}}after is still used.
+- If firstword{{emph}} is missing the value of lastword{{emph}}before is repeated once and used in its place.
+- If no other opcodes are defined these are used for everything:
+  - The start indicator is inserted before the first symbol with a distinct typeform.
+  - The end indicator is inserted after the first symbol with a distinct typeform.
+  - This mostly follow the behavior of firstletter{{emph}} and lastletter{{emph}}.
+  - Single letters are also marked with both a start and end indicator.
+  - len{{emph}}phrase is ignored.
+  - lastword{{emph}}before and lastword{{emph}}after behave identically in this scenario.
+- If singleletter{{emph}} is defined it is used where applicable.
+- If firstletter{{emph}} is defined it is ignored.
+- If lastletter{{emph}} is defined it is used instead of lastword{{emph}}before and lastword{{emph}}after.
+- If {{emph}}word is defined it is used instead of firstword{{emph}} for phrases with less than len{{emph}}phrase words:
+  - If {{emph}}wordstop is also defined it is used instead of lastword{{emph}}after and lastword{{emph}}before for phrases with less than len{{emph}}phrase words.
+  - Single letters are not marked unless singleletter{{emph}} is defined, in that case it is used.
+  - Words that start with a non-letter symbol are not marked.
+  - If firstletter{{emph}} and/or lastletter{{emph}} are defined they are ignored.
+- If {{emph}}wordstop is defined it is ignored if {{emph}}word is not defined.
+- If {{emph}}word is defined firstword{{emph}}, lastword{{emph}}after and lastword{{emph}}before are still used for phrases with at least len{{emph}}phrase words:
+  - If singleletter{{emph}} is not defined single symbols, letters or otherwise, are also considered to be words in the phrase.
+  - If firstletter{{emph}} is defined it is ignored.
+  - If lastletter{{emph}} is defined it is inserted after the last emphasized symbol, and lastword{{emph}}after and lastword{{emph}}before are ignored.
+  - Sequences of unemphasized whitespace between words do not end a phrase of words.
+  - Sequences of non-letter symbols with the same typeform and surrounded by whitespace do not end a phrase of words.
+  - Two symbols with distinct typeforms in a word end a phrase of words, for these {{emph}}word and {{emph}}wordstop are used.
+  - If at least one word in a phrase of words consists only of non-letter symbols the entire phrase is not marked.
 
 * Number indicator
 ** New opcodes
