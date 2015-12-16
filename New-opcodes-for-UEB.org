@@ -209,6 +209,22 @@ be more akin to the old behavior.
   (should ital/bold/under be the same?)
 - lenbegcaps is still a separate opcode (what does this opcode do?)
 
+BF:
+
+That ~italsign~ maps to ~lastworditalbefore~ is a leftover from before, when ~lastworditalbefore~
+was inserted in front of the last word of a phrase, before each word if the number of words in the
+phrase doesn't exceed ~lenitalphrase~, and twice before the first word of a phrase if the phrase is
+longer than ~lenitalphrase~ and ~firstwordital~ is not defined.
+
+If we want to keep aliases, we should indeed think about how to make it most straightforward. The
+aliases should be convenient, not confusing. The fact that ~begcaps~ and ~endcaps~ map to ~capsword~
+and ~capswordstop~ and that this does not correspond with the mapping of ~begital~ and ~endital~ is
+not necessarily a problem. The "sign" is ~capsign~ may also differ in meaning from the "sign" in
+~italsign~, because with capital signs we are mainly thinking in terms of letters (single letter
+vs. sequence of letters), whereas with emphasis we are mostly thinking in terms of words (single
+word vs. sequence of words). The same reasoning holds for the "beg" and "end" in ~begcaps~ and
+~endcaps~ vs. ~begital~ and ~endital~.
+
 ** Changes in API
 The typeform array has changed to an array of unsigned short. It now accepts the
 typeform bits "passage_break" and "word_reset" to give the user more control.
