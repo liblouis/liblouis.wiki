@@ -177,7 +177,7 @@ should be a separate case. TODO: how does {{emph}}wordstop deal with
 this?
 
 *** Idea of opcode unification
-See https://github.com/liblouis/liblouis/issues/99
+See [[https://github.com/liblouis/liblouis/issues/99][#99]]
 
 This change is quite independent of the exact workings of the opcodes, and could
 be done at the end when all other code is stable. As explained in the gh issue,
