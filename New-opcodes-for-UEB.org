@@ -278,58 +278,6 @@ exhaustive list. The terminology in this section has been used very
 loosely. It is not to be interpreted exactly as in The Rules of
 Unified English Braille.
 
-** Opcode renaming/restructuring
-Davy's observations above show that the current situation is far from easy to document and comprehend due to the many
-fallbacks, a lot of which don't seem to have a clear idea behind them. It's not even clear in all cases if the behavior
-is intended. My (Bert's) idea is to:
-
-- make the opcode naming more consistent, structured and self-documenting,
-- and to come up with a limited number of rules of thumb that can explain the whole behavior.
-
-My initial strategy was to make the rules of thumb as simple as possible and to end up with as few required opcodes as
-possible, falling back to more generic opcodes when possible and only requiring the use of more specific opcodes when
-more specific behavior is needed. This approach also has the benefit of being really extensible.
-
-However after discussion with Davy and Christian we are willing to lose some of that simplicity and extensibility by
-taking a slightly "dumber" approach, allowing less fallbacks and requiring more specific opcodes and more repetition,
-but possibly making things a bit more straightforward for table authors. The two approaches should be weighed off.
-
-We should take these steps in this order:
-
-1. First design/documentation,
-2. then YAML tests,
-3. then implementation.
-
-Also, somewhere in these steps we should verify that the design works in practice (e.g. Dutch and UEB).
-
-My initial idea is the following:
-
-*** Rules of thumb
-Important to note that these rules are written from the perspective of Liblouis. Based on the input, the table
-definitions and the rules below, Liblouis will decide where to insert marks.
-
-- There are a number of ways to start emphasis/caps mode and a number of ways to end the mode.
-- Some ways are more general than other, meaning they always apply unless a more specific opcode defined in the table
-  suppresses the behavior of the general one.
-- Opening marks have a certain scope. Some opening marks don't need to be closed explicitely if the scope ends by itself.
-- Some specific closing marks, if they are defined in the table, are the only way to close emphasis opened by a
-  corresponding opening mark.
-- An opening mark can appear when already in emphasis/caps mode. In this case it will cancel the previous opening mark
-  and define a new scope.
-- When deciding which marks to insert, Liblouis will choose the most general way possible that requires the least number
-  of marks and that indicates where the emphasis/caps ends as early as possible in the text. When there is doubt in
-  certain situation (conflicting constraints) these situations should be documented.
-
-A set of table definitions is invalid if not all possible emphasizing/capitalisation can be indication. In this case the
-user should get a warning.
-
-*** The opcodes
-- 
-- 
-- 
-
-Possible "begfoo" can be aliased as "foo".
-
 *** len{{emph}}phrase
 - Defines the inclusive number of words in a phrase for:
   - firstletter{{emph}} and lastletter{{emph}}.
@@ -417,6 +365,78 @@ Possible "begfoo" can be aliased as "foo".
   - Sequences of non-letter symbols with the same typeform and surrounded by whitespace do not end a phrase of words.
   - Two symbols with distinct typeforms in a word end a phrase of words, for these {{emph}}word and {{emph}}wordstop are used.
   - If at least one word in a phrase of words consists only of non-letter symbols the entire phrase is not marked.
+
+** Opcode renaming/restructuring
+Davy's observations above show that the current situation is far from easy to document and comprehend due to the many
+fallbacks, a lot of which don't seem to have a clear idea behind them. It's not even clear in all cases if the behavior
+is intended. My (Bert's) idea is to:
+
+- make the opcode naming more consistent, structured and self-documenting,
+- and to come up with a limited number of rules of thumb that can explain the whole behavior.
+
+My initial strategy was to make the rules of thumb as simple as possible and to end up with as few required opcodes as
+possible, falling back to more generic opcodes when possible and only requiring the use of more specific opcodes when
+more specific behavior is needed. This approach also has the benefit of being really extensible.
+
+However after discussion with Davy and Christian we are willing to lose some of that simplicity and extensibility by
+taking a slightly "dumber" approach, allowing less fallbacks and requiring more specific opcodes and more repetition,
+but possibly making things a bit more straightforward for table authors. The two approaches should be weighed off.
+
+We should take these steps in this order:
+
+1. First design/documentation,
+2. then YAML tests,
+3. then implementation.
+
+Also, somewhere in these steps we should verify that the design works in practice (e.g. Dutch and UEB).
+
+My initial idea is the following:
+
+*** Rules of thumb
+Important to note that these rules are written from the perspective of Liblouis. Based on the input, the table
+definitions and the rules below, Liblouis will decide where to insert marks.
+
+- There are a number of ways to start emphasis/caps mode and a number of ways to end the mode.
+- Some ways are more general than other, meaning they always apply unless a more specific opcode defined in the table
+  suppresses the behavior of the general one.
+- Opening marks have a certain scope. Some opening marks don't need to be closed explicitely if the scope ends by itself.
+- Some specific closing marks, if they are defined in the table, are the only way to close emphasis opened by a
+  corresponding opening mark.
+- An opening mark can appear when already in emphasis/caps mode. In this case it will cancel the previous opening mark
+  and define a new scope.
+- When deciding which marks to insert, Liblouis will choose the most general way possible that requires the least number
+  of marks and that indicates where the emphasis/caps ends as early as possible in the text. When there is doubt in
+  certain situation (conflicting constraints) these situations should be documented.
+
+A set of table definitions is invalid if not all possible emphasizing/capitalisation can be indication. In this case the
+user should get a warning.
+
+*** The opcodes
+All opcode names start with either "beg" or "end" (except for ~capsletter~ because in this case it doesn't make
+sense). The second part of the opcode names indicate the scope. It is immediately clear which opcodes form
+pairs. Possibly the "beg" prefixes could be dropped, or could be made optional.
+
+**** ~begcaps~
+
+**** ~endcaps~
+
+**** ~capsletter~
+
+**** ~begcapsword~
+
+**** ~begcapsphrase~
+
+These 5 opcodes might be enough to cover all cases in practice. However it is easily extendible if more specific
+behavior is required. The following opcodes could be added:
+
+**** ~endcapsafterword~
+
+**** ~endcapsword~
+
+**** ~endcapsphrase~
+     
+**** ~endcapsphraseafterword~
+
 
 * Number indicator
 ** New opcodes
