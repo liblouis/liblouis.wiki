@@ -463,18 +463,18 @@ Can be used to cancel ~begcapsword~. When there is a choice between this indicat
 this one is chosen.
 
 **** ~endcapsphrase~
-Can be used to cancel ~begphraseword~. If there is a choice between this indicator and ~endcaps~,
-this one is chosen. Must appear at the end of a word. Must appear at the end of a word.
+Can be used to cancel ~begphraseword~. If there is a choice between this indicator and ~endcaps~ or
+~capsword~, this one is chosen. Must appear at the end of a word.
 
 **** ~endcapsafterword~
-Indicates that emphasis/caps mode will end at the end of the current word. Can only be inserted when
-in emphasis/caps mode. When we include the rule of thumb "An opening mark can appear when already in
-emphasis/caps mode" (see above), ~capsword~ would apply wherever ~endcapsafterword~ applies. When
-there is a choice, the latter is chosen.
+Indicates that emphasis/caps mode will end at the end of the current word. Can only be inserted at
+the start of a word and when in emphasis/caps mode. When we include the rule of thumb "An opening
+mark can appear when already in emphasis/caps mode" (see above), ~capsword~ would apply wherever
+~endcapsafterword~ applies. When there is a choice, the latter is chosen.
 
 **** ~endcapsphraseafterword~
 Same as ~endcapsafterword~, but can only be used to close a phrase, and will be chosen over
-~capsword~ and ~endcapsafterword~.
+~capsword~ and ~endcapsafterword~ when in a phrase.
 
 * Number indicator
 ** New opcodes
