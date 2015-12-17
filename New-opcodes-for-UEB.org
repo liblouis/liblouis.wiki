@@ -417,26 +417,64 @@ sense). The second part of the opcode names indicate the scope. It is immediatel
 pairs. Possibly the "beg" prefixes could be dropped, or could be made optional.
 
 **** ~begcaps~
+This is the most general opening mark, i.e. it can be used for opening at any position.
 
 **** ~endcaps~
+This is the most general closing mark, i.e. it can be used for closing at any position.
 
 **** ~capsletter~
+Indicates that the next character (any) is a capital/emphasized.
 
 **** ~begcapsword~
+Indicates that the next letters before the end of the current word are capitals/emphasized (exact
+definition of word is not relevant here, and can possibly be influenced by dedicated opcodes).
+
+
+The four opcodes above might be enough to cover all cases in practice. For example, UEB would be
+implemented with the following definitions: (although maybe ~begcaps~ should be replaced by
+~begcapsphrase~? see below)
+
+#+BEGIN_EXAMPLE
+  begcaps 6-6-6
+  endcaps 6-3
+  capsletter 6
+  begcapsword 6-6
+#+END_EXAMPLE
+
+and
+
+#+BEGIN_EXAMPLE
+  begital 46-2356
+  endital 46-3
+  italletter 46-23
+  begitalword 46-2
+#+END_EXAMPLE
+
+This list of opcodes can be easily extended if more specific behavior is required. The following
+could be added:
 
 **** ~begcapsphrase~
-
-These 5 opcodes might be enough to cover all cases in practice. However it is easily extendible if more specific
-behavior is required. The following opcodes could be added:
-
-**** ~endcapsafterword~
+Indicates the start of a sequence of a phrase of x words (exact definition of a phrase is not
+relevant here, and can possibly be influenced by dedicated opcodes). Must appear at the start of a
+word.
 
 **** ~endcapsword~
+Can be used to cancel ~begcapsword~. When there is a choice between this indicator and ~endcaps~,
+this one is chosen.
 
 **** ~endcapsphrase~
-     
-**** ~endcapsphraseafterword~
+Can be used to cancel ~begphraseword~. If there is a choice between this indicator and ~endcaps~,
+this one is chosen. Must appear at the end of a word. Must appear at the end of a word.
 
+**** ~endcapsafterword~
+Indicates that emphasis/caps mode will end at the end of the current word. Can only be inserted when
+in emphasis/caps mode. When we include the rule of thumb "An opening mark can appear when already in
+emphasis/caps mode" (see above), ~capsword~ would apply wherever ~endcapsafterword~ applies. When
+there is a choice, the latter is chosen.
+
+**** ~endcapsphraseafterword~
+Same as ~endcapsafterword~, but can only be used to close a phrase, and will be chosen over
+~capsword~ and ~endcapsafterword~.
 
 * Number indicator
 ** New opcodes
