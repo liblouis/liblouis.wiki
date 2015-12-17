@@ -30,12 +30,22 @@ emph = {caps, ital, bold, under, script, trans1, trans2, trans3, trans4, trans5}
 - {{emph}}wordstop
 
 *** Terminology
-Because these new opcodes were primarily introduced to better support UEB, it is helpful to give some of its terminology. Based on The Rules of Unified English Braille, 2nd edition:
-- Letters-sequence: an unbroken string of alphabetic signs preceded and followed by non-alphabetic signs, including space.
-- Symbols-sequence: an unbroken string of braille signs, whether alphabetic or non-alphabetic, preceded and followed by space.
-- Indicator: a braille sign that does not directly represent a print symbol but that indicates how subsequent braille sign(s) are to be interpreted.
-- Passage: three or more symbols-sequences.
-- Word indicator: initiates a mode which extends over the next letters-sequence in the case of the capitals indicator or over the next symbols-sequence in the case of other indicators (such as emphasis indicators).
+Because these new opcodes were primarily introduced to better support
+UEB, it is helpful to give some of its terminology. Based on The Rules
+of Unified English Braille, 2nd edition:
+
+- Letters-sequence :: an unbroken string of alphabetic signs preceded
+     and followed by non-alphabetic signs, including space.
+- Symbols-sequence :: an unbroken string of braille signs, whether
+     alphabetic or non-alphabetic, preceded and followed by space.
+- Indicator :: a braille sign that does not directly represent a print
+     symbol but that indicates how subsequent braille sign(s) are to
+     be interpreted.
+- Passage :: three or more symbols-sequences.
+- Word indicator :: initiates a mode which extends over the next
+     letters-sequence in the case of the capitals indicator or over
+     the next symbols-sequence in the case of other indicators (such
+     as emphasis indicators).
 
 *** Behavior
 Mike (Feb 2 [[http://www.freelists.org/post/liblouis-liblouisxml/CapitalEmphasis-update][Capital/Emphasis update]]):
@@ -110,7 +120,8 @@ way. However there are important differences that we have to be aware of.
   need to be passed in as an argument
 - difference in how words are determined and which characters cancel
   emphasis/capitalization
-- liblouis handles capitalization in backward as well as forward translation, emphasis is not fully handled in backtranslation
+- liblouis handles capitalization in backward as well as forward
+  translation, emphasis is not fully handled in backtranslation
 
 In UEB, the way capital indicators are placed differs from the way emphasis
 indicators are placed (see the definition of word indicator). The Dutch braille
@@ -154,7 +165,16 @@ the period doesn't cancel caps. This doesn't work currently, however it does
 work for emphasis, presumably because word_reset isn't handled the same way.
 #+END_QUOTE
 
-Another corner case is punctuation at the end of sentences where the last word is emphasized in some way but the final punctuation is not, for example the "kolmen sanan testi" test for the Finnish table. The braille dots defined with lastletter{{emph}} are inserted after the last emphasized letter in this case. One question is if this is the appropriate behavior for the majority of braille tables. Another question is if one opcode emphmodechars can be used to define the behavior for non-letter characters, or if "punctuation at end of word" should be a separate case. TODO: how does {{emph}}wordstop deal with this?
+Another corner case is punctuation at the end of sentences where the
+last word is emphasized in some way but the final punctuation is not,
+for example the "kolmen sanan testi" test for the Finnish table. The
+braille dots defined with lastletter{{emph}} are inserted after the
+last emphasized letter in this case. One question is if this is the
+appropriate behavior for the majority of braille tables. Another
+question is if one opcode emphmodechars can be used to define the
+behavior for non-letter characters, or if "punctuation at end of word"
+should be a separate case. TODO: how does {{emph}}wordstop deal with
+this?
 
 *** Idea of opcode unification
 See https://github.com/liblouis/liblouis/issues/99
@@ -230,19 +250,32 @@ The typeform array has changed to an array of unsigned short. It now accepts the
 typeform bits "passage_break" and "word_reset" to give the user more control.
 
 ** Observations in actual use
-The following applies mostly to emphasis as indicated by typeforms. That is, everything except capitalization. The difference:
-- Emphasized sequences are determined by the typeforms of the individual symbols, except:
-  - Whitespace symbols with different typeforms than the symbols on either side do not always end an emphasized sequence.
-- Capitalized sequences are determined based on whether a symbol is defined as uppercase, lowercase, or neither:
+The following applies mostly to emphasis as indicated by typeforms.
+That is, everything except capitalization. The difference:
+- Emphasized sequences are determined by the typeforms of the
+  individual symbols, except:
+  - Whitespace symbols with different typeforms than the symbols on
+    either side do not always end an emphasized sequence.
+- Capitalized sequences are determined based on whether a symbol is
+  defined as uppercase, lowercase, or neither:
   - An uppercase symbol starts a capitalized sequence.
   - A lowercase symbol ends a capitalized sequence.
   - Any other symbol following an uppercase symbol may cause:
-   - End of uppercase indicators to be inserted for symbols that preceed it depending on the opcodes being used.
-   - More uppercase indicators to be inserted for uppercase symbols that follow it depending on the opcodes being used.
+    - End of uppercase indicators to be inserted for symbols that
+      preceed it depending on the opcodes being used.
+    - More uppercase indicators to be inserted for uppercase symbols
+      that follow it depending on the opcodes being used.
 
-The descriptions below are based on emphasis, but differences between emphasis and capitalization are also indicated. In general, the phrase "distinct typeforms" can also be understood to mean "a change from/to lowercase/uppercase".
+The descriptions below are based on emphasis, but differences between
+emphasis and capitalization are also indicated. In general, the phrase
+"distinct typeforms" can also be understood to mean "a change from/to
+lowercase/uppercase".
 
-The opcodes are described incrementally: first single opcodes, then combinations of the opcodes described thus far. This is not an exhaustive list. The terminology in this section has been used very loosely. It is not to be interpreted exactly as in The Rules of Unified English Braille.
+The opcodes are described incrementally: first single opcodes, then
+combinations of the opcodes described thus far. This is not an
+exhaustive list. The terminology in this section has been used very
+loosely. It is not to be interpreted exactly as in The Rules of
+Unified English Braille.
 
 *** len{{emph}}phrase
 - Defines the inclusive number of words in a phrase for:
@@ -257,24 +290,31 @@ The opcodes are described incrementally: first single opcodes, then combinations
 
 *** singleletterit{{emph}}
 - Inserts an emphasis indicator before every single symbol.
-- A single symbol is any symbol with a typeform that is distinct from the ones around it, including the beginning or end of input.
-- For capitalization, this means any symbol defined as uppercase surrounded by non-uppercase symbols.
+- A single symbol is any symbol with a typeform that is distinct from
+  the ones around it, including the beginning or end of input.
+- For capitalization, this means any symbol defined as uppercase
+  surrounded by non-uppercase symbols.
 - Multiple symbols with the same typeforms are never marked.
 
 *** firstletter{{emph}} and lastletter{{emph}}
-- For capitalization, if no other capitalization opcodes are defined firstlettercaps and lastlettercaps are ignored.
-- Inserts an emphasis indicator before every first symbol and after every last symbol with the same typeform:
+- For capitalization, if no other capitalization opcodes are defined
+  firstlettercaps and lastlettercaps are ignored.
+- Inserts an emphasis indicator before every first symbol and after
+  every last symbol with the same typeform:
   - For capitalization, this is only done if lencapsphrase is defined.
 - The end indicator is always inserted, including at the end of input.
 - If either opcode is missing the other is still used.
 - Also applied in the middle of words.
-- The emphasis indicator is repeated after whitespace with a distinct typeform from the words on either side:
+- The emphasis indicator is repeated after whitespace with a distinct
+  typeform from the words on either side:
 - len{{emph}}phrase has no effect:
   - For capitalization, it is required for these opcodes to do anything.
 - Without singleletter{{emph}}:
   - Also applied for single symbols.
 - With singleletter{{emph}}:
-  - For capitalization, single symbols are marked with singlelettercaps for phrases with less than lencapsphrase words, else firstlettercaps and lastlettercaps are used.todo
+  - For capitalization, single symbols are marked with
+    singlelettercaps for phrases with less than lencapsphrase words,
+    else firstlettercaps and lastlettercaps are used.todo
   - For emphasis, single symbols are marked with singleletter{{emph}}.
 
 *** {{emph}}word and {{emph}}wordstop
