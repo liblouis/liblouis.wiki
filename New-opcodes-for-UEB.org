@@ -5,7 +5,7 @@
    - [[#aliased-opcodes][Aliased opcodes]]
    - [[#changes-in-api][Changes in API]]
    - [[#observations-in-actual-use][Observations in actual use]]
-   - [[#opcode-renaming-restructuring][Opcode renaming/restructuring]]
+   - [[#opcode-renamingrestructuring][Opcode renaming/restructuring]]
  - [[#number-indicator][Number indicator]]
    - [[#new-opcodes][New opcodes]]
    - [[#deprecated-opcodes][Deprecated opcodes]]
