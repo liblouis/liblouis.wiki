@@ -424,6 +424,7 @@ This is the most general closing mark, i.e. it can be used for closing at any po
 
 **** ~capsletter~
 Indicates that the next character (any) is a capital/emphasized.
+Suggestion (Davy): maybe use ~capssingleletter~ instead? It's a little more verbose but intuitively looks a bit better to me, maybe because it is closer to the current opcode name.
 
 **** ~begcapsword~
 Indicates that the next letters before the end of the current word are capitals/emphasized (exact
@@ -457,20 +458,24 @@ could be added:
 Indicates the start of a sequence of a phrase of x words (exact definition of a phrase is not
 relevant here, and can possibly be influenced by dedicated opcodes). Must appear at the start of a
 word.
+Note (Davy): this opcode is needed e.g. for Dutch.
 
 **** ~endcapsword~
 Can be used to cancel ~begcapsword~. When there is a choice between this indicator and ~endcaps~,
 this one is chosen.
+Note (Davy): does this mean caps ends inside a word, e.g. HELlo?
 
 **** ~endcapsphrase~
 Can be used to cancel ~begphraseword~. If there is a choice between this indicator and ~endcaps~ or
 ~capsword~, this one is chosen. Must appear at the end of a word.
+Note (Davy): for consistency, maybe name this ~endcapsphrasebeforeword~. By that definition it should also appear at the start of a word, not the end. This is also needed for Dutch. I think ~endcapsword~ should not be used as a fallback here, because it indicates a totally different thing. My suggestion: use ~endcaps~ as fallback for all the other end opcodes but don't let these other end opcodes be each other's fallbacks because this implies a hierarchical structure that isn't there.
 
 **** ~endcapsafterword~
 Indicates that emphasis/caps mode will end at the end of the current word. Can only be inserted at
 the start of a word and when in emphasis/caps mode. When we include the rule of thumb "An opening
 mark can appear when already in emphasis/caps mode" (see above), ~capsword~ would apply wherever
 ~endcapsafterword~ applies. When there is a choice, the latter is chosen.
+Note (Davy): examples? Is this like ~endcapsphraseafterword~ for phrases of fewer than ~lencapsphrase~ words?
 
 **** ~endcapsphraseafterword~
 Same as ~endcapsafterword~, but can only be used to close a phrase, and will be chosen over
