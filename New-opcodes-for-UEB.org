@@ -424,7 +424,13 @@ This is the most general closing mark, i.e. it can be used for closing at any po
 
 **** ~capsletter~
 Indicates that the next character (any) is a capital/emphasized.
-Suggestion (Davy): maybe use ~capssingleletter~ instead? It's a little more verbose but intuitively looks a bit better to me, maybe because it is closer to the current opcode name.
+
+Suggestion (Davy): maybe use ~capssingleletter~ instead? It's a little more verbose but intuitively
+looks a bit better to me, maybe because it is closer to the current opcode name.
+
+Bert: I like ~capsletter~ because it is totally clear. ~capssingleletter~ actually is even a bit
+less clear because it could also mean something more specific, namely "a single capital letter
+surrounded by space" or "a single capital letter surrounded by non-capital letters".
 
 **** ~begcapsword~
 Indicates that the next letters before the end of the current word are capitals/emphasized (exact
@@ -458,24 +464,45 @@ could be added:
 Indicates the start of a sequence of a phrase of x words (exact definition of a phrase is not
 relevant here, and can possibly be influenced by dedicated opcodes). Must appear at the start of a
 word.
+
 Note (Davy): this opcode is needed e.g. for Dutch.
 
 **** ~endcapsword~
 Can be used to cancel ~begcapsword~. When there is a choice between this indicator and ~endcaps~,
 this one is chosen.
-Note (Davy): does this mean caps ends inside a word, e.g. HELlo?
+
+Note (Davy): does this mean caps ends inside a word, e.g. HELlo? Bert: yes.
 
 **** ~endcapsphrase~
 Can be used to cancel ~begphraseword~. If there is a choice between this indicator and ~endcaps~ or
 ~capsword~, this one is chosen. Must appear at the end of a word.
-Note (Davy): for consistency, maybe name this ~endcapsphrasebeforeword~. By that definition it should also appear at the start of a word, not the end. This is also needed for Dutch. I think ~endcapsword~ should not be used as a fallback here, because it indicates a totally different thing. My suggestion: use ~endcaps~ as fallback for all the other end opcodes but don't let these other end opcodes be each other's fallbacks because this implies a hierarchical structure that isn't there.
+
+Note (Davy): for consistency, maybe name this ~endcapsphrasebeforeword~. By that definition it
+should also appear at the start of a word, not the end. This is also needed for Dutch. I think
+~endcapsword~ should not be used as a fallback here, because it indicates a totally different
+thing. My suggestion: use ~endcaps~ as fallback for all the other end opcodes but don't let these
+other end opcodes be each other's fallbacks because this implies a hierarchical structure that isn't
+there.
+
+Bert: what you want to name ~endcapsphrasebeforeword~ I have in fact provided as
+~endcapsphraseafterword~. The semantics of this opcode is "end capital phrase mode after the current
+word" and it must appear at the beginning of the word. ~endcapsphrase~ means "end capital phrase
+mode (right here)", therefore it must appear at the end of the word. I haven't said ~endcapsword~
+can be used as a fallback here. I did suggest ~capsword~ could be used instead here because it has
+more or less the same semantics (see also explanation of ~endcapsafterword~ below). But this was
+just an idea, we can skip it, I understand that it could cause confusion.
 
 **** ~endcapsafterword~
 Indicates that emphasis/caps mode will end at the end of the current word. Can only be inserted at
 the start of a word and when in emphasis/caps mode. When we include the rule of thumb "An opening
 mark can appear when already in emphasis/caps mode" (see above), ~capsword~ would apply wherever
 ~endcapsafterword~ applies. When there is a choice, the latter is chosen.
-Note (Davy): examples? Is this like ~endcapsphraseafterword~ for phrases of fewer than ~lencapsphrase~ words?
+
+Note (Davy): examples? Is this like ~endcapsphraseafterword~ for phrases of fewer than
+~lencapsphrase~ words?
+
+Bert: no, this is like ~endcapsphraseafterword~ (the old ~lastwordcapsbefore~) but more general,
+i.e. it does not have to be used to close a phrase. But we can skip this one.
 
 **** ~endcapsphraseafterword~
 Same as ~endcapsafterword~, but can only be used to close a phrase, and will be chosen over
@@ -490,10 +517,10 @@ Based on the above, Davy suggests the following mapping from the new opcodes to 
 - ~begcapsword~ to ~capsword~
 - ~endcapsword~ to ~capswordstop~
 - ~begcapsphrase~ to ~firstwordcaps~
-- ~endcapsphrasebefore(word)~ to ~lastwordcapsbefore~
-- ~endcapsphraseafter(word)~ to ~lastwordcapsafter~
-- ??? to ~lencapsphrase~ (this one seems to be missing)
-- ~endcapsafterword~ to ??? (not sure what this means)
+- ~endcapsphrasebefore(word)~ to ~lastwordcapsbefore~ => Bert: ~endcapsphraseafterword~, added some more explanation above.
+- ~endcapsphraseafter(word)~ to ~lastwordcapsafter~ => Bert: ~endcapsphrase~, added some more explanation above.
+- ??? to ~lencapsphrase~ (this one seems to be missing) => Bert: just use the same.
+- ~endcapsafterword~ to ??? (not sure what this means) => Bert: there is no existing opcode for this, we can skip it for now.
 
 * Number indicator
 ** New opcodes
