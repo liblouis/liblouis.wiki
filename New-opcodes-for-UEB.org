@@ -517,10 +517,12 @@ Based on the above, Davy suggests the following mapping from the new opcodes to 
 - ~begcapsword~ to ~capsword~
 - ~endcapsword~ to ~capswordstop~
 - ~begcapsphrase~ to ~firstwordcaps~
-- ~endcapsphrasebefore(word)~ to ~lastwordcapsbefore~ => Bert: ~endcapsphraseafterword~, added some more explanation above.
-- ~endcapsphraseafter(word)~ to ~lastwordcapsafter~ => Bert: ~endcapsphrase~, added some more explanation above.
-- ??? to ~lencapsphrase~ (this one seems to be missing) => Bert: just use the same.
-- ~endcapsafterword~ to ??? (not sure what this means) => Bert: there is no existing opcode for this, we can skip it for now.
+- ~endcapsphrase before~ to ~lastwordcapsbefore~ (see note below)
+- ~endcapsphrase after~ to ~lastwordcapsafter~ (see note below)
+- ~lencapsphrase~ stays the same
+- skip ~endcapsafterword~ for now
+
+Note: There is one opcode named ~endcapsphrase~. It has two arguments: a keyword indicating where the braille pattern should be inserted, and the braille pattern. The keyword can be either ~before~ or ~after~. If both are defined the user should get a warning. An alternative would be to have a special opcode indicating where to insert the braille pattern, but I (Davy) like the before/after idea better.
 
 * Number indicator
 ** New opcodes
