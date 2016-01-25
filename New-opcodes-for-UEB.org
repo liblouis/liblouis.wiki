@@ -9,6 +9,7 @@
  - [[#number-indicator][Number indicator]]
    - [[#new-opcodes][New opcodes]]
    - [[#deprecated-opcodes][Deprecated opcodes]]
+   - [[#issues][Issues]]
  - [[#grade-1-indicator][Grade 1 indicator]]
    - [[#new-opcodes][New opcodes]]
    - [[#deprecated-opcodes][Deprecated opcodes]]
