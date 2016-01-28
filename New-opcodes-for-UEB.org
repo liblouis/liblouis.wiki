@@ -523,7 +523,14 @@ Based on the above, Davy suggests the following mapping from the new opcodes to 
 - ~lencapsphrase~ stays the same
 - skip ~endcapsafterword~ for now
 
-Note: There is one opcode named ~endcapsphrase~. It has two arguments: a keyword indicating where the braille pattern should be inserted, and the braille pattern. The keyword can be either ~before~ or ~after~. If both are defined the user should get a warning. An alternative would be to have a special opcode indicating where to insert the braille pattern, but I (Davy) like the before/after idea better.
+Note: There is one opcode named ~endcapsphrase~. It has two arguments: a keyword indicating where the braille pattern should be inserted, and the braille pattern. The keyword can be either ~before~ or ~after~. If both are defined, they should both be used. See e.g. tables/de-g0-core.uti, which has:
+
+#+BEGIN_EXAMPLE
+  emphclass italic
+  lastwordemphbefore italic 456
+  lastwordemphafter italic 6-3
+  lenemphphrase italic 1
+#+END_EXAMPLE
 
 * Number indicator
 ** New opcodes
