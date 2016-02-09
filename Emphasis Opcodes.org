@@ -1,0 +1,42 @@
+
+* Scopes
+** Letter
+Next character
+
+*** Opcodes
+**** italletter
+Braille dots to indicate that the next is a emphasized.
+
+** Word
+Next letters before the end of the current word. Starts at the
+beginning of a word or anywhere within a word. Generally ends at the
+end of the word.
+
+*** Opcodes
+****  begitalword
+Braille dots to indicate the beginning of an emphasized word.
+
+****  enditalword
+Generally emphasis with word scope ends when the word ends. However
+when an indication is required to close a word emphasis then this
+opcode defines the Braille dots that indicate the end of a word
+emphasis, for example in the middle of a word.
+
+** Phrase
+Sequence of n words. Starts at the beginning of a word. Ends after the
+last word of the sequence.
+
+*** Opcodes
+**** begitalphrase
+Braille dots to indicate the beginning of a phrase.
+**** enditalphrase
+Braille dots to indicate the end of a phrase. The closing indicator
+will be placed before the last word of the phrase.
+****  enditalphraseafterword
+Braille dots to indicate the end of a phrase. The closing indicator
+will be placed after the last word of the phrase.
+****  lenitalphrase
+Define how many words are required before a sequence of words is
+considered a phrase.
+
+* Fallback behaviour
