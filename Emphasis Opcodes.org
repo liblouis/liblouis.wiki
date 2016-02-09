@@ -1,48 +1,102 @@
-* Table of Contents							:TOC:
- - [[#scopes][Scopes]]
+* Table of Contents 							:TOC:
+ - [[#contexts][Contexts]]
+   - [[#none][None]]
    - [[#letter][Letter]]
    - [[#word][Word]]
    - [[#phrase][Phrase]]
+   - [[#in-the-middle-of-a-word][In the middle of a word]]
  - [[#fallback-behaviour][Fallback behaviour]]
 
-* Scopes
+* Contexts
+For many languages there are different emphasis indicators depending
+on the context, i.e. there is an separate indicator for an emphasized
+word and another one for an emphasized phrase. So in order to
+understand the capabilities of Liblouis for emphasis handling we have
+to look at the different contexts that are supported.
+
+** None
+For some languages there is no such concept as contexts. Empasis is
+always handled the same regardless of context. There is simply an
+indicator for the beginning of emphasis and another one for the end of
+the emphasis.
+
+*** Opcodes
+**** ~begital~
+Braille dot pattern to indicate the beginning of emphasis.
+
+**** ~endital~
+Braille dot pattern to indicate the end of emphasis.
+
 ** Letter
-Next character
+Some languages have special indicators for single letter emphasis.
 
 *** Opcodes
 **** ~italletter~
-Braille dots to indicate that the next is a emphasized.
+Braille dot pattern to indicate that the next character is emphasized.
 
 ** Word
-Next letters before the end of the current word. Starts at the
-beginning of a word or anywhere within a word. Generally ends at the
-end of the word.
+Many languages have special indicators for words. Usually they start
+at the beginning of the word and and implicitely, i.e. without a
+closing indicator at the end of the word. However there are also use
+cases where the emphasis starts in the middle of the word and an
+explicit closing indicator is required.
 
 *** Opcodes
 **** ~begitalword~
-Braille dots to indicate the beginning of an emphasized word.
+Braille dot pattern to indicate the beginning of an emphasized word
+or the beginning of emphasized characters within a word.
 
 **** ~enditalword~
-Generally emphasis with word scope ends when the word ends. However
+Generally emphasis with word context ends when the word ends. However
 when an indication is required to close a word emphasis then this
-opcode defines the Braille dots that indicate the end of a word
-emphasis, for example in the middle of a word.
+opcode defines the Braille dot pattern that indicates the end of a word
+emphasis.
+
+If emphasis ends in the middle of a word the Braille dot pattern
+defined in this opcode is also used.
 
 ** Phrase
-Sequence of n words. Starts at the beginning of a word. Ends after the
-last word of the sequence.
+Many languages have a concept of a phrase where the emphasis is valid
+for a number of words. The beginning of the phase is indicated with a
+braille dot pattern and a closing indicator is put before or after the
+last word of the phrase.
 
 *** Opcodes
 **** ~begitalphrase~
-Braille dots to indicate the beginning of a phrase.
+Braille dot pattern to indicate the beginning of a phrase.
 **** ~enditalphrase before~
-Braille dots to indicate the end of a phrase. The closing indicator
+Braille dot pattern to indicate the end of a phrase. The closing indicator
 will be placed before the last word of the phrase.
 **** ~enditalphrase after~
-Braille dots to indicate the end of a phrase. The closing indicator
-will be placed after the last word of the phrase.
+Braille dot pattern to indicate the end of a phrase. The closing indicator
+will be placed after the last word of the phrase. If both
+~enditalphrase before~ and ~enditalphrase after~ are defined an error
+will be signaled.
 **** ~lenitalphrase~
 Define how many words are required before a sequence of words is
 considered a phrase.
+
+** In the middle of a word
+
+/Not implemented right now/
+
+In some rare cases a language defines separate braille dot patterns
+for emphasis beginning at the start of a word or in the middle of a
+word. In that case both ~begitalword~ and ~begitalwithinword~ have to
+be defined. If these opcodes are not defined the same braille dot
+pattern is used for both contexts, i.e. for an emphasis starting at
+the beginning or in the middle of a word and conversely for a closing
+emphasis at the end of in the middle of a word.
+
+**** ~begitalwithinword~
+In some rare cases a language defines separate braille dot patterns
+for emphasis beginning at the start of a word or in the middle of a
+word. In that case both ~begitalword~ and ~begitalwithinword~ have to
+be defined.
+
+**** ~enditalwithinword~
+Similarly, some languages define separate braille dot patterns for
+closing emphasis at the end of a word or in the middle of a word. In
+that case both ~enditalword~ and ~enditalwithinword~ have to be defined.
 
 * Fallback behaviour
