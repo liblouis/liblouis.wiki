@@ -37,9 +37,9 @@ Braille dot pattern to indicate that the next character is emphasized.
 ** Word
 Many languages have special indicators for words. Usually they start
 at the beginning of the word and and implicitely, i.e. without a
-closing indicator at the end of the word. However there are also use
-cases where the emphasis starts in the middle of the word and an
-explicit closing indicator is required.
+closing indicator at the end of the word. There are also use cases
+where the emphasis starts in the middle of the word and an explicit
+closing indicator is required.
 
 *** Opcodes
 **** ~begitalword~
@@ -103,9 +103,9 @@ that case both ~enditalword~ and ~enditalwithinword~ have to be defined.
 Many braille systems either handle emphasis using no contexts or
 otherwise by employing a combination of the letter, word and phrase
 contexts. So if a table defines any opcodes for the letter, word or
-phrase contexts then liblouis ignores all opcodes that define emphasis
-with no context. In other words contrary to previous versions of
-liblouis there is no fallback behaviour.
+phrase contexts then liblouis will signal an error for opcodes that
+define emphasis with no context. In other words contrary to previous
+versions of liblouis there is no fallback behaviour.
 
 As a consequence of this is that there will only be emphasis for a
 context when the table defines it. So for example when defining a
