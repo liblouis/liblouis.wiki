@@ -6,7 +6,7 @@ multiple ways of doing the same things. Things like switching modes
 and such should all be defined in the tables and not hardcoded as is
 currently done, sometimes multiple ways.
 
-* change tables in the middle of a translation
+* Change tables in the middle of a translation
 Working with BrailleBlaster has indicated the need for a feature that
 would be very useful, the ability to change tables in the middle of a
 translation. The current setup, modes and such, is inadequate. This
@@ -26,6 +26,6 @@ sends LibLouis one paragraph at a time and UEB has rules that specify
 when emphasis spans multiple paragraphs. Possible stopgap is addition
 parameters affecting emphasis indicators.
 
-* Windows build fails.
+* Windows build fails
 * Lack of communication
 Lack of communication of what is being done.
