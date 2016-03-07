@@ -1,5 +1,22 @@
 Discussion points for LibLouis conference call.
 
+* Table of Contents 							:TOC:
+ - [[#integration-of-ueb-changes][Integration of UEB changes]]
+ - [[#backward-compatibility][Backward compatibility]]
+ - [[#change-tables-in-the-middle-of-a-translation][Change tables in the middle of a translation]]
+ - [[#code-bloat][Code bloat]]
+ - [[#emphases-across-multiple-text-elements][Emphases across multiple text elements]]
+ - [[#windows-build-fails][Windows build fails]]
+ - [[#lack-of-communication][Lack of communication]]
+
+* Integration of UEB changes
+Not all of Mikes changes seem to have been merged into the
+feature/ueb_update branch and the changes that have been integrated
+seem to break existing tables. With all these changes already pending
+(which might have been a mistake) the liblouis maintainers decided to
+also change and stream line the opcode names. So we really need to
+merge before things grow apart too much.
+
 * Backward compatibility
 is overly difficult due to the things being hardcoded, sometimes in
 multiple ways of doing the same things. Things like switching modes
