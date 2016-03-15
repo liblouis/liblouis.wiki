@@ -1,4 +1,6 @@
 * Table of Contents 							:TOC:
+ - [[#introduction][Introduction]]
+ - [[#emphasis-class][Emphasis class]]
  - [[#contexts][Contexts]]
    - [[#none][None]]
    - [[#letter][Letter]]
@@ -7,6 +9,7 @@
    - [[#in-the-middle-of-a-word][In the middle of a word]]
  - [[#fallback-behaviour][Fallback behaviour]]
 
+* Introduction
 In many braille systems emphasis such as bold, italics or underline is
 indicated using special dot patterns that mark the start and often
 also the end. For some languages these braille indicators differ
