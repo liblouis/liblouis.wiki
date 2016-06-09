@@ -197,7 +197,7 @@ help with the migration:
 | ~len*phrase~      | ~lenemphphrase *~        |
 
 Note that ~firstletter*~ and ~begemphword *~ do not exactly behave the
-same way. ~firstletter*~ is explicitely meant for emphasis indication
+same way. ~firstletter*~ was explicitely meant for emphasis indication
 within a word. ~begemphword~ on the other hand is really used to
 indicate emphasis on words where the emphasis is shorter than a
 phrase. If the emphasis starts within a word however the indicator
