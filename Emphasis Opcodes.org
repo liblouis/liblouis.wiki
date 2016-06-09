@@ -8,6 +8,7 @@
    - [[#phrase][Phrase]]
    - [[#in-the-middle-of-a-word][In the middle of a word]]
  - [[#fallback-behaviour][Fallback behaviour]]
+ - [[#upgrade-from-previous-versions][Upgrade from previous versions]]
 
 * Introduction
 In many braille systems emphasis such as bold, italics or underline is
@@ -176,3 +177,28 @@ As a consequence of this is that there will only be emphasis for a
 context when the table defines it. So for example when defining a
 braille dot pattern for phrases and not for words liblouis will not
 indicate emphasis on words that aren't part of a phrase.
+
+* Upgrade from previous versions
+With the introduction of the new emphasis functionality the opcodes
+were renamed to make their intent more clear. If you are upgrading a
+table from an older version of Liblouis the following table should
+help with the migration:
+
+| Old opcode        | New opcode               |
+|-------------------+--------------------------|
+|                   | ~begemph *~              |
+|                   | ~endemph *~              |
+| ~singleletter*~   | ~emphletter *~           |
+| ~firstletter*~    | ~begemphword *~          |
+| ~lastletter*~     | ~endemphword *~          |
+| ~firstword*~      | ~begemphphrase *~        |
+| ~lastword*before~ | ~endemphphrase * before~ |
+| ~lastword*after~  | ~endemphphrase * after~  |
+| ~len*phrase~      | ~lenemphphrase *~        |
+
+Note that ~firstletter*~ and ~begemphword *~ do not exactly behave the
+same way. ~firstletter*~ is explicitely meant for emphasis indication
+within a word. ~begemphword~ on the other hand is really used to
+indicate emphasis on words where the emphasis is shorter than a
+phrase. If the emphasis starts within a word however the indicator
+defined with ~begemphword~ is also used.
