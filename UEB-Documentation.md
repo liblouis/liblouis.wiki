@@ -1,3 +1,5 @@
+This page is outdated. For information on the new UEB opcodes see https://github.com/liblouis/liblouis/wiki/Emphasis-Opcodes
+
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-generate-toc again -->
 **Table of Contents**
 
