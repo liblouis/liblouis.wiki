@@ -15,7 +15,7 @@ copyrights:
 ** Translation tables
 
 #+NAME: translation-tables
-#+BEGIN_SRC shell :file-ext csv
+#+BEGIN_SRC shell :file-ext csv :results silent
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | sort -k2
 #+END_SRC
@@ -23,10 +23,11 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 #+RESULTS: translation-tables
 [[file:translation-tables.csv]]
 
-As you can see there are 261 tables and quite a few of them are
-already licensed under LGPLv2.1+ or the copyright to them is owned by
-organizations or people that have agreed to relicense. The tricky
-tables are the ones that have no license and no copyright.
+In the [[file:translation-tables.csv][resulting csv]] you can see
+there are 261 tables and quite a few of them are already licensed
+under LGPLv2.1+ or the copyright to them is owned by organizations or
+people that have agreed to relicense. The tricky tables are the ones
+that have no license and no copyright.
 
 ** Hyphenation tables
 
