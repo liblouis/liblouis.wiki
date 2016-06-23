@@ -14,13 +14,13 @@ copyrights:
 
 ** Translation tables
 
-#+BEGIN_SRC shell :results org table
+#+NAME: translation-tables
+#+BEGIN_SRC shell
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | sort -k2
 #+END_SRC
 
-
-#+BEGIN_SRC org
+#+RESULTS: translation-tables
 | bg.ctb                                   | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
 | boxes.ctb                                | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
 | da-chardefs8.cti                         | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
@@ -282,7 +282,6 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | sk-sk-g1.utb                             | UNKNOWN                             | SIGN                                                                                                                                                                                                                                          |
 | ukmaths_unicode_defs.cti                 | UNKNOWN                             | SIGN                                                                                                                                                                                                                                          |
 | fi.utb                                   | UNKNOWN                             | symbol                                                                                                                                                                                                                                        |
-#+END_SRC
 
 As you can see there are 261 tables and quite a few of them are
 already licensed under LGPLv2.1+ or the copyright to them is owned by
@@ -301,12 +300,13 @@ With the hyphenation dictionaries the situation doesn't look so good.
 Possibly manual inspection of the revision history will reveal who was
 the author and hence the copyright owner
 
+#+NAME: hyphenation-tables
 #+BEGIN_SRC shell
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.dic' --machine * | sort -k2
 #+END_SRC
 
-#+RESULTS:
+#+RESULTS: hyphenation-tables
 | hyph_cs_CZ.dic | UNKNOWN | *No copyright* |
 | hyph_da_DK.dic | UNKNOWN | *No copyright* |
 | hyph_de_DE.dic | UNKNOWN | *No copyright* |
