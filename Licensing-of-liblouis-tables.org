@@ -21,6 +21,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 #+END_SRC
 
 #+RESULTS: translation-tables
+
 | bg.ctb                                   | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
 | boxes.ctb                                | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
 | da-chardefs8.cti                         | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
@@ -307,6 +308,7 @@ licensecheck --copyright --check='\.dic' --machine * | sort -k2
 #+END_SRC
 
 #+RESULTS: hyphenation-tables
+
 | hyph_cs_CZ.dic | UNKNOWN | *No copyright* |
 | hyph_da_DK.dic | UNKNOWN | *No copyright* |
 | hyph_de_DE.dic | UNKNOWN | *No copyright* |
