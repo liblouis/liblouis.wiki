@@ -14,11 +14,13 @@ copyrights:
 
 ** Translation tables
 
-#+BEGIN_SRC shell
+#+BEGIN_SRC shell :results org table
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | sort -k2
 #+END_SRC
 
+#+RESULTS:
+#+BEGIN_SRC org
 | bg.ctb                                   | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
 | boxes.ctb                                | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
 | da-chardefs8.cti                         | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
@@ -280,6 +282,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | sk-sk-g1.utb                             | UNKNOWN                             | SIGN                                                                                                                                                                                                                                          |
 | ukmaths_unicode_defs.cti                 | UNKNOWN                             | SIGN                                                                                                                                                                                                                                          |
 | fi.utb                                   | UNKNOWN                             | symbol                                                                                                                                                                                                                                        |
+#+END_SRC
 
 As you can see there are 261 tables and quite a few of them are
 already licensed under LGPLv2.1+ or the copyright to them is owned by
