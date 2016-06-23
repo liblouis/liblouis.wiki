@@ -19,7 +19,7 @@ cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | sort -k2
 #+END_SRC
 
-#+RESULTS:
+
 #+BEGIN_SRC org
 | bg.ctb                                   | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
 | boxes.ctb                                | GENERATED FILE                      | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                               |
