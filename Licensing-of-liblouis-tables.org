@@ -12,22 +12,35 @@ tables. Let's have a look at the licensing situation with the tables.
 We can use a code analysis tool to query the licenses and the
 copyrights:
 
-** Translation tables
+** Tables licensed under LGPLv3+
 
-#+NAME: translation-tables
-#+BEGIN_SRC shell :file-ext csv
+#+NAME: LGPLv3-tables
+#+BEGIN_SRC shell :file-ext csv :results silent
 cd ~/src/liblouis/tables
-licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | sort -k2
+licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep 'LGPL (v3 or later)'
 #+END_SRC
 
-#+RESULTS: translation-tables
-[[file:translation-tables.csv]]
+[[file:LGPLv3-tables.csv][Tables licensed under LGPLv3+]]
 
-In the [[file:translation-tables.csv][resulting csv]] you can see
-there are 261 tables and quite a few of them are already licensed
-under LGPLv2.1+ or the copyright to them is owned by organizations or
-people that have agreed to relicense. The tricky tables are the ones
-that have no license and no copyright.
+** Tables licensed under LGPLv2.1+
+
+#+NAME: LGPLv21-tables
+#+BEGIN_SRC shell :file-ext csv :results silent
+cd ~/src/liblouis/tables
+licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep 'LGPL (v2.1 or later)'
+#+END_SRC
+
+[[file:LGPLv21-tables.csv][Tables licensed under LGPLv2.1+]]
+
+** Tables licensed under some other license
+
+#+NAME: Other-license-tables
+#+BEGIN_SRC shell :file-ext csv :results silent
+cd ~/src/liblouis/tables
+licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep -v 'LGPL (v2.1 or later)' | grep -v 'LGPL (v3 or later)'
+#+END_SRC
+
+[[file:Other-license-tables.csv][Tables licensed under some other license]]
 
 ** Hyphenation tables
 
@@ -37,25 +50,10 @@ revision history will reveal who was the author and hence the
 copyright owner
 
 #+NAME: hyphenation-tables
-#+BEGIN_SRC shell :file-ext csv
+#+BEGIN_SRC shell :file-ext csv :results silent
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.dic' --machine * | sort -k2
 #+END_SRC
 
-#+RESULTS: hyphenation-tables
 [[file:hyphenation-tables.csv]]
-
-* Cleared tables
-
-So we can take all [[file:cleared-tables.csv][tables that are LPGLv2.1+ already]] or are owned by a
-party that has agreed to re-license.
-
-#+NAME: cleared-tables
-#+BEGIN_SRC shell :file-ext csv
-cd ~/src/liblouis/tables
-licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep 'LGPL (v2.1 or later)'
-#+END_SRC
-
-#+RESULTS: cleared-tables
-[[file:cleared-tables.csv]]
 
