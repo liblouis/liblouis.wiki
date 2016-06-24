@@ -1,6 +1,25 @@
 countries.cti	LGPL (v2.1 or later)	1995-2004 The BRLTTY Team. All rights reserved
 is.ctb	LGPL (v2.1 or later)	1995-2008 The BRLTTY Developers
 sv-1996.ctb	LGPL (v2.1 or later)	1995-2009 The BRLTTY Developers
+chardefs.cti	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+compress.cti	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+controlchars.cti	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+en-us-brf.dis	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+en-us-g1.ctb	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+en-us-g2.ctb	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+nemeth_edit.ctb	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+printables.cti	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+us-table.dis	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+en-us-interline.ctb	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
+UEBC-g2.ctb	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com
+cy-cy-g2.ctb	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+da-dk.dis	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+nemethdefs.cti	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+marburg_edit.ctb	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+ukmaths_edit.ctb	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
+marburg.ctb	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
+nemeth.ctb	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
+ukmaths.ctb	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
 cy-cy-g1.utb	LGPL (v2.1 or later)	2004 ViewPlus Technologies, inc., www.viewplustech.com / 1995-2004 The BRLTTY Team
 en-gb-g1.utb	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team
 en-us-mathtext.ctb	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team
@@ -14,6 +33,29 @@ UEBC-g1.utb	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplust
 uni-text.dis	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team
 de-de.dis	LGPL (v2.1 or later)	2004 ViewPlus Technologies, inc., www.viewplustech.com / 1995-2004 The BRLTTY Team. All rights reserved
 no-no-generic.ctb	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team. All rights reserved
+ru-ru.dis	LGPL (v2.1 or later)	2007-2008 ViewPlus Technologies, Inc. www.viewplus.com
+ru-ru-g1.utb	LGPL (v2.1 or later)	2007-2008 ViewPlus Technologies, Inc. www.viewplus.com
+marburg_single_cell_defs.cti	LGPL (v2.1 or later)	2008 JJB Software, Inc. www.jjb-software.com
+marburg_unicode_defs.cti	LGPL (v2.1 or later)	2008 JJB Software, Inc. www.jjb-software.com
+unicodedefs.cti	LGPL (v2.1 or later)	2008 JJB Software, Inc. www.jjb-software.com
+corrections.cti	LGPL (v2.1 or later)	2009 JJB Software, Inc. www.jjb-software.com
+ukmaths_unicode_defs.cti	LGPL (v2.1 or later)	2009 JJB Software, Inc. www.jjb-software.com
+de-ch-accents.cti	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-chardefs6.cti	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-chardefs8.cti	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-ch-g0.utb	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-ch-g1.ctb	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-ch-g2.ctb	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-de-accents.cti	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-de-g0.utb	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-de-g1.ctb	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-de-g2.ctb	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-eurobrl6.dis	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-eurobrl6u.dis	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-g0-core.uti	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-g1-core.cti	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+de-g2-core.cti	LGPL (v2.1 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
+unicode.dis	LGPL (v2.1 or later)	2010 JJB Software, Inc. www.jjb-software.com
 ar-ar-g1.utb	LGPL (v2.1 or later)	2011-2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team
 hu-chardefs.cti	LGPL (v2.1 or later)	2011-2014 IT Foundation for the Visually Impaired - Hungary. /www.infoalap.hu
 hu-backtranslate-correction.dis	LGPL (v2.1 or later)	2011-2014 IT Foundation for the Visually Impaired - Hungary. www.infoalap.hu
@@ -26,8 +68,27 @@ latinLetterDef6Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hamee
 latinLetterDef8Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
 loweredDigits6Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
 loweredDigits8Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
+en-GB-g2.ctb	LGPL (v2.1 or later)	2012,2014 Paul Wood <paulw.torchtrust@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+nl-BE.dis	LGPL (v2.1 or later)	2012 Bert Frees <bertfrees@gmail.com>
 hu-hu-comp8.ctb	LGPL (v2.1 or later)	2012 IT Foundation for the Visually Impaired - Hungary. www.infoalap.hu / 1999-2011 the BRLTTY Team
 iu-ca-g1.ctb	LGPL (v2.1 or later)	2012, maintained Greg Kearney, gkearney@gmail.com
+Cz-Cz-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+en-us-comp6.ctb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+en-us-comp8.ctb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+en-us-compbrl.ctb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+Es-Es-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+gr-bb.ctb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+gr-gr-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+it-it-comp6.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+Lv-Lv-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+Pl-Pl-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+pt-pt-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+Se-Se-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+eurodefs.cti	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2008 JJB Software, Inc. www.jjb-software.com
+ukchardefs.cti	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2008 JJB Software, Inc. www.jjb-software.com
+ukmaths_single_cell_defs.cti	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2009 JJB Software, Inc. www.jjb-software.com
+sk-sk-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2009 JJB Software, Inc. www.jjb-software.com / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com
+sl-si-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2009 JJB Software, Inc. www.jjb-software.com / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com
 fr-bfu-comp6.utb	LGPL (v2.1 or later)	2012 Michel Such <michel.such@free.fr> / 1995-2004 The BRLTTY Team
 fr-bfu-comp8.utb	LGPL (v2.1 or later)	2012 Michel Such <michel.such@free.fr> / 1995-2004 The BRLTTY Team
 fr-ca-g1.utb	LGPL (v2.1 or later)	2012 Nicolas Pitre <nico@cam.org> / 1995-2004 The BRLTTY Team
@@ -35,14 +96,34 @@ Fr-Ca-g2.ctb	LGPL (v2.1 or later)	2012 Nicolas Pitre <nico@cam.org> / 1995-2004 
 Fr-Fr-g2.ctb	LGPL (v2.1 or later)	2012 Nicolas Pitre <nico@cam.org> / 1995-2004 The BRLTTY Team
 fr-fr-g1.utb	LGPL (v2.1 or later)	2012 Nicolas Pitre <nico@cam.org> / 1995-2004 The BRLTTY Team. All rights reserved
 fr-bfu-g2.ctb	LGPL (v2.1 or later)	2012 Nicolas Pitre <nico@cam.org> / 2012 Michel Such <michel.such@free.fr> / 1995-2004 The BRLTTY Team
+pt-pt-comp8.ctb	LGPL (v2.1 or later)	2012 Rui Fontes <rui.fontes@tiflotecnia.com> / 2012 Mesar Hameed <mesar.hameed@gmail.com>
 litdigits6Dots.uti	LGPL (v2.1 or later)	2013-2014 Mesar Hameed <mesar.hameed@gmail.com>
+sk-sk.utb	LGPL (v2.1 or later)	2013 Mesar Hameed <mesar.hameed@gmail.com> / 2007-2008 ViewPlus Technologies, Inc. www.viewplus.com
+da-ansi8.dis	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-chardefs6.cti	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-common6.uti	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-g16.utb	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-g18.utb	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-g26.ctb	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-g26-patches.cti	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-g28caps.cti	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-g28.ctb	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-g28-patches.cti	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-g2core.cti	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
+da-dk-nocaps.uti	LGPL (v2.1 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
 afr-za-g1.ctb	LGPL (v2.1 or later)	2014, Greg Kearney <gkearney@gmail.com>
 sot-za-g1.ctb	LGPL (v2.1 or later)	2014, Greg Kearney <gkearney@gmail.com>
 tsn-za-g1.ctb	LGPL (v2.1 or later)	2014, Greg Kearney <gkearney@gmail.com>
 chr-us-g1.ctb	LGPL (v2.1 or later)	2014, Greg Kearney, gkearney@gmail.com
 haw-us-g1.ctb	LGPL (v2.1 or later)	2014, Greg Kearney, gkearney@gmail.com
 mao-nz-g1.ctb	LGPL (v2.1 or later)	2014, Greg Kearney, gkearney@gmail.com
+ga-g1.utb	LGPL (v2.1 or later)	2014 Ronan McGuirk, <ronan.p.mcguirk@gmail.com>
+ga-g2.ctb	LGPL (v2.1 or later)	2014 Ronan McGuirk, <ronan.p.mcguirk@gmail.com>
+zh-tw.ctb	LGPL (v2.1 or later)	2015,2016 Coscell Kao <coscell@gmail.com> / 2004-2006 JJB Software, Inc. www.jjb-software.com
 vi-g1.ctb	LGPL (v2.1 or later)	2015 Harri Pasanen <harri@mpaja.com> / 2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team
+no-no-chardefs6.uti	LGPL (v2.1 or later)	2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/ / 2009 Lars Bjørndal <lars@handytech.no> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+en-ueb-g1.ctb	LGPL (v2.1 or later)	2016 Joseph Lee <joseph.lee22590@gmail.com> / 2016 American Printing House for the Blind, Inc. www.aph.org / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+en-ueb-g2.ctb	LGPL (v2.1 or later)	2016 Joseph Lee <joseph.lee22590@gmail.com> / 2016 American Printing House for the Blind, Inc. www.aph.org / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
 sk-chardefs.cti	LGPL (v2.1 or later)	2016 Peter Vagner <peter.v@datagate.sk> / 2014 Branislav Mamojka <mamojka@unss.sk>
 sk-g1.ctb	LGPL (v2.1 or later)	2016 Peter Vagner <peter.v@datagate.sk> / 2014 Branislav Mamojka <mamojka@unss.sk>
 sk-translation.cti	LGPL (v2.1 or later)	2016 Peter Vagner <peter.v@datagate.sk> / 2014 Branislav Mamojka <mamojka@unss.sk>
@@ -72,38 +153,8 @@ se-se.ctb	LGPL (v2.1 or later) GENERATED FILE	1995-2010 The BRLTTY Developers
 hr.ctb	LGPL (v2.1 or later) GENERATED FILE	2008-2008 The BRLTTY Developers / 2005 Sébastien Sablé
 sl-si-comp8.ctb	LGPL (v2.1 or later) GENERATED FILE	2008-2008 The BRLTTY Developers / 2005 Sébastien Sablé
 he.ctb	LGPL (v2.1 or later) GENERATED FILE	2014 Adi Kushnir <adikushnir@gmail.com> / 2012 Mesar Hameed <mesar.hameed@gmail.com> / 2009 Samuel Thibault <samuel.thibault@ens-lyon.org> / 1995-2009 The BRLTTY Developers
-chardefs.cti	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-compress.cti	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-controlchars.cti	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-en-us-brf.dis	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-en-us-g1.ctb	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-en-us-g2.ctb	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-nemeth_edit.ctb	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-printables.cti	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-us-table.dis	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-en-us-interline.ctb	LGPL (v3 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
-marburg_edit.ctb	LGPL (v3 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-ukmaths_edit.ctb	LGPL (v3 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
-marburg.ctb	LGPL (v3 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
-nemeth.ctb	LGPL (v3 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
-ukmaths.ctb	LGPL (v3 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
 pt-pt-g2.ctb	LGPL (v3 or later)	2009 Carlos Ferreira <cferreira9886@gmail.com>
 is-chardefs8.cti	LGPL (v3 or later)	2009 INIB (Iceland National Institute for the Blind)
-de-ch-accents.cti	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-chardefs6.cti	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-chardefs8.cti	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-ch-g0.utb	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-ch-g1.ctb	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-ch-g2.ctb	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-de-accents.cti	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-de-g0.utb	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-de-g1.ctb	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-de-g2.ctb	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-eurobrl6.dis	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-eurobrl6u.dis	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-g0-core.uti	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-g1-core.cti	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
-de-g2-core.cti	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
 braille-patterns.cti	LGPL (v3 or later)	2010, 2011 DocArch <http:www.docarch.be>
 es-chardefs.cti	LGPL (v3 or later)	2010, 2011 DocArch <http:www.docarch.be>
 es-g1.ctb	LGPL (v3 or later)	2010, 2011 DocArch <http:www.docarch.be>
@@ -147,18 +198,6 @@ ko-g1.ctb	LGPL (v3 or later)	2013 Joseph Lee <joseph.lee22590@gmail.com> / 2012 
 ko-g1-rules.cti	LGPL (v3 or later)	2013 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mhameed@src.gnome.org> / 1995-2012 The BRLTTY Team
 nl-g0.utb	LGPL (v3 or later)	2014-2015 Bert Frees / 2014 CBB <http:www.cbb.nl> / 2010-2011 DocArch <http:www.docarch.be>
 nl-old-g0.utb	LGPL (v3 or later)	2014-2015 Bert Frees / 2014 CBB <http:www.cbb.nl> / 2010-2011 DocArch <http:www.docarch.be>
-da-ansi8.dis	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-chardefs6.cti	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-common6.uti	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-g16.utb	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-g18.utb	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-g26.ctb	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-g26-patches.cti	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-g28caps.cti	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-g28.ctb	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-g28-patches.cti	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-g2core.cti	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
-da-dk-nocaps.uti	LGPL (v3 or later)	2014, Bue Vester-Andersen <bue@vester-andersen.dk>
 nl-BE-g0.utb	LGPL (v3 or later)	2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010, 2011 DocArch <http:www.docarch.be>
 nl-chardefs.uti	LGPL (v3 or later)	2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010, 2011 DocArch <http:www.docarch.be>
 nl-NL-chardefs.cti	LGPL (v3 or later)	2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010, 2011 DocArch <http:www.docarch.be>
@@ -200,62 +239,23 @@ ko-2006.cti	LGPL (v3 or later) GENERATED FILE	2014 Joseph Lee <joseph.lee22590@g
 gurumuki.cti	LGPL (v3 or later) GENERATED FILE	2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India
 kannada.cti	LGPL (v3 or later) GENERATED FILE	2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India
 eo-g1-x-system.ctb	LGPL (v3 or later)	*No copyright*
-nemethdefs.cti	UNKNOWN	2006-2014 ViewPlus Technologies and Abilitiessoft
-pt-pt-g1.utb	UNKNOWN	2009 ViewPlus Technologies, Inc. www.viewplus.com and
+zh-hk.ctb	UNKNOWN	2009 KM Yuen, Keny Yuen, Alex Ho and Eric Yip / 2009 JJB Software, Inc. www.jjb-software.com
 ca-chardefs.cti	UNKNOWN	2010 DocArch <http:www.docarch.be>
 ca-g1.ctb	UNKNOWN	2010 DocArch <http:www.docarch.be>
 es-new.dis	UNKNOWN	2010 DocArch <http:www.docarch.be>
 es-old.dis	UNKNOWN	2010 DocArch <http:www.docarch.be>
 ar-fa.utb	UNKNOWN	2011 Mesar Hameed <mesar.hameed@gmail.com> / 2011 Abdolamir Banisaeid <saedjan at gmail.com>
 et-g0.utb	UNKNOWN	2012 liblouis authors, Jürgen Dengo <jyrgen.dengo@gmail.com> / 1999-2006 # The BRLTTY Team
-pt-pt-comp8.ctb	UNKNOWN	2012 Rui Fontes <rui.fontes@tiflotecnia.com> / 2012 Mesar Hameed <mesar.hameed@gmail.com>
 ethio-g1.ctb	UNKNOWN	2012 This file is part of liblouis.
-ga-g1.utb	UNKNOWN	2014 Ronan McGuirk, <ronan.p.mcguirk@gmail.com>
-ga-g2.ctb	UNKNOWN	2014 Ronan McGuirk, <ronan.p.mcguirk@gmail.com>
 no-no-latinLetterDef6Dots_diacritics.uti	UNKNOWN	2015, Jostein Austvik Jacobsen <josteinaj@gmail.com>
 no-no-comp8.ctb	UNKNOWN	2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/ / 2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1995-2004 The BRLTTY Team
-zh-tw.ctb	UNKNOWN	2016-5 # U.S. English 8 dot Computer braille table
-it-it-comp6.utb	UNKNOWN	2356-6-14-2356 x00A9 punctuation « 236 left-pointing double quotation mark x00AB
-Lv-Lv-g1.utb	UNKNOWN	2356-6-14-2356 x00A9 punctuation « 45-2356 left-pointing double angle quotation x00AB
-no-no-chardefs6.uti	UNKNOWN	236-14-356 # x00A9 sign ® 236-1235-356 # Registered trademark
-gr-gr-g1.utb	UNKNOWN	5-14 x00A9
-Es-Es-g1.utb	UNKNOWN	6-14-135-1234-13456-1235-24-1245-125-2345 x00A9
-Se-Se-g1.utb	UNKNOWN	6-14-135-1234-13456-1235-24-1245-125-2345 x00A9 punctuation « 45-2356 left pointing double angle x00AB
 aw-in-g1.utb	UNKNOWN	*No copyright*
 br-in-g1.utb	UNKNOWN	*No copyright*
-corrections.cti	UNKNOWN	*No copyright*
-cy-cy-g2.ctb	UNKNOWN	*No copyright*
-Cz-Cz-g1.utb	UNKNOWN	*No copyright*
-da-dk.dis	UNKNOWN	*No copyright*
-en-GB-g2.ctb	UNKNOWN	*No copyright*
-en-ueb-g1.ctb	UNKNOWN	*No copyright*
-en-ueb-g2.ctb	UNKNOWN	*No copyright*
-en-us-comp6.ctb	UNKNOWN	*No copyright*
-en-us-comp8.ctb	UNKNOWN	*No copyright*
-en-us-compbrl.ctb	UNKNOWN	*No copyright*
-gr-bb.ctb	UNKNOWN	*No copyright*
 kh-in-g1.utb	UNKNOWN	*No copyright*
-marburg_single_cell_defs.cti	UNKNOWN	*No copyright*
-nl-BE.dis	UNKNOWN	*No copyright*
 no-no-8dot-fallback-6dot-g0.utb	UNKNOWN	*No copyright*
 no-no-8dot.utb	UNKNOWN	*No copyright*
 no-no-g0.utb	UNKNOWN	*No copyright*
 no-no-g1.ctb	UNKNOWN	*No copyright*
 no-no-g2.ctb	UNKNOWN	*No copyright*
 no-no-g3.ctb	UNKNOWN	*No copyright*
-Pl-Pl-g1.utb	UNKNOWN	*No copyright*
-ru-ru.dis	UNKNOWN	*No copyright*
-ru-ru-g1.utb	UNKNOWN	*No copyright*
-sk-sk.utb	UNKNOWN	*No copyright*
-sl-si-g1.utb	UNKNOWN	*No copyright*
-UEBC-g2.ctb	UNKNOWN	*No copyright*
-ukmaths_single_cell_defs.cti	UNKNOWN	*No copyright*
-unicodedefs.cti	UNKNOWN	*No copyright*
-unicode.dis	UNKNOWN	*No copyright*
-zh-hk.ctb	UNKNOWN	*No copyright*
-eurodefs.cti	UNKNOWN	sign
-ukchardefs.cti	UNKNOWN	sign
-marburg_unicode_defs.cti	UNKNOWN	SIGN
-sk-sk-g1.utb	UNKNOWN	SIGN
-ukmaths_unicode_defs.cti	UNKNOWN	SIGN
 fi.utb	UNKNOWN	symbol
