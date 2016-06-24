@@ -15,6 +15,18 @@ uni-text.dis	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplus
 de-de.dis	LGPL (v2.1 or later)	2004 ViewPlus Technologies, inc., www.viewplustech.com / 1995-2004 The BRLTTY Team. All rights reserved
 no-no-generic.ctb	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team. All rights reserved
 ar-ar-g1.utb	LGPL (v2.1 or later)	2011-2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team
+hu-chardefs.cti	LGPL (v2.1 or later)	2011-2014 IT Foundation for the Visually Impaired - Hungary. /www.infoalap.hu
+hu-backtranslate-correction.dis	LGPL (v2.1 or later)	2011-2014 IT Foundation for the Visually Impaired - Hungary. www.infoalap.hu
+hu-exceptionwords.cti	LGPL (v2.1 or later)	2011-2014 IT Foundation for the Visually Impaired - Hungary. www.infoalap.hu
+hu-hu-g1.ctb	LGPL (v2.1 or later)	2011-2014 IT Foundation for the Visually Impaired - Hungary. www.infoalap.hu
+digits6DotsPlusDot6.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
+digits6Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
+digits8Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
+latinLetterDef6Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
+latinLetterDef8Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
+loweredDigits6Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
+loweredDigits8Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
+hu-hu-comp8.ctb	LGPL (v2.1 or later)	2012 IT Foundation for the Visually Impaired - Hungary. www.infoalap.hu / 1999-2011 the BRLTTY Team
 iu-ca-g1.ctb	LGPL (v2.1 or later)	2012, maintained Greg Kearney, gkearney@gmail.com
 fr-bfu-comp6.utb	LGPL (v2.1 or later)	2012 Michel Such <michel.such@free.fr> / 1995-2004 The BRLTTY Team
 fr-bfu-comp8.utb	LGPL (v2.1 or later)	2012 Michel Such <michel.such@free.fr> / 1995-2004 The BRLTTY Team
@@ -23,7 +35,7 @@ Fr-Ca-g2.ctb	LGPL (v2.1 or later)	2012 Nicolas Pitre <nico@cam.org> / 1995-2004 
 Fr-Fr-g2.ctb	LGPL (v2.1 or later)	2012 Nicolas Pitre <nico@cam.org> / 1995-2004 The BRLTTY Team
 fr-fr-g1.utb	LGPL (v2.1 or later)	2012 Nicolas Pitre <nico@cam.org> / 1995-2004 The BRLTTY Team. All rights reserved
 fr-bfu-g2.ctb	LGPL (v2.1 or later)	2012 Nicolas Pitre <nico@cam.org> / 2012 Michel Such <michel.such@free.fr> / 1995-2004 The BRLTTY Team
-litdigits6Dots.uti	LGPL (v2.1 or later)	2013-2014, Mesar Hameed <mesar.hameed@gmail.com>
+litdigits6Dots.uti	LGPL (v2.1 or later)	2013-2014 Mesar Hameed <mesar.hameed@gmail.com>
 afr-za-g1.ctb	LGPL (v2.1 or later)	2014, Greg Kearney <gkearney@gmail.com>
 sot-za-g1.ctb	LGPL (v2.1 or later)	2014, Greg Kearney <gkearney@gmail.com>
 tsn-za-g1.ctb	LGPL (v2.1 or later)	2014, Greg Kearney <gkearney@gmail.com>
@@ -75,6 +87,7 @@ ukmaths_edit.ctb	LGPL (v3 or later)	2004-2008 ViewPlus Technologies, Inc. www.vi
 marburg.ctb	LGPL (v3 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
 nemeth.ctb	LGPL (v3 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
 ukmaths.ctb	LGPL (v3 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team
+pt-pt-g2.ctb	LGPL (v3 or later)	2009 Carlos Ferreira <cferreira9886@gmail.com>
 is-chardefs8.cti	LGPL (v3 or later)	2009 INIB (Iceland National Institute for the Blind)
 de-ch-accents.cti	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
 de-chardefs6.cti	LGPL (v3 or later)	2009 SBS Schweizerische Bibliothek für Blinde und Sehbehinderte
@@ -187,33 +200,20 @@ ko-2006.cti	LGPL (v3 or later) GENERATED FILE	2014 Joseph Lee <joseph.lee22590@g
 gurumuki.cti	LGPL (v3 or later) GENERATED FILE	2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India
 kannada.cti	LGPL (v3 or later) GENERATED FILE	2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India
 eo-g1-x-system.ctb	LGPL (v3 or later)	*No copyright*
-no-no-comp8.ctb	UNKNOWN	2004 ViewPlus Technologies, inc., www.viewplustech.com . / 1995-2004 The BRLTTY Team. All rights reserved
 nemethdefs.cti	UNKNOWN	2006-2014 ViewPlus Technologies and Abilitiessoft
-pt-pt-g2.ctb	UNKNOWN	2009 Carlos Ferreira <cferreira9886@gmail.com>
 pt-pt-g1.utb	UNKNOWN	2009 ViewPlus Technologies, Inc. www.viewplus.com and
 ca-chardefs.cti	UNKNOWN	2010 DocArch <http:www.docarch.be>
 ca-g1.ctb	UNKNOWN	2010 DocArch <http:www.docarch.be>
 es-new.dis	UNKNOWN	2010 DocArch <http:www.docarch.be>
 es-old.dis	UNKNOWN	2010 DocArch <http:www.docarch.be>
-hu-backtranslate-correction.dis	UNKNOWN	2011-2014, IT Foundation for the Visually Impaired - Hungary. Homepage: www.infoalap.hu
-hu-chardefs.cti	UNKNOWN	2011-2014, IT Foundation for the Visually Impaired - Hungary. Homepage: www.infoalap.hu
-hu-exceptionwords.cti	UNKNOWN	2011-2014, IT Foundation for the Visually Impaired - Hungary. Homepage: www.infoalap.hu
-hu-hu-g1.ctb	UNKNOWN	2011-2014, IT Foundation for the Visually Impaired - Hungary. Homepage: www.infoalap.hu
 ar-fa.utb	UNKNOWN	2011 Mesar Hameed <mesar.hameed@gmail.com> / 2011 Abdolamir Banisaeid <saedjan at gmail.com>
-digits6DotsPlusDot6.uti	UNKNOWN	2012-2014, Mesar Hameed <mesar.hameed@gmail.com>
-digits6Dots.uti	UNKNOWN	2012-2014, Mesar Hameed <mesar.hameed@gmail.com>
-digits8Dots.uti	UNKNOWN	2012-2014, Mesar Hameed <mesar.hameed@gmail.com>
-latinLetterDef6Dots.uti	UNKNOWN	2012-2014, Mesar Hameed <mesar.hameed@gmail.com>
-latinLetterDef8Dots.uti	UNKNOWN	2012-2014, Mesar Hameed <mesar.hameed@gmail.com>
-loweredDigits6Dots.uti	UNKNOWN	2012-2014, Mesar Hameed <mesar.hameed@gmail.com>
-loweredDigits8Dots.uti	UNKNOWN	2012-2014, Mesar Hameed <mesar.hameed@gmail.com>
-hu-hu-comp8.ctb	UNKNOWN	2012 IT Foundation for the Visually Impaired - Hungary. Homepage: www.infoalap.hu / 1999-2011 the BRLTTY Team
 et-g0.utb	UNKNOWN	2012 liblouis authors, Jürgen Dengo <jyrgen.dengo@gmail.com> / 1999-2006 # The BRLTTY Team
 pt-pt-comp8.ctb	UNKNOWN	2012 Rui Fontes <rui.fontes@tiflotecnia.com> / 2012 Mesar Hameed <mesar.hameed@gmail.com>
 ethio-g1.ctb	UNKNOWN	2012 This file is part of liblouis.
 ga-g1.utb	UNKNOWN	2014 Ronan McGuirk, <ronan.p.mcguirk@gmail.com>
 ga-g2.ctb	UNKNOWN	2014 Ronan McGuirk, <ronan.p.mcguirk@gmail.com>
 no-no-latinLetterDef6Dots_diacritics.uti	UNKNOWN	2015, Jostein Austvik Jacobsen <josteinaj@gmail.com>
+no-no-comp8.ctb	UNKNOWN	2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/ / 2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1995-2004 The BRLTTY Team
 zh-tw.ctb	UNKNOWN	2016-5 # U.S. English 8 dot Computer braille table
 it-it-comp6.utb	UNKNOWN	2356-6-14-2356 x00A9 punctuation « 236 left-pointing double quotation mark x00AB
 Lv-Lv-g1.utb	UNKNOWN	2356-6-14-2356 x00A9 punctuation « 45-2356 left-pointing double angle quotation x00AB
