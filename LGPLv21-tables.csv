@@ -93,6 +93,15 @@ hy.ctb	LGPL (v2.1 or later) GENERATED FILE	1995-2008 The BRLTTY Developers
 is.ctb	LGPL (v2.1 or later)	1995-2008 The BRLTTY Developers
 it-it-comp6.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
 iu-ca-g1.ctb	LGPL (v2.1 or later)	2012, maintained Greg Kearney, gkearney@gmail.com
+ko-2006.cti	LGPL (v2.1 or later) GENERATED FILE	2014 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mhameed@src.gnome.org> / 1995-2012 The BRLTTY Team
+ko-2006-g1.ctb	LGPL (v2.1 or later)	2014 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mhameed@src.gnome.org> / 1995-2012 The BRLTTY Team
+ko-2006-g2.ctb	LGPL (v2.1 or later)	2014 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mhameed@src.gnome.org> / 1995-2012 The BRLTTY Team
+ko-chars.cti	LGPL (v2.1 or later) GENERATED FILE	2013-2014 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mhameed@src.gnome.org> / 1995-2012 The BRLTTY Team
+ko.cti	LGPL (v2.1 or later) GENERATED FILE	2013 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mesar.hameed@gmail.com> / 1995-2012 The BRLTTY Team
+ko-g1.ctb	LGPL (v2.1 or later)	2013 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mesar.hameed@gmail.com> / 1995-2012 The BRLTTY Team
+ko-g1-rules.cti	LGPL (v2.1 or later)	2013 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mhameed@src.gnome.org> / 1995-2012 The BRLTTY Team
+ko-g2.ctb	LGPL (v2.1 or later)	2013, 2014 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mesar.hameed@gmail.com> / 1995-2012 The BRLTTY Team
+ko-g2-rules.cti	LGPL (v2.1 or later)	2013, 2014 Joseph Lee <joseph.lee22590@gmail.com> / 2012 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2012 Mesar Hameed <mhameed@src.gnome.org> / 1995-2012 The BRLTTY Team
 latinLetterDef6Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
 latinLetterDef8Dots.uti	LGPL (v2.1 or later)	2012-2014 Mesar Hameed <mesar.hameed@gmail.com>
 litdigits6Dots.uti	LGPL (v2.1 or later)	2013-2014 Mesar Hameed <mesar.hameed@gmail.com>
