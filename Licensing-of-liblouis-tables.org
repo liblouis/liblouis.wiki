@@ -47,6 +47,15 @@ licensecheck --copyright --check='\.dic' --machine * | sort -k2
 
 * Cleared tables
 
-So we can take all tables that are LPGLv2.1+ alreay or are owned by a
+So we can take all [[file:cleared-tables.csv][tables that are LPGLv2.1+ already]] or are owned by a
 party that has agreed to re-license.
+
+#+NAME: cleared-tables
+#+BEGIN_SRC shell :file-ext csv
+cd ~/src/liblouis/tables
+licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep 'LGPL (v2.1 or later)'
+#+END_SRC
+
+#+RESULTS: cleared-tables
+[[file:cleared-tables.csv]]
 
