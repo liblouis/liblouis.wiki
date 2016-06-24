@@ -55,5 +55,5 @@ cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.dic' --machine * | sort -k2
 #+END_SRC
 
-[[file:hyphenation-tables.csv]]
+[[file:hyphenation-tables.csv][Hyphenation tables]]
 
