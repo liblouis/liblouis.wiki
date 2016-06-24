@@ -1,6 +1,3 @@
-#+TITLE: Licensing of liblouis tables
-#+DATE: <2016-06-23 Thu>
-#+AUTHOR: Christian Egli
 
 * The current situation
 
