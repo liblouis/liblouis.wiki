@@ -119,10 +119,18 @@ nemeth.ctb	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewpl
 nemethdefs.cti	LGPL (v2.1 or later)	2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
 nemeth_edit.ctb	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
 nl-BE.dis	LGPL (v2.1 or later)	2012 Bert Frees <bertfrees@gmail.com>
+no-no-8dot-fallback-6dot-g0.utb	LGPL (v2.1 or later)	2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/
+no-no-8dot.utb	LGPL (v2.1 or later)	2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/
 no-no-chardefs6.uti	LGPL (v2.1 or later)	2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/ / 2009 Lars Bjørndal <lars@handytech.no> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
+no-no-comp8.ctb	LGPL (v2.1 or later)	2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/ / 2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1995-2004 The BRLTTY Team
 no-no.dis	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team
+no-no-g0.utb	LGPL (v2.1 or later)	2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/ / 2009 Lars Bjørndal <lars@handytech.no> / 2005 ViewPlus Technologies, Inc. www.viewplus.com
+no-no-g1.ctb	LGPL (v2.1 or later)	2009 Lars Bjørndal <lars@handytech.no> / 2005 ViewPlus Technologies, Inc. www.viewplus.com
+no-no-g2.ctb	LGPL (v2.1 or later)	2009 Lars Bjørndal <lars@handytech.no> / 2005 ViewPlus Technologies, Inc. www.viewplus.com
+no-no-g3.ctb	LGPL (v2.1 or later)	2005, 2012 Lars Bjørndal <lars@handytech.no> / 2005 ViewPlus Technologies, Inc. www.viewplus.com
 no-no-generic.ctb	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team. All rights reserved
 no-no-generic.dis	LGPL (v2.1 or later)	2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team
+no-no-latinLetterDef6Dots_diacritics.uti	LGPL (v2.1 or later)	2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/
 Pl-Pl-g1.utb	LGPL (v2.1 or later)	2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com
 printables.cti	LGPL (v2.1 or later)	2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team
 pt-pt-comp8.ctb	LGPL (v2.1 or later)	2012 Rui Fontes <rui.fontes@tiflotecnia.com> / 2012 Mesar Hameed <mesar.hameed@gmail.com>
