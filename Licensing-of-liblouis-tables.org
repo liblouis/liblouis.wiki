@@ -186,6 +186,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | fi2.ctb                                  | LGPL (v2.1 or later) GENERATED FILE | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                 |
 | fi-fi-8dot.ctb                           | LGPL (v2.1 or later)                | 2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team                                                                                                                                              |
 | fi-fi.ctb                                | LGPL (v2.1 or later)                | 2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team                                                                                                                                              |
+| fi.utb                                   | LGPL (v2.1 or later)                | 2014,2015 Celia Library [[https:www.celia.fi]]                                                                                                                                                                                      |
 | fr-2007.ctb                              | LGPL (v2.1 or later) GENERATED FILE | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                 |
 | fr-bfu-comp6.utb                         | LGPL (v2.1 or later)                | 2012 Michel Such <michel.such@free.fr> / 1995-2004 The BRLTTY Team                                                                                                                                                              |
 | fr-bfu-comp8.utb                         | LGPL (v2.1 or later)                | 2012 Michel Such <michel.such@free.fr> / 1995-2004 The BRLTTY Team                                                                                                                                                              |
@@ -304,7 +305,6 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | es-new.dis      | UNKNOWN           | 2010 DocArch [[http:www.docarch.be]]                                                                |
 | es-old.dis      | UNKNOWN           | 2010 DocArch [[http:www.docarch.be]]                                                                |
 | ethio-g1.ctb    | UNKNOWN           | 2012, 2015 Mesar Hameed <mesar.hameed@gmail.com> / 2012 Dr. Tamru E. Belay <tamru@sympatico.ca> |
-| fi.utb          | UNKNOWN           | symbol                                                                                          |
 | zh-hk.ctb       | UNKNOWN           | 2009 KM Yuen, Keny Yuen, Alex Ho and Eric Yip / 2009 JJB Software, Inc. www.jjb-software.com    |
 
 ** Hyphenation tables
