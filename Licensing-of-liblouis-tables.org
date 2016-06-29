@@ -1,3 +1,10 @@
+* Table of Contents 							:TOC:
+ - [[#the-current-situation][The current situation]]
+   - [[#tables-licensed-under-lgplv3][Tables licensed under LGPLv3+]]
+   - [[#tables-licensed-under-lgplv21][Tables licensed under LGPLv2.1+]]
+   - [[#tables-licensed-under-some-other-license][Tables licensed under some other license]]
+   - [[#hyphenation-tables][Hyphenation tables]]
+ - [[#copyright-holders-to-ask][Copyright holders to ask]]
 
 * The current situation
 
@@ -331,9 +338,10 @@ licensecheck --copyright --check='\.dic' --machine * | sort -k2
 | hyph_ru.dic    | UNKNOWN | *No copyright* |
 | hyph_sv_SE.dic | UNKNOWN | *No copyright* |
 
-** Copyright holders to ask
+* Copyright holders to ask
 
-We have permission to change the license from the following copyright holders:
+Given that we have permission to change the license from the following
+copyright holders:
 
 #+NAME: Permissions
 | Aaron Cannon <cannona@fireantproductions.com>           |
@@ -349,22 +357,8 @@ We have permission to change the license from the following copyright holders:
 | The BRLTTY Team                                         |
 | ViewPlus Technologies, Inc. www.viewplus.com            |
 
-#+NAME: Copyright-holders-with-tables
-#+BEGIN_SRC clojure :results table :cache yes :var tables=LGPLv3-tables permissions=Permissions
-  (require '[clojure.string :as str])
-
-  (def owner-agrees (set (map first permissions)))
-
-  (defn extract-copyright-holders [copyright-holders]
-    (->> (str/split copyright-holders #"/")
-         (map str/trim)
-         (map #(str/replace % #"^[-,0-9 ]+" ""))))
-
-  (defn owner-and-table [[table _ copyright-holders]]
-    (map #(vector % table) (extract-copyright-holders copyright-holders)))
-
-  (reverse (sort-by #(count (second %)) (map (fn [[k v]] [k (map second v)]) (group-by first (filter (fn [[k v]] (when-not (owner-agrees k) [k v])) (mapcat owner-and-table tables))))))
-#+END_SRC
+We can then figure out the copyright holders that we still need
+permission with the respective tables that they own:
 
 #+RESULTS[860fab0734e15e01a1e782373863a9319eaa7d3f]: Copyright-holders-with-tables
 | National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India | (as-in-g1.utb aw-in-g1.utb be-in-g1.utb bengali.cti br-in-g1.utb devanagari.cti en-in-g1.ctb gu-in-g1.utb gujarati.cti gurumuki.cti hi-in-g1.utb ka-in-g1.utb kannada.cti kh-in-g1.utb ks-in-g1.utb malayalam.cti ml-in-g1.utb mn-in-g1.utb mr-in-g1.utb np-in-g1.utb or-in-g1.utb oriya.cti pu-in-g1.utb sa-in-g1.utb si-in-g1.utb ta-ta-g1.ctb te-in-g1.utb telugu.cti) |
@@ -388,4 +382,21 @@ We have permission to change the license from the following copyright holders:
 | Caterina Avoledo <catery81@yahoo.it>                                                       | (it-it-comp8.utb)                                                                                                                                                                                                                                                                                                                                                         |
 | Jürgen Dengo <jyrgen.dengo@gmail.com>                                                      | (et-g0.utb)                                                                                                                                                                                                                                                                                                                                                               |
 | Sreeja sreeja.param@gmail.com                                                              | (mn-MN.utb)                                                                                                                                                                                                                                                                                                                                                               |
+
+#+NAME: Copyright-holders-with-tables
+#+BEGIN_SRC clojure :results table :cache yes :var tables=LGPLv3-tables permissions=Permissions
+  (require '[clojure.string :as str])
+
+  (def owner-agrees (set (map first permissions)))
+
+  (defn extract-copyright-holders [copyright-holders]
+    (->> (str/split copyright-holders #"/")
+         (map str/trim)
+         (map #(str/replace % #"^[-,0-9 ]+" ""))))
+
+  (defn owner-and-table [[table _ copyright-holders]]
+    (map #(vector % table) (extract-copyright-holders copyright-holders)))
+
+  (reverse (sort-by #(count (second %)) (map (fn [[k v]] [k (map second v)]) (group-by first (filter (fn [[k v]] (when-not (owner-agrees k) [k v])) (mapcat owner-and-table tables))))))
+#+END_SRC
 
