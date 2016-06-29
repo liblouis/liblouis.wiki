@@ -383,20 +383,33 @@ permission with the respective tables that they own:
 | Jürgen Dengo <jyrgen.dengo@gmail.com>                                                      | (et-g0.utb)                                                                                                                                                                                                                                                                                                                                                               |
 | Sreeja sreeja.param@gmail.com                                                              | (mn-MN.utb)                                                                                                                                                                                                                                                                                                                                                               |
 
+The above table was created using the following piece of Clojure code:
+
 #+NAME: Copyright-holders-with-tables
 #+BEGIN_SRC clojure :results table :cache yes :var tables=LGPLv3-tables permissions=Permissions
   (require '[clojure.string :as str])
 
   (def owner-agrees (set (map first permissions)))
 
-  (defn extract-copyright-holders [copyright-holders]
+  (defn extract-copyright-holders
+    "Extract a sequence of copyright holders from a string as returned
+    by `licensecheck`"
+    [copyright-holders]
     (->> (str/split copyright-holders #"/")
          (map str/trim)
          (map #(str/replace % #"^[-,0-9 ]+" ""))))
 
-  (defn owner-and-table [[table _ copyright-holders]]
+  (defn owner-and-table
+    "Return a sequence of vectors of owners and the table that they have
+    copyrights on"
+    [[table _ copyright-holders]]
     (map #(vector % table) (extract-copyright-holders copyright-holders)))
 
-  (reverse (sort-by #(count (second %)) (map (fn [[k v]] [k (map second v)]) (group-by first (filter (fn [[k v]] (when-not (owner-agrees k) [k v])) (mapcat owner-and-table tables))))))
+  (reverse
+   (sort-by #(count (second %))
+            (map (fn [[k v]] [k (map second v)])
+                 (group-by first
+                           (filter (fn [[k v]] (when-not (owner-agrees k) [k v]))
+                                   (mapcat owner-and-table tables))))))
 #+END_SRC
 
