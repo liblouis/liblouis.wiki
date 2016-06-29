@@ -103,13 +103,12 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 ** Tables licensed under LGPLv2.1+
 
 #+NAME: LGPLv21-tables
-#+BEGIN_SRC shell :wrap
+#+BEGIN_SRC shell :cache yes
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep 'LGPL (v2.1 or later)'
 #+END_SRC
 
-#+RESULTS: LGPLv21-tables
-#+BEGIN_RESULTS
+#+RESULTS[fb9564c6c11a3490c012afb2f7675dc05b11c980]: LGPLv21-tables
 | afr-za-g1.ctb                            | LGPL (v2.1 or later)                | 2014, Greg Kearney <gkearney@gmail.com>                                                                                                                                                                                         |
 | ar-ar-g1.utb                             | LGPL (v2.1 or later)                | 2011-2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team                                                                                            |
 | bg.ctb                                   | LGPL (v2.1 or later) GENERATED FILE | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                 |
@@ -282,19 +281,16 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | vi.ctb                                   | LGPL (v2.1 or later) GENERATED FILE | 1995-2008 The BRLTTY Developers                                                                                                                                                                                                 |
 | vi-g1.ctb                                | LGPL (v2.1 or later)                | 2015 Harri Pasanen <harri@mpaja.com> / 2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team                                                                                                       |
 | zh-tw.ctb                                | LGPL (v2.1 or later)                | 2015,2016 Coscell Kao <coscell@gmail.com> / 2004-2006 JJB Software, Inc. www.jjb-software.com                                                                                                                                   |
-#+END_RESULTS
-
 
 ** Tables licensed under some other license
 
 #+NAME: Other-license-tables
-#+BEGIN_SRC shell :wrap
+#+BEGIN_SRC shell :cache yes
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep -v 'LGPL (v2.1 or later)' | grep -v 'LGPL (v3 or later)'
 #+END_SRC
 
-#+RESULTS: Other-license-tables
-#+BEGIN_RESULTS
+#+RESULTS[ace2286a3d62a53ccbeab061495831df5f615a05]: Other-license-tables
 | ar-fa.utb       | GPL (v3 or later) | 2011 Mesar Hameed <mesar.hameed@gmail.com> / 2011 Abdolamir Banisaeid <saedjan at gmail.com>    |
 | ca-chardefs.cti | UNKNOWN           | 2010 DocArch [[http:www.docarch.be]]                                                                |
 | ca-g1.ctb       | UNKNOWN           | 2010 DocArch [[http:www.docarch.be]]                                                                |
@@ -303,7 +299,6 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | ethio-g1.ctb    | UNKNOWN           | 2012, 2015 Mesar Hameed <mesar.hameed@gmail.com> / 2012 Dr. Tamru E. Belay <tamru@sympatico.ca> |
 | fi.utb          | UNKNOWN           | symbol                                                                                          |
 | zh-hk.ctb       | UNKNOWN           | 2009 KM Yuen, Keny Yuen, Alex Ho and Eric Yip / 2009 JJB Software, Inc. www.jjb-software.com    |
-#+END_RESULTS
 
 ** Hyphenation tables
 
@@ -313,13 +308,12 @@ revision history will reveal who was the author and hence the
 copyright owner
 
 #+NAME: hyphenation-tables
-#+BEGIN_SRC shell :wrap
+#+BEGIN_SRC shell :cache yes
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.dic' --machine * | sort -k2
 #+END_SRC
 
-#+RESULTS: hyphenation-tables
-#+BEGIN_RESULTS
+#+RESULTS[b0433e92167f099b6ec1c00b7dc5ca198bf3cce1]: hyphenation-tables
 | hyph_cs_CZ.dic | UNKNOWN | *No copyright* |
 | hyph_da_DK.dic | UNKNOWN | *No copyright* |
 | hyph_de_DE.dic | UNKNOWN | *No copyright* |
@@ -336,7 +330,6 @@ licensecheck --copyright --check='\.dic' --machine * | sort -k2
 | hyph_pt_PT.dic | UNKNOWN | *No copyright* |
 | hyph_ru.dic    | UNKNOWN | *No copyright* |
 | hyph_sv_SE.dic | UNKNOWN | *No copyright* |
-#+END_RESULTS
 
 ** Copyright holders to ask
 
@@ -357,7 +350,7 @@ We have permission to change the license from the following copyright holders:
 | ViewPlus Technologies, Inc. www.viewplus.com            |
 
 #+NAME: Copyright-holders-with-tables
-#+BEGIN_SRC clojure :results table :wrap :var tables=LGPLv3-tables permissions=Permissions
+#+BEGIN_SRC clojure :results table :cache yes :var tables=LGPLv3-tables permissions=Permissions
   (require '[clojure.string :as str])
 
   (def owner-agrees (set (map first permissions)))
@@ -373,8 +366,7 @@ We have permission to change the license from the following copyright holders:
   (reverse (sort-by #(count (second %)) (map (fn [[k v]] [k (map second v)]) (group-by first (filter (fn [[k v]] (when-not (owner-agrees k) [k v])) (mapcat owner-and-table tables))))))
 #+END_SRC
 
-#+RESULTS: Copyright-holders-with-tables
-#+BEGIN_RESULTS
+#+RESULTS[860fab0734e15e01a1e782373863a9319eaa7d3f]: Copyright-holders-with-tables
 | National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India | (as-in-g1.utb aw-in-g1.utb be-in-g1.utb bengali.cti br-in-g1.utb devanagari.cti en-in-g1.ctb gu-in-g1.utb gujarati.cti gurumuki.cti hi-in-g1.utb ka-in-g1.utb kannada.cti kh-in-g1.utb ks-in-g1.utb malayalam.cti ml-in-g1.utb mn-in-g1.utb mr-in-g1.utb np-in-g1.utb or-in-g1.utb oriya.cti pu-in-g1.utb sa-in-g1.utb si-in-g1.utb ta-ta-g1.ctb te-in-g1.utb telugu.cti) |
 | DocArch [[http:www.docarch.be]]                                                                | (braille-patterns.cti es-chardefs.cti es-g1.ctb es-translation.cti nl-BE-chardefs.cti nl-BE-g0.utb nl-BE-g1.ctb nl-chardefs.uti nl-g0.utb nl-NL-chardefs.cti nl-NL-g0.utb nl-NL-g1.ctb nl-NL-old-g0.utb nl-old-g0.utb wiskunde-chardefs.cti wiskunde.ctb wiskunde-translation.cti)                                                                                        |
 | Mohammed R. Ramadan <mramadan@nattiq.com>                                                  | (bh.ctb dra.ctb gon.ctb kok.ctb kru.ctb mun.ctb mwr.ctb ne.ctb pi.ctb ta.ctb tamil.cti)                                                                                                                                                                                                                                                                                   |
@@ -396,5 +388,4 @@ We have permission to change the license from the following copyright holders:
 | Caterina Avoledo <catery81@yahoo.it>                                                       | (it-it-comp8.utb)                                                                                                                                                                                                                                                                                                                                                         |
 | Jürgen Dengo <jyrgen.dengo@gmail.com>                                                      | (et-g0.utb)                                                                                                                                                                                                                                                                                                                                                               |
 | Sreeja sreeja.param@gmail.com                                                              | (mn-MN.utb)                                                                                                                                                                                                                                                                                                                                                               |
-#+END_RESULTS
 
