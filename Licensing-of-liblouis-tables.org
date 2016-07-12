@@ -8,13 +8,12 @@
 
 * The current situation
 
-Liblouis is currently licensed under LGPLv3+. We would like to change
-this to LGPLv2.1+. [[https://github.com/liblouis/liblouis/issues/26][Many of the contributors have given permission]] to
-re-license, but not all of them. The source code of the library has
-already been re-licensed to LGPLv2.1+, so we're moving on to the
-tables. Let's have a look at the licensing situation with the tables.
-We can use a code analysis tool to query the licenses and the
-copyrights:
+The next release of Liblouis will be licensed under LGPLv2.1+. [[https://github.com/liblouis/liblouis/issues/26][Many of
+the contributors have given permission]] to re-license, but not all of
+them. The source code of the library and many of the tables have been
+re-licensed to LGPLv2.1+. We can use a code analysis tool to see which
+tables are still using LGPLv3+ or any other license. The tool queries
+the licenses and the copyrights:
 
 ** Tables licensed under LGPLv3+
 
