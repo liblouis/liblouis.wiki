@@ -1,3 +1,34 @@
+## Documentation about metadata format and search API
+
+See website (TBD).
+
+## Standard metadata tags
+
+There is no official standard for the tags yet. The idea is to start using something and adapt if needed. More real use is needed to know the full requirements. Below is a tentative list of possible tags and their meaning. It's the tags that are currently being used in tables.
+
+- `#+locale`: The locale the braille code applies to. According to [RFC 5646](https://tools.ietf.org/html/rfc5646).
+- `#+type`: Type of braille code. Possible values are
+  - `literary` for regular text
+  - `computer` for computer braille (one-to-one mapping from braille symbol to print symbol)
+  - `math` for mathematical expressions
+- `#+contraction`: Contraction grade, according to a universal meaning. Possible values are
+  - `no`
+  - `full`
+- `#+grade`: Contraction grade, according to the local meaning, as a number. For example, for English braille `0` means computer braille and `1` means (literary) uncontracted, `1.5` means partially contracted and `2` is fully contracted. But for German braille `0` means (literary) uncontracted, `1` is partially contracted and `2` is fully contracted.
+- `#+dots`: `6` or `8`.
+- `#+hyphenation`: Whether or not the table includes a hyphenation table. `yes` or `no`.
+
+Other ideas are:
+
+- Unique identifier of braille code (possibly related to [DAISY standardisation work](https://github.com/daisy/epub-revision-a11y/wiki/Proposed-approach-for-Braille-metadata))
+- ...
+
+Note that various other metadata can be thought of, but is not necessarily suited for discovery. For example:
+
+- Pretty name/descriptions of braille code/table
+- Localized names/descriptions of braille code/table
+- Link to official documentation about the braille code
+
 ## See also
 
 - https://github.com/liblouis/liblouis/pull/41
@@ -5,7 +36,7 @@
 
 ## History
 
-This was extracted from the old wiki:
+The following was extracted from the old wiki. Note that there is a difference between the design described here and what is actually implemented at the moment.
 
 ### 6 Aug 2014
 
@@ -125,19 +156,19 @@ Bert said:
 > The API
 > -------
 > 
-> void lou_indexTables(char * tablePath);
+>     void lou_indexTables(char * tablePath);
 > 
->   Parses, analyzes and indexes all tables on tablePath. tablePath is a
->   colon-separated list of directories to search for tables. This
->   function must be called prior to lou_findTable(). Warning/error
->   messages are given when tables contain invalid or duplicate metadata
->   fields.
+> Parses, analyzes and indexes all tables on tablePath. tablePath is a
+> colon-separated list of directories to search for tables. This
+> function must be called prior to lou_findTable(). Warning/error
+> messages are given when tables contain invalid or duplicate metadata
+> fields.
 > 
-> char * lou_findTable(char * query);
+>     char * lou_findTable(char * query);
 > 
->   Finds the best match for a table query. Returns a string with the
->   table name. Returns NULL if no match can be found. Warning/error
->   messages are given when the query is invalid.
+> Finds the best match for a table query. Returns a string with the
+> table name. Returns NULL if no match can be found. Warning/error
+> messages are given when the query is invalid.
 > 
 > 
 > The match algorithm
