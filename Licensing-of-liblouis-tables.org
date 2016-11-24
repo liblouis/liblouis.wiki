@@ -1,4 +1,5 @@
 * Table of Contents 							:TOC:
+ - [[#introduction][Introduction]]
  - [[#the-current-situation][The current situation]]
    - [[#tables-licensed-under-lgplv3][Tables licensed under LGPLv3+]]
    - [[#tables-licensed-under-lgplv21][Tables licensed under LGPLv2.1+]]
@@ -6,14 +7,27 @@
    - [[#hyphenation-tables][Hyphenation tables]]
  - [[#copyright-holders-to-ask][Copyright holders to ask]]
 
+* Introduction
+Since the dawn of time liblouis has been licensed under the [[https://www.gnu.org/licenses/lgpl.html][LGPLv3+]].
+Some distributors that would like to include liblouis have problems
+with this due to how [[http://www.internationallawoffice.com/Newsletters/IT-Internet/International/Osborne-Clarke/Open-source-software-and-patents-how-the-GPLv3-affects-patent-portfolios][GPLv3 affects patent portfolios]]. For example
+Amazon will not include liblouis on the Kindle or Google will not ship
+it with Android if it is licensed under LGPLv3+.
+
+For that reason we decided to re-license liblouis under [[https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html][LGPLv2.1+]],
+almost the same license but without the provisions on software
+patents.
+
 * The current situation
 
-The next release of Liblouis will be licensed under LGPLv2.1+. [[https://github.com/liblouis/liblouis/issues/26][Many of
-the contributors have given permission]] to re-license, but not all of
-them. The source code of the library and many of the tables have been
-re-licensed to LGPLv2.1+. We can use a code analysis tool to see which
-tables are still using LGPLv3+ or any other license. The tool queries
-the licenses and the copyrights:
+Liblouis the library is now licensed under LGPLv2.1+. Most of the
+Braille tables are also licensed under LGPLv2.1+.
+
+[[https://github.com/liblouis/liblouis/issues/26][Many of the contributors have given permission]] to re-license, but not
+all of them. All the source code of the library and many of the tables
+have been re-licensed to LGPLv2.1+. We can use a code analysis tool to
+see which tables are still using LGPLv3+ or any other license. The
+tool queries the licenses and the copyrights:
 
 ** Tables licensed under LGPLv3+
 
