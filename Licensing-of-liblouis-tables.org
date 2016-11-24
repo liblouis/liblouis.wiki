@@ -356,7 +356,7 @@ copyright holders:
 | Bert Frees                                              |
 | Bert Frees <bertfrees@gmail.com>                        |
 | Brailcom, o.p.s                                         |
-| CBB [[http:www.cbb.nl]]                                 |
+| CBB [[http:www.cbb.nl]]                                     |
 | DINAKAR T.D. <td.dinkar@gmail.com>                      |
 | David Reynolds <dkreynolds@ntlworld.com>                |
 | JJB Software, Inc. www.jjb-software.com                 |
@@ -367,6 +367,7 @@ copyright holders:
 | Samuel Thibault <samuel.thibault@ens-lyon.org>          |
 | The BRLTTY Team                                         |
 | ViewPlus Technologies, Inc. www.viewplus.com            |
+| Dipendra Manocha d@saksham.org                          |
 
 We can then figure out the copyright holders that we still need
 permission with the respective tables that they own:
@@ -384,7 +385,6 @@ permission with the respective tables that they own:
 | Braille Section Team, Anna Centenary Library, Chennai Shankar <brailleacl@gmail.com>       |  1 | (ta-ta-g1.ctb)                                                                                                                                                                                                                                                                                                                                                            |
 | Aliminator83@gmail.com                                                                     |  1 | (de-de-comp8.ctb)                                                                                                                                                                                                                                                                                                                                                         |
 | Simone Dal Maso <simone.dalmaso@gmail.com>                                                 |  1 | (it-it-comp8.utb)                                                                                                                                                                                                                                                                                                                                                         |
-| Dipendra Manocha d@saksham.org                                                             |  1 | (mn-MN.utb)                                                                                                                                                                                                                                                                                                                                                               |
 | Carlos Ferreira <cferreira9886@gmail.com>                                                  |  1 | (pt-pt-g2.ctb)                                                                                                                                                                                                                                                                                                                                                            |
 | Harpo Sp. z o. o. <info@harpo.com.pl>                                                      |  1 | (pl-pl-comp8.ctb)                                                                                                                                                                                                                                                                                                                                                         |
 | Caterina Avoledo <catery81@yahoo.it>                                                       |  1 | (it-it-comp8.utb)                                                                                                                                                                                                                                                                                                                                                         |
