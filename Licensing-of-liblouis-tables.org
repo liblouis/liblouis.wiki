@@ -14,9 +14,10 @@ with this due to how [[http://www.internationallawoffice.com/Newsletters/IT-Inte
 Amazon will not include liblouis on the Kindle or Google will not ship
 it with Android if it is licensed under LGPLv3+.
 
-For that reason we decided to re-license liblouis under [[https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html][LGPLv2.1+]],
-almost the same license but without the provisions on software
-patents.
+For that reason we decided to re-license liblouis under an older
+version of the LGPL (namely [[https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html][LGPLv2.1+]]), almost the same license, that
+provides the same freedoms to the user, but without the provisions on
+software patents.
 
 * The current situation
 
