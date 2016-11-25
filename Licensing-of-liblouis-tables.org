@@ -369,6 +369,8 @@ copyright holders:
 | The BRLTTY Team                                         |
 | ViewPlus Technologies, Inc. www.viewplus.com            |
 | Dipendra Manocha d@saksham.org                          |
+| Shankar Subbiah S <shankar@agateinfotek.in>             |
+| DINAKAR T.D. <td.dinkar@gmail.com>                      |
 
 We can then figure out the copyright holders that we still need
 permission with the respective tables that they own:
