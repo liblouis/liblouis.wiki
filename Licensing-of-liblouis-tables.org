@@ -359,9 +359,11 @@ copyright holders:
 | Bert Frees                                                                   |
 | Bert Frees <bertfrees@gmail.com>                                             |
 | Brailcom, o.p.s                                                              |
-| CBB [[http:www.cbb.nl]]                                                          |
+| Braille Section Team, Anna Centenary Library, Chennai <brailleacl@gmail.com> |
+| CBB <http:www.cbb.nl>                                                        |
 | DINAKAR T.D. <td.dinkar@gmail.com>                                           |
 | David Reynolds <dkreynolds@ntlworld.com>                                     |
+| Dipendra Manocha d@saksham.org                                               |
 | JJB Software, Inc. www.jjb-software.com                                      |
 | Jan Halousek <merit@login.cz>                                                |
 | Leon Ungier <Leon.Ungier@ViewPlus.com>                                       |
@@ -370,18 +372,15 @@ copyright holders:
 | Samuel Thibault <samuel.thibault@ens-lyon.org>                               |
 | The BRLTTY Team                                                              |
 | ViewPlus Technologies, Inc. www.viewplus.com                                 |
-| Dipendra Manocha d@saksham.org                                               |
-| Braille Section Team, Anna Centenary Library, Chennai <brailleacl@gmail.com> |
 
 We can then figure out the copyright holders that we still need
 permission with the respective tables that they own:
 
-#+RESULTS[4b6355effd4628046c795646ba8dd7d255fbaee9]: Copyright-holders-with-tables
+#+RESULTS[164b8f0bf4b8f3eb8a76da8ca080cf0dcc6bd5a9]: Copyright-holders-with-tables
 | National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India | 28 | (as-in-g1.utb aw-in-g1.utb be-in-g1.utb bengali.cti br-in-g1.utb devanagari.cti en-in-g1.ctb gu-in-g1.utb gujarati.cti gurumuki.cti hi-in-g1.utb ka-in-g1.utb kannada.cti kh-in-g1.utb ks-in-g1.utb malayalam.cti ml-in-g1.utb mn-in-g1.utb mr-in-g1.utb np-in-g1.utb or-in-g1.utb oriya.cti pu-in-g1.utb sa-in-g1.utb si-in-g1.utb ta-ta-g1.ctb te-in-g1.utb telugu.cti) |
 | DocArch <http:www.docarch.be>                                                              | 11 | (braille-patterns.cti es-chardefs.cti es-g1.ctb es-translation.cti nl-BE-g0.utb nl-chardefs.uti nl-g0.utb nl-NL-g0.utb wiskunde-chardefs.cti wiskunde.ctb wiskunde-translation.cti)                                                                                                                                                                                       |
 | Igor B. Poretsky <poretsky@mlbox.ru>                                                       |  4 | (ru-chardefs.cti ru-compbrl.ctb ru-letters.dis ru-litbrl.ctb)                                                                                                                                                                                                                                                                                                             |
 | Dedicon <http:www.dedicon.nl>                                                              |  4 | (nl-BE-g0.utb nl-chardefs.uti nl-g0.utb nl-NL-g0.utb)                                                                                                                                                                                                                                                                                                                     |
-| CBB <http:www.cbb.nl>                                                                      |  4 | (nl-BE-g0.utb nl-chardefs.uti nl-g0.utb nl-NL-g0.utb)                                                                                                                                                                                                                                                                                                                     |
 | Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                                    |  2 | (sr-chardefs.cti sr-g1.ctb)                                                                                                                                                                                                                                                                                                                                               |
 | INIB (Iceland National Institute for the Blind)                                            |  2 | (is-chardefs6.cti is-chardefs8.cti)                                                                                                                                                                                                                                                                                                                                       |
 | Tsengel Maidar tsengel@digitalsunngo.org of Digital Sun Accessible Technology Development  |  1 | (mn-MN.utb)                                                                                                                                                                                                                                                                                                                                                               |
