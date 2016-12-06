@@ -374,13 +374,14 @@ copyright holders:
 | National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India |
 | Peter Engström <peter.engstrom@indexbraille.com>                                           |
 | Samuel Thibault <samuel.thibault@ens-lyon.org>                                             |
+| Sreeja sreeja.param@gmail.com                                                              |
 | The BRLTTY Team                                                                            |
 | ViewPlus Technologies, Inc. www.viewplus.com                                               |
 
 We can then figure out the copyright holders that we still need
 permission with the respective tables that they own:
 
-#+RESULTS[8b1b3840c6563356e4f28fa6bbac5977c0e5cdcc]: Copyright-holders-with-tables
+#+RESULTS[a3b2a124c2abce72785579a17db3be5e40e6dc3f]: Copyright-holders-with-tables
 | DocArch <http:www.docarch.be>                                                             | 12 | (braille-patterns.cti es-chardefs.cti es-g1.ctb es-translation.cti nl-BE-g0.utb nl-chardefs.uti nl-g0.utb nl-NL-g0.utb unicode-braille.utb wiskunde-chardefs.cti wiskunde.ctb wiskunde-translation.cti) |
 | Igor B. Poretsky <poretsky@mlbox.ru>                                                      |  4 | (ru-chardefs.cti ru-compbrl.ctb ru-letters.dis ru-litbrl.ctb)                                                                                                                                           |
 | Dedicon <http:www.dedicon.nl>                                                             |  4 | (nl-BE-g0.utb nl-chardefs.uti nl-g0.utb nl-NL-g0.utb)                                                                                                                                                   |
@@ -393,7 +394,6 @@ permission with the respective tables that they own:
 | Harpo Sp. z o. o. <info@harpo.com.pl>                                                     |  1 | (pl-pl-comp8.ctb)                                                                                                                                                                                       |
 | Caterina Avoledo <catery81@yahoo.it>                                                      |  1 | (it-it-comp8.utb)                                                                                                                                                                                       |
 | Jürgen Dengo <jyrgen.dengo@gmail.com>                                                     |  1 | (et-g0.utb)                                                                                                                                                                                             |
-| Sreeja sreeja.param@gmail.com                                                             |  1 | (mn-MN.utb)                                                                                                                                                                                             |
 
 The above table was created using the following piece of Clojure code:
 
