@@ -77,6 +77,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 #+RESULTS[fb9564c6c11a3490c012afb2f7675dc05b11c980]: LGPLv21-tables
 | afr-za-g1.ctb                            | LGPL (v2.1 or later)                | 2014, Greg Kearney <gkearney@gmail.com>                                                                                                                                                                                         |
 | ar-ar-g1.utb                             | LGPL (v2.1 or later)                | 2011-2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004 ViewPlus Technologies, Inc., www.viewplustech.com / 1995-2004 The BRLTTY Team                                                                                            |
+| ar-fa.utb                                | LGPL (v2.1 or later)                | 2011 Mesar Hameed <mesar.hameed@gmail.com> / 2011 Abdolamir Banisaeid <saedjan at gmail.com>                                                                                                                                    |
 | as-in-g1.utb                             | LGPL (v2.1 or later)                | 2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India                                                                                                                                 |
 | aw-in-g1.utb                             | LGPL (v2.1 or later)                | 2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India                                                                                                                                 |
 | be-in-g1.utb                             | LGPL (v2.1 or later)                | 2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India                                                                                                                                 |
@@ -148,6 +149,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | en-ueb-chardefs.uti                      | LGPL (v2.1 or later)                | 2016 American Printing House for the Blind, Inc. www.aph.org / 2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 The BRLTTY Team                           |
 | en-ueb-g1.ctb                            | LGPL (v2.1 or later)                | 2016 Joseph Lee <joseph.lee22590@gmail.com> / 2016 American Printing House for the Blind, Inc. www.aph.org / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com         |
 | en-ueb-g2.ctb                            | LGPL (v2.1 or later)                | 2016 Joseph Lee <joseph.lee22590@gmail.com> / 2016 American Printing House for the Blind, Inc. www.aph.org / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com         |
+| en-ueb-math.ctb                          | LGPL (v2.1 or later)                | 2016 American Printing House for the Blind, Inc. www.aph.org                                                                                                                                                                    |
 | en-us-brf.dis                            | LGPL (v2.1 or later)                | 2004-2006 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com / 1999-2006 # The BRLTTY Team                                                                                        |
 | en-us-comp6.ctb                          | LGPL (v2.1 or later)                | 2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com                                                                         |
 | en-us-comp8.ctb                          | LGPL (v2.1 or later)                | 2012 Mesar Hameed <mesar.hameed@gmail.com> / 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com                                                                         |
@@ -311,13 +313,12 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 #+END_SRC
 
 #+RESULTS[ace2286a3d62a53ccbeab061495831df5f615a05]: Other-license-tables
-| ar-fa.utb       | GPL (v3 or later) | 2011 Mesar Hameed <mesar.hameed@gmail.com> / 2011 Abdolamir Banisaeid <saedjan at gmail.com>    |
-| ca-chardefs.cti | UNKNOWN           | 2010 DocArch [[http:www.docarch.be]]                                                            |
-| ca-g1.ctb       | UNKNOWN           | 2010 DocArch [[http:www.docarch.be]]                                                            |
-| es-new.dis      | UNKNOWN           | 2010 DocArch [[http:www.docarch.be]]                                                            |
-| es-old.dis      | UNKNOWN           | 2010 DocArch [[http:www.docarch.be]]                                                            |
-| ethio-g1.ctb    | UNKNOWN           | 2012, 2015 Mesar Hameed <mesar.hameed@gmail.com> / 2012 Dr. Tamru E. Belay <tamru@sympatico.ca> |
-| zh-hk.ctb       | UNKNOWN           | 2009 KM Yuen, Keny Yuen, Alex Ho and Eric Yip / 2009 JJB Software, Inc. www.jjb-software.com    |
+| ca-chardefs.cti | UNKNOWN | 2010 DocArch <http:www.docarch.be>                                                              |
+| ca-g1.ctb       | UNKNOWN | 2010 DocArch <http:www.docarch.be>                                                              |
+| es-new.dis      | UNKNOWN | 2010 DocArch <http:www.docarch.be>                                                              |
+| es-old.dis      | UNKNOWN | 2010 DocArch <http:www.docarch.be>                                                              |
+| ethio-g1.ctb    | UNKNOWN | 2012, 2015 Mesar Hameed <mesar.hameed@gmail.com> / 2012 Dr. Tamru E. Belay <tamru@sympatico.ca> |
+| zh-hk.ctb       | UNKNOWN | 2009 KM Yuen, Keny Yuen, Alex Ho and Eric Yip / 2009 JJB Software, Inc. www.jjb-software.com    |
 
 ** Hyphenation tables
 
