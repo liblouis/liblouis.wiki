@@ -32,6 +32,8 @@ Note that various other metadata can be thought of, but is not necessarily suite
 - Pretty name/descriptions of braille code/table
 - Localized names/descriptions of braille code/table
 - Link to official documentation about the braille code
+- Author
+- License, copyright
 
 ## See also
 
