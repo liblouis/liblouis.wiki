@@ -17,6 +17,10 @@ There is no official standard for the tags yet. The idea is to start using somet
 - `#+grade`: Contraction grade, according to the local meaning, as a number. For example, for English braille `0` means computer braille and `1` means (literary) uncontracted, `1.5` means partially contracted and `2` is fully contracted. But for German braille `0` means (literary) uncontracted, `1` is partially contracted and `2` is fully contracted.
 - `#+dots`: `6` or `8`.
 - `#+hyphenation`: Whether or not the table includes a hyphenation table. `yes` or `no`.
+- `#+direction`: Whether the table is suited for forward or backward translation or both.
+  - `forward`
+  - `backward`
+  - `both`
 
 Other ideas are:
 
@@ -28,6 +32,8 @@ Note that various other metadata can be thought of, but is not necessarily suite
 - Pretty name/descriptions of braille code/table
 - Localized names/descriptions of braille code/table
 - Link to official documentation about the braille code
+- Author
+- License, copyright
 
 ## See also
 
