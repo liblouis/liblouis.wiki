@@ -39,24 +39,23 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 #+END_SRC
 
 #+RESULTS[985143b627a97b50a64f6067f6d2d29bd4186dc1]: LGPLv3-tables
-| Es-Es-G0.utb     | LGPL (v3 or later) | 2012 José Enrique Fernández del Campo and Juan Carlos Buño Suárez <quetzatl@eresmas.net>                                                                                       |
-| et-g0.utb        | LGPL (v3 or later) | 2012 Mesar Hameed <mesar.hameed@gmail.com> / 2012 Jürgen Dengo <jyrgen.dengo@gmail.com> / 1999-2006 The BRLTTY Team                                                            |
-| is-chardefs6.cti | LGPL (v3 or later) | 2010 INIB (Iceland National Institute for the Blind)                                                                                                                           |
-| is-chardefs8.cti | LGPL (v3 or later) | 2009 INIB (Iceland National Institute for the Blind)                                                                                                                           |
-| it-it-comp8.utb  | LGPL (v3 or later) | 2012,2016 Simone Dal Maso <simone.dalmaso@juvox.it> / 2011 Caterina Avoledo <catery81@yahoo.it>                                                                                |
-| mn-MN.utb        | LGPL (v3 or later) | 2015,2016 Tsengel Maidar tsengel@digitalsunngo.org of Digital Sun Accessible Technology Development / 2015 Sreeja sreeja.param@gmail.com / 2015 Dipendra Manocha d@saksham.org |
-| nl-BE-g0.utb     | LGPL (v3 or later) | 2015, 2016 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010, 2011 DocArch <http:www.docarch.be>                                             |
-| nl-chardefs.uti  | LGPL (v3 or later) | 2015, 2016 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010, 2011 DocArch <http:www.docarch.be>                                             |
-| nl-g0.utb        | LGPL (v3 or later) | 2015, 2016 Dedicon <http:www.dedicon.nl> / 2014-2015 Bert Frees / 2014 CBB <http:www.cbb.nl> / 2010-2011 DocArch <http:www.docarch.be>                                         |
-| nl-NL-g0.utb     | LGPL (v3 or later) | 2015, 2016 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010, 2011 DocArch <http:www.docarch.be>                                             |
-| pl-pl-comp8.ctb  | LGPL (v3 or later) | 2015 Harpo Sp. z o. o. <info@harpo.com.pl>                                                                                                                                     |
-| pt-pt-g2.ctb     | LGPL (v3 or later) | 2009 Carlos Ferreira <cferreira9886@gmail.com>                                                                                                                                 |
-| ru-chardefs.cti  | LGPL (v3 or later) | 2013 Igor B. Poretsky <poretsky@mlbox.ru>                                                                                                                                      |
-| ru-compbrl.ctb   | LGPL (v3 or later) | 2013 Igor B. Poretsky <poretsky@mlbox.ru>                                                                                                                                      |
-| ru-letters.dis   | LGPL (v3 or later) | 2013 Igor B. Poretsky <poretsky@mlbox.ru>                                                                                                                                      |
-| ru-litbrl.ctb    | LGPL (v3 or later) | 2013 Igor B. Poretsky <poretsky@mlbox.ru>                                                                                                                                      |
-| sr-chardefs.cti  | LGPL (v3 or later) | 2011 Peter Engström <peter.engstrom@indexbraille.com> / 2011 Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                                                           |
-| sr-g1.ctb        | LGPL (v3 or later) | 2011 Peter Engström <peter.engstrom@indexbraille.com> / 2011 Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                                                           |
+| Es-Es-G0.utb     | LGPL (v3 or later) | 2012 José Enrique Fernández del Campo and Juan Carlos Buño Suárez <quetzatl@eresmas.net>                                               |
+| et-g0.utb        | LGPL (v3 or later) | 2012 Mesar Hameed <mesar.hameed@gmail.com> / 2012 Jürgen Dengo <jyrgen.dengo@gmail.com> / 1999-2006 The BRLTTY Team                    |
+| is-chardefs6.cti | LGPL (v3 or later) | 2010 INIB (Iceland National Institute for the Blind)                                                                                   |
+| is-chardefs8.cti | LGPL (v3 or later) | 2009 INIB (Iceland National Institute for the Blind)                                                                                   |
+| it-it-comp8.utb  | LGPL (v3 or later) | 2012,2016 Simone Dal Maso <simone.dalmaso@juvox.it> / 2011 Caterina Avoledo <catery81@yahoo.it>                                        |
+| nl-BE-g0.utb     | LGPL (v3 or later) | 2015, 2016 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010, 2011 DocArch <http:www.docarch.be>     |
+| nl-chardefs.uti  | LGPL (v3 or later) | 2015, 2016 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010, 2011 DocArch <http:www.docarch.be>     |
+| nl-g0.utb        | LGPL (v3 or later) | 2015, 2016 Dedicon <http:www.dedicon.nl> / 2014-2015 Bert Frees / 2014 CBB <http:www.cbb.nl> / 2010-2011 DocArch <http:www.docarch.be> |
+| nl-NL-g0.utb     | LGPL (v3 or later) | 2015, 2016 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010, 2011 DocArch <http:www.docarch.be>     |
+| pl-pl-comp8.ctb  | LGPL (v3 or later) | 2015 Harpo Sp. z o. o. <info@harpo.com.pl>                                                                                             |
+| pt-pt-g2.ctb     | LGPL (v3 or later) | 2009 Carlos Ferreira <cferreira9886@gmail.com>                                                                                         |
+| ru-chardefs.cti  | LGPL (v3 or later) | 2013 Igor B. Poretsky <poretsky@mlbox.ru>                                                                                              |
+| ru-compbrl.ctb   | LGPL (v3 or later) | 2013 Igor B. Poretsky <poretsky@mlbox.ru>                                                                                              |
+| ru-letters.dis   | LGPL (v3 or later) | 2013 Igor B. Poretsky <poretsky@mlbox.ru>                                                                                              |
+| ru-litbrl.ctb    | LGPL (v3 or later) | 2013 Igor B. Poretsky <poretsky@mlbox.ru>                                                                                              |
+| sr-chardefs.cti  | LGPL (v3 or later) | 2011 Peter Engström <peter.engstrom@indexbraille.com> / 2011 Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                   |
+| sr-g1.ctb        | LGPL (v3 or later) | 2011 Peter Engström <peter.engstrom@indexbraille.com> / 2011 Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                   |
 
 ** Tables licensed under LGPLv2.1+
 
@@ -217,6 +216,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | ks-in-g1.utb                             | LGPL (v2.1 or later)                | 2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India                                                                                                                                 |
 | latinLetterDef6Dots.uti                  | LGPL (v2.1 or later)                | 2012-2014 Mesar Hameed <mesar.hameed@gmail.com>                                                                                                                                                                                 |
 | latinLetterDef8Dots.uti                  | LGPL (v2.1 or later)                | 2012-2014 Mesar Hameed <mesar.hameed@gmail.com>                                                                                                                                                                                 |
+| litdigits6DotsPlusDot6.uti               | LGPL (v2.1 or later)                | 2017 Victor Montalvao <vsmontalvao@gmail.com>                                                                                                                                                                                   |
 | litdigits6Dots.uti                       | LGPL (v2.1 or later)                | 2013-2014 Mesar Hameed <mesar.hameed@gmail.com>                                                                                                                                                                                 |
 | loweredDigits6Dots.uti                   | LGPL (v2.1 or later)                | 2012-2014 Mesar Hameed <mesar.hameed@gmail.com>                                                                                                                                                                                 |
 | loweredDigits8Dots.uti                   | LGPL (v2.1 or later)                | 2012-2014 Mesar Hameed <mesar.hameed@gmail.com>                                                                                                                                                                                 |
@@ -230,6 +230,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | marburg_unicode_defs.cti                 | LGPL (v2.1 or later)                | 2008 JJB Software, Inc. www.jjb-software.com                                                                                                                                                                                    |
 | ml-in-g1.utb                             | LGPL (v2.1 or later)                | 2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India                                                                                                                                 |
 | mn-in-g1.utb                             | LGPL (v2.1 or later)                | 2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India                                                                                                                                 |
+| mn-MN.utb                                | LGPL (v2.1 or later)                | 2015,2016 Tsengel Maidar tsengel@digitalsunngo.org of Digital Sun Accessible Technology Development / 2015 Sreeja sreeja.param@gmail.com / 2015 Dipendra Manocha d@saksham.org                                                  |
 | mr-in-g1.utb                             | LGPL (v2.1 or later)                | 2014 National Institute for Visually Handicapped, 116, Rajpur Road, Dehradun, Uttrakhand, India                                                                                                                                 |
 | mt.ctb                                   | LGPL (v2.1 or later) GENERATED FILE | 1995-2009 The BRLTTY Developers                                                                                                                                                                                                 |
 | mun.ctb                                  | LGPL (v2.1 or later)                | 2010 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2010 Leon Ungier <Leon.Ungier@ViewPlus.com>                                                                                                                               |
@@ -308,6 +309,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 | wiskunde-chardefs.cti                    | LGPL (v2.1 or later)                | 2010, 2011 DocArch <http:www.docarch.be>                                                                                                                                                                                        |
 | wiskunde.ctb                             | LGPL (v2.1 or later)                | 2010, 2011 DocArch <http:www.docarch.be>                                                                                                                                                                                        |
 | wiskunde-translation.cti                 | LGPL (v2.1 or later)                | 2010, 2011 DocArch <http:www.docarch.be>                                                                                                                                                                                        |
+| zh-chn.ctb                               | LGPL (v2.1 or later)                | 2017 RejoinTech, www.RejoinTech.com / 2017 Kaifang Bao                                                                                                                                                                          |
 | zh-tw.ctb                                | LGPL (v2.1 or later)                | 2015,2016 Coscell Kao <coscell@gmail.com> / 2004-2006 JJB Software, Inc. www.jjb-software.com                                                                                                                                   |
 
 ** Tables licensed under some other license
@@ -384,23 +386,23 @@ copyright holders:
 | Samuel Thibault <samuel.thibault@ens-lyon.org>                                             |
 | Sreeja sreeja.param@gmail.com                                                              |
 | The BRLTTY Team                                                                            |
+| Tsengel Maidar tsengel@digitalsunngo.org of Digital Sun Accessible Technology Development  |
 | ViewPlus Technologies, Inc. www.viewplus.com                                               |
 
 We can then figure out the copyright holders that we still need
 permission with the respective tables that they own:
 
-#+RESULTS[915e0cc37efa351d321744f1bcd8e4a11487c831]: Copyright-holders-with-tables
-| Igor B. Poretsky <poretsky@mlbox.ru>                                                      | 4 | (ru-chardefs.cti ru-compbrl.ctb ru-letters.dis ru-litbrl.ctb) |
-| Dedicon <http:www.dedicon.nl>                                                             | 4 | (nl-BE-g0.utb nl-chardefs.uti nl-g0.utb nl-NL-g0.utb)         |
-| Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                                   | 2 | (sr-chardefs.cti sr-g1.ctb)                                   |
-| INIB (Iceland National Institute for the Blind)                                           | 2 | (is-chardefs6.cti is-chardefs8.cti)                           |
-| Tsengel Maidar tsengel@digitalsunngo.org of Digital Sun Accessible Technology Development | 1 | (mn-MN.utb)                                                   |
-| Simone Dal Maso <simone.dalmaso@juvox.it>                                                 | 1 | (it-it-comp8.utb)                                             |
-| José Enrique Fernández del Campo and Juan Carlos Buño Suárez <quetzatl@eresmas.net>       | 1 | (Es-Es-G0.utb)                                                |
-| Carlos Ferreira <cferreira9886@gmail.com>                                                 | 1 | (pt-pt-g2.ctb)                                                |
-| Harpo Sp. z o. o. <info@harpo.com.pl>                                                     | 1 | (pl-pl-comp8.ctb)                                             |
-| Caterina Avoledo <catery81@yahoo.it>                                                      | 1 | (it-it-comp8.utb)                                             |
-| Jürgen Dengo <jyrgen.dengo@gmail.com>                                                     | 1 | (et-g0.utb)                                                   |
+#+RESULTS[14554ce797d489500a98df46048060f22a011800]: Copyright-holders-with-tables
+| Igor B. Poretsky <poretsky@mlbox.ru>                                                | 4 | (ru-chardefs.cti ru-compbrl.ctb ru-letters.dis ru-litbrl.ctb) |
+| Dedicon <http:www.dedicon.nl>                                                       | 4 | (nl-BE-g0.utb nl-chardefs.uti nl-g0.utb nl-NL-g0.utb)         |
+| Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                             | 2 | (sr-chardefs.cti sr-g1.ctb)                                   |
+| INIB (Iceland National Institute for the Blind)                                     | 2 | (is-chardefs6.cti is-chardefs8.cti)                           |
+| Simone Dal Maso <simone.dalmaso@juvox.it>                                           | 1 | (it-it-comp8.utb)                                             |
+| José Enrique Fernández del Campo and Juan Carlos Buño Suárez <quetzatl@eresmas.net> | 1 | (Es-Es-G0.utb)                                                |
+| Carlos Ferreira <cferreira9886@gmail.com>                                           | 1 | (pt-pt-g2.ctb)                                                |
+| Harpo Sp. z o. o. <info@harpo.com.pl>                                               | 1 | (pl-pl-comp8.ctb)                                             |
+| Caterina Avoledo <catery81@yahoo.it>                                                | 1 | (it-it-comp8.utb)                                             |
+| Jürgen Dengo <jyrgen.dengo@gmail.com>                                               | 1 | (et-g0.utb)                                                   |
 
 The above table was created using the following piece of Clojure code:
 
