@@ -28,7 +28,7 @@ long words are required to over-write other rules.
 The basic idea was developed by Bue Vester-Andersen and he used this
 when creating his Danish tables. He used a corpus of known good
 braille translations and manually tweaked the hyphenation points to
-get better translation results.
+incrementally get better translation results.
 
 Bert Frees then developed the idea further such that an automated tool
 actually checks which rules have been applied for a faulty
