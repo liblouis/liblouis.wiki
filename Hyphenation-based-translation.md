@@ -14,9 +14,9 @@
 # Introduction
 
 The core idea is that you can use hyphenation points to determine
-whether a translation rule will be applied or not. This will give you
-a more flexible and natural approach to formulate the translation
-rules.
+whether a translation rule (in particular the `nocross` rule) will be
+applied or not. This will give you a more flexible and natural
+approach to formulate the translation rules.
 
 With the "traditional" approach liblouis traverses a word from left to
 right and looks for matching translation rules. When multiple
@@ -42,6 +42,9 @@ We have a branch called `bfrees_table_dev` with an experimental tool
 for developing translation tables in a more automatic/scientific
 fashion. This is largely based on Bue Vester-Andersen's approach for
 developing the Danish tables.
+
+This branch also introduces a new syllable opcode (`syllable*`) which
+enhances the usefullnes of this approach.
 
 See https://github.com/liblouis/liblouis/pull/11.
 
