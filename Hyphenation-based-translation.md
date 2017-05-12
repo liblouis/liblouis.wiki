@@ -4,10 +4,6 @@
 - [Introduction](#introduction)
 - [Status](#status)
 - [History](#history)
-    - [2014-06-19](#2014-06-19)
-    - [2014-06-29](#2014-06-29)
-    - [2014-07-24](#2014-07-24)
-    - [2014-08-05](#2014-08-05)
 
 <!-- markdown-toc end -->
 
