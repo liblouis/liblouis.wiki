@@ -1,12 +1,55 @@
-We have a branch called "bfrees_table_dev" with an experimental new tool for developing translation tables in a more automatic/scientific fashion. This is largely based on Bue Vester-Andersen's approach for developing the Danish tables.
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-generate-toc again -->
+**Table of Contents**
+
+- [Introduction](#introduction)
+- [Status](#status)
+- [History](#history)
+    - [2014-06-19](#2014-06-19)
+    - [2014-06-29](#2014-06-29)
+    - [2014-07-24](#2014-07-24)
+    - [2014-08-05](#2014-08-05)
+
+<!-- markdown-toc end -->
+
+# Introduction
+
+The core idea is that you can use hyphenation points to determine
+whether a translation rule will be applied or not. This will give you
+a more flexible and natural approach to formulate the translation
+rules. 
+
+With the "traditional" approach liblouis traverses a word from left to
+right and looks for matching translation rules. When multiple
+competing rules are found the one with the longest word is picked. So
+to over-write a previous rule a rule with a longer word has to be
+defined by the table writer. This leads to big tables as rules with
+long words are required to over-write other rules.
+
+The basic idea was developed by Bue Vester-Andersen and he used this
+when creating his Danish tables. He used a corpus of known good
+braille translations and manually tweaked the hyphenation points to
+get better translation results.
+
+Bert Frees then developed the idea further such that an automated tool
+actually checks which rules have been applied for a faulty
+translation. When a rule was picked that caused the wrong translation
+it suggests a hyphenation point to prevent this rule from being
+applied.
+
+# Status
+
+We have a branch called `bfrees_table_dev` with an experimental tool
+for developing translation tables in a more automatic/scientific
+fashion. This is largely based on Bue Vester-Andersen's approach for
+developing the Danish tables.
 
 See https://github.com/liblouis/liblouis/pull/11.
 
-## History
+# History
 
 The following was extracted from the old wiki.
 
-### 2014-06-19
+## 2014-06-19
 
 Bert said:
 
@@ -20,7 +63,7 @@ Bert said:
 > 
 > More info will follow.
 
-### 2014-06-29
+## 2014-06-29
 
 Bert said:
 
@@ -30,7 +73,7 @@ Bert said:
 > 
 > Thoughts?
 
-### 2014-07-24
+## 2014-07-24
 
 Bert said:
 
@@ -51,7 +94,7 @@ Bert said:
 > 
 > After each change (at each run of ./make suggestions), the working file is parsed, the dictionary and tables are automatically updated, and a new working file is generated. A newly generated working file suggests a number of words that need work. Several hints are presented at each word, such as the set of rules that are currently applied and a set of other existing rules that are possibly relevant.
 
-### 2014-08-05
+## 2014-08-05
 
 Bert said:
 
