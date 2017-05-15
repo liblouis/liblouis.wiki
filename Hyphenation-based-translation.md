@@ -105,8 +105,11 @@ Bert said:
 >   - they need to be inhibited more often (i.e. there will be more hyphen patterns), and
 >   - chances are higher that the maximum of two different contractions per string is exceeded (remember it's two because we're using two opcodes: nocross and syllable*)
 > - Few and short contractions is more important than few hyphen patterns because contractions need to be readable and understandable whereas patterns are generated and don't need to be looked at.
-> - Ideally hyphen patterns should match the hyphenation rules as well as possible because the original idea was to use a single hyphen table file for both translation and hyphenation (see below for a new idea to loosen this constraint).
-> - When one string has two separate contractions, it might make more sense to assign the nocross rule to a particular contraction and the syllable* rule to the other.
+> - ~~Ideally hyphen patterns should match the hyphenation rules as well as possible because the original idea was to use a single hyphen table file for both translation and hyphenation (see below for a new idea to loosen this constraint).~~
+
+This is not important anymore because the primary reason for including a hyphenation table is to support `nocross`. Line breaking is not handled by Liblouis itself, so it's perfectly possible to use a different table or even a different hyphenator to perform line breaking.
+
+> - When one string has two separate contractions, it might make more sense to assign the `nocross` rule to a particular contraction and the `syllable*` rule to the other.
 >
 > To conclude, the best strategy is to be conservative in making contractions:
 >
