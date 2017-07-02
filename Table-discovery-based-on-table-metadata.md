@@ -6,7 +6,12 @@ See website (TBD).
 
 There is no official standard for the tags yet. The idea is to start using something and adapt if needed. More real use is needed to know the full requirements. Below is a tentative list of possible tags and their meaning. It's the tags that are currently being used in tables.
 
-- `#+locale`: The locale the braille code applies to. According to [RFC 5646](https://tools.ietf.org/html/rfc5646).
+- `#+locale`: The locale the braille code applies to. According to [RFC 5646](https://tools.ietf.org/html/rfc5646). In short this means:
+  - two-letter language subtag (ISO 639-1) or three-letter tag (ISO 639-2, ISO 639-3 or ISO 639-5) if no two-letter tag exists
+  - zero or more additional subtags separated with '-'
+  
+  A region subtag should only be added if the braille code is specific to that region and a distinction must be made with other regions. The script subtag is assumed to be "Brai", this should not be added explicitly.
+
 - `#+type`: Type of braille code. Possible values are
   - `literary` for regular text
   - `computer` for computer braille (one-to-one mapping from braille symbol to print symbol)
