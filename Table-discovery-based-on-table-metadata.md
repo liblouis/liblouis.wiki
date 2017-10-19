@@ -1,6 +1,11 @@
 ## Documentation about metadata format and search API
 
-See website (TBD).
+Metadata format: http://liblouis.org/documentation/liblouis.html#Table-Metadata
+
+API:
+- [`lou_findTable`](http://liblouis.org/documentation/liblouis.html#lou_005ffindTable)
+- [`lou_indexTables`](http://liblouis.org/documentation/liblouis.html#lou_005findexTables)
+- TODO: `lou_getTableInfo`
 
 ## Standard metadata tags
 
@@ -19,7 +24,8 @@ There is no official standard for the tags yet. The idea is to start using somet
 - `#+contraction`: Contraction grade, according to a universal meaning. Possible values are
   - `no`
   - `full`
-- `#+grade`: Contraction grade, according to the local meaning, as a number. For example, for English braille `0` means computer braille and `1` means (literary) uncontracted, `1.5` means partially contracted and `2` is fully contracted. But for German braille `0` means (literary) uncontracted, `1` is partially contracted and `2` is fully contracted.
+  Only relevant for type `literary`.
+- `#+grade`: Contraction grade, according to the local meaning, as a number. For example, for English braille `0` means computer braille and `1` means (literary) uncontracted, `1.5` means partially contracted and `2` is fully contracted. But for German braille `0` means (literary) uncontracted, `1` is partially contracted and `2` is fully contracted. Only relevant for type `literary`.
 - `#+dots`: `6` or `8`.
 - `#+hyphenation`: Whether or not the table includes a hyphenation table. `yes` or `no`.
 - `#+direction`: Whether the table is suited for forward or backward translation or both.
