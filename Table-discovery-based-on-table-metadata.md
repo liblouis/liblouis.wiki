@@ -37,9 +37,9 @@ There is no official standard for the tags yet. The idea is to start using somet
 
 Other ideas are:
 
-- `#+system`: Identifier of the braille system as a whole (not identifying specific variants like g1/g2; this info should be encoded in other fields). Ideally this identifier should be in some official braille metadata registry. This could possibly be linked to [DAISY standardisation work](https://github.com/daisy/epub-revision-a11y/wiki/Proposed-approach-for-Braille-metadata).
-- `#+version`: Publication year of braille code.
-- `#+id`: Globally unique identifier (guid) of the Liblouis table
+- `#+system`: Identifier of the implemented braille system as a whole (not identifying specific variants like g1/g2; this info should be encoded in other fields). Ideally this identifier should be in some official braille metadata registry. This could possibly be linked to [DAISY standardisation work](https://github.com/daisy/epub-revision-a11y/wiki/Proposed-approach-for-Braille-metadata).
+- `#+version`: Publication year of the braille code.
+- `#+id`: Globally unique identifier (guid) of the Liblouis table (see https://github.com/liblouis/liblouis/issues/285).
 
 Note that various other metadata can be thought of, but is not necessarily suited for discovery. For example:
 
