@@ -15,7 +15,7 @@ There is no official standard for the tags yet. The idea is to start using somet
   - two-letter language subtag (ISO 639-1) or three-letter tag (ISO 639-2, ISO 639-3 or ISO 639-5) if no two-letter tag exists (see [list of tags](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry))
   - zero or more additional subtags separated with '-'
   
-  A region subtag should only be added if the braille code is specific to that region and a distinction must be made with other regions. The script subtag is assumed to be "Brai", this should not be added explicitly.
+  A region subtag ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)) should only be added if the braille code is specific to that region and a distinction must be made with other regions. A script subtag refers to the input script (the output script is assumed to be "Brai") and should only be added if the language can be written in different scripts and the table does not support all of them.
 
 - `#+type`: Type of braille code. Possible values are
   - `literary` for regular text
