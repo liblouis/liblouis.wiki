@@ -25,7 +25,7 @@ NVDA is always using the next-to-newest version of Liblouis, so the
 features are fairly updated.
 
 However you can always go ahead and replace an existing table with
-your own. From the NVDA program folder, e.g. ~c:\Programs (86)\NVDA~,
+your own. From the NVDA program folder, e.g. ~c:\Program files (X86)\NVDA~,
 go to ~louis\tables~, make a backup and copy your own table. As far as
 I remember, the table names are hard-coded into NVDA. So, you can't
 just introduce a new table. You have to replace an existing table.
@@ -35,7 +35,7 @@ effect.
 * How can I test interactively?
 
 You can also test interactively using the included tools e.g.
-~lou_translate~.
+~lou_translate~ using the command line. But beware that in windows builds accented character for some languages will display extraneous results.
 
 However, you should make [[http://liblouis.org/documentation/liblouis.html#Automated-Testing-of-Translation-Tables][tests in the yaml format]] to test the various
 features of your tables. The yaml tests can test Braille translation,
@@ -49,7 +49,7 @@ without anybody knowing.
 
 ** How do I edit the YAML files?
 
-I would recommend using Notepad++ both for tables and test files.
+Currently, Notepad++ is recommended both for tables and test files.
 Again, Notepad++ is great at handling UTF-8 files, and it works great
 with NVDA, but apparently has a few problems with JAWS.
 
@@ -69,6 +69,8 @@ Unicode Braille input add-on. With that installed, you simply press
 NVDA-Ctrl-u and enter Braille like you would in a Liblouis table, e.g.
 1-12-14. Remember to enter 0 instead of space or only enter one word
 at a time.
+
+In case that you have a braille display available for use, you can make a file by using notepad++ and save it as a yaml one. You can type the regular words using your keyboard and then type the expected contracted words using the braille display, choosing the unicode braille table as input under the NVDA braille settings. 
 
 *** Output or display table
 
