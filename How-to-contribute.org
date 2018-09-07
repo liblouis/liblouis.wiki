@@ -1,0 +1,108 @@
+* How to contibute
+
+Making tables does not require any programming knowledge. All it takes
+is knowledge of your braille system.
+
+You read [[http://liblouis.org/documentation/liblouis.html][the manual]] and now you're starting to understand things. You
+want to make changes to some tables.
+
+* How can i test my changes in NVDA?
+
+NVDA is always using the next-to-newest version of Liblouis, so the
+features are fairly updated.
+
+However you can always go ahead and replace an existing table with
+your own. From the NVDA program folder, e.g. ~c:\Programs (86)\NVDA~,
+go to ~louis\tables~, make a backup and copy your own table. As far as
+I remember, the table names are hard-coded into NVDA. So, you can't
+just introduce a new table. You have to replace an existing table.
+NVDA would probably need to be restarted for the changes to take
+effect.
+
+* How can I test interactively
+
+You can also test interactively using the included tools e.g.
+~lou_translate~.
+
+However, you should make [[http://liblouis.org/documentation/liblouis.html#Automated-Testing-of-Translation-Tables][tests in the yaml format]] to test the various
+features of your tables. The yaml tests can test Braille translation,
+both forwards and backwards. You can read about these tests in the
+manual, and it is also a good idea to study the [[https://github.com/liblouis/liblouis/tree/master/tests/braille-specs][existing yaml]] tests.
+Actually, all new or significantly changed tables should be
+accompanied by yaml tests to test that they do what they are supposed
+to do. This is also a safe guard when the code in Liblouis changes.
+Otherwise, some changes in the code might suddenly break your table
+without anybody knowing.
+
+** How do I edit the YAML files
+I would recommend using Notepad++ both for tables and test files.
+Again, Notepad++ is great at handling utf-8 files, and it works great
+with NVDA, but apparently has a few problems with JAWS.
+
+Make sure that all files are in UTF8 (without BOM) (byte order mark),
+which is what Liblouis expects. The test programs are plain and
+simple, and they will not detect your format (Windows or Unicode
+flavor). In any case, your tables should always be Unicode UTF-8
+without BOM, but the regular Windows Notepad just doesn't make these
+files.
+
+***  Input of Unicode Braille
+I have no idea how sighted people do this. In some editors, you can
+probably enter Unicode values directly. However, with NVDA, this is
+actually very easy. You just go to the NVDA add-on website and get the
+Unicode Braille input add-on. With that installed, you simply press
+NVDA-Ctrl-u and enter Braille like you would in a Liblouis table, e.g.
+1-12-14. Remember to enter 0 instead of space or only enter one word
+at a time.
+
+*** Output or display table
+Liblouis always works with Unicode for input and output, either 16 bit
+(UCS2) or 32 bit (UCS4). It is the responsibility of the program using
+Liblouis to convert this into whatever format is needed by the
+display, embosser or another device. The Liblouis utility programs use
+utf-8 for input and output, which allows for using Unicode Braille as
+output. Unicode Braille is good in a test context, because it gives an
+unambiguous representation of the resulting dot patterns, also
+visually. However, most or all other Braille tables are 8 bit
+ASCII-like tables, some even 7 bit. So, a program using Liblouis will
+probably just convert the Unicode output from Liblouis to 8 bit
+Braille, e.g. US computer Braille, and then send it to the display or
+embosser.
+
+* How can i submit my changes so that they can be included in the next release?
+
+The best thing would be to create a pull request on github. A simple
+introduction on this process can be found in the [[https://help.github.com/articles/fork-a-repo/][github help pages]].
+This will allow us to comment on your work, allow you to add more
+stuff if needed and finally will allow us to easily integrate your
+changes.
+
+However, making a pull request with a screen reader is not 100%
+accessible. So if you prefer you can just send your changes to the
+[[https://www.freelists.org/archive/liblouis-liblouisxml/][mailing list]]. The maintainers will hopefuylly be able to integrate
+them.
+
+There is a slightly dated article [[https://bats.fyi/2016/08/19/mastering-github-with-a-screen-reader-part-1][Mastering GitHub with a screen
+reader]] by Birkir Gunnarsson the author if the Icelandic braille tables
+that might serve as a starting point.
+
+** Git and github
+
+Git is a version control system and also a system to manage
+collaboration in projects like Liblouis. I personally use the command
+line version of git under Linux on Windows, but it can also be used on
+clean Windows. The folks atlassian created a [[https://www.atlassian.com/git/tutorials][good tutorial on Git]]. I
+think there also is a gui version for Windows, but I don't know about
+the accessibility.
+
+The website [[https://github.com/][www.github.com]] generally works great with NVDA, except for
+creating a pull request, which is a challenge with both NVDA and JAWS.
+It can be done, but requires you to cheat the automatic selection of
+branches, which usually takes more than a few tries each time.
+
+Hope this clarifies things a bit.
+
+* References
+
+Most of this material has been adapted from [[https://www.freelists.org/post/liblouis-liblouisxml/SV-Re-SV-Re-SV-regarding-spanish-braille][some]] [[https://www.freelists.org/post/liblouis-liblouisxml/SV-Re-arabic-braille-in-LibLouis][emails]] on the mailing
+list. Thanks Bue and Juan Pablo Bello.
