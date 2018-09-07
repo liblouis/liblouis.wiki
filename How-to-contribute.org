@@ -1,8 +1,8 @@
 * Table of Contents 							:TOC:
 - [[#how-to-contribute][How to contribute]]
 - [[#how-can-i-test-my-changes-in-nvda][How can i test my changes in NVDA?]]
-- [[#how-can-i-test-interactively][How can I test interactively]]
-  - [[#how-do-i-edit-the-yaml-files][How do I edit the YAML files]]
+- [[#how-can-i-test-interactively][How can I test interactively?]]
+  - [[#how-do-i-edit-the-yaml-files][How do I edit the YAML files?]]
 - [[#how-can-i-submit-my-changes-so-that-they-can-be-included-in-the-next-release][How can i submit my changes so that they can be included in the next release?]]
   - [[#git-and-github][Git and GitHub]]
 - [[#question-not-answered][Question not answered?]]
@@ -32,7 +32,7 @@ just introduce a new table. You have to replace an existing table.
 NVDA would probably need to be restarted for the changes to take
 effect.
 
-* How can I test interactively
+* How can I test interactively?
 
 You can also test interactively using the included tools e.g.
 ~lou_translate~.
@@ -47,7 +47,8 @@ to do. This is also a safe guard when the code in Liblouis changes.
 Otherwise, some changes in the code might suddenly break your table
 without anybody knowing.
 
-** How do I edit the YAML files
+** How do I edit the YAML files?
+
 I would recommend using Notepad++ both for tables and test files.
 Again, Notepad++ is great at handling UTF-8 files, and it works great
 with NVDA, but apparently has a few problems with JAWS.
@@ -59,7 +60,8 @@ flavor). In any case, your tables should always be Unicode UTF-8
 without BOM, but the regular Windows Notepad just doesn't make these
 files.
 
-***  Input of Unicode Braille
+*** Input of Unicode Braille
+
 I have no idea how sighted people do this. In some editors, you can
 probably enter Unicode values directly. However, with NVDA, this is
 actually very easy. You just go to the NVDA add-on website and get the
@@ -69,6 +71,7 @@ NVDA-Ctrl-u and enter Braille like you would in a Liblouis table, e.g.
 at a time.
 
 *** Output or display table
+
 Liblouis always works with Unicode for input and output, either 16 bit
 (UCS2) or 32 bit (UCS4). It is the responsibility of the program using
 Liblouis to convert this into whatever format is needed by the
@@ -112,9 +115,6 @@ The website [[https://github.com/][www.github.com]] generally works great with N
 creating a pull request, which is a challenge with both NVDA and JAWS.
 It can be done, but requires you to cheat the automatic selection of
 branches, which usually takes more than a few tries each time.
-
-Hope this clarifies things a bit.
-
 
 * Question not answered?
 
