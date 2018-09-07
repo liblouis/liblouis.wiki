@@ -1,13 +1,3 @@
-* Table of Contents 							:TOC:
-- [[#how-to-contribute][How to contribute]]
-- [[#how-can-i-test-my-changes-in-nvda][How can i test my changes in NVDA?]]
-- [[#how-can-i-test-interactively][How can I test interactively?]]
-  - [[#how-do-i-edit-the-yaml-files][How do I edit the YAML files?]]
-- [[#how-can-i-submit-my-changes-so-that-they-can-be-included-in-the-next-release][How can i submit my changes so that they can be included in the next release?]]
-  - [[#git-and-github][Git and GitHub]]
-- [[#question-not-answered][Question not answered?]]
-- [[#references][References]]
-
 * How to contribute
 
 So you want to change or enhance something in liblouis? Great, read
@@ -18,6 +8,16 @@ is knowledge of your braille system.
 
 You read [[http://liblouis.org/documentation/liblouis.html][the manual]] and now you're starting to understand things. You
 want to make changes to some tables.
+
+* Table of Contents 							:TOC:
+- [[#how-to-contribute][How to contribute]]
+- [[#how-can-i-test-my-changes-in-nvda][How can i test my changes in NVDA?]]
+- [[#how-can-i-test-interactively][How can I test interactively?]]
+  - [[#how-do-i-edit-the-yaml-files][How do I edit the YAML files?]]
+- [[#how-can-i-submit-my-changes-so-that-they-can-be-included-in-the-next-release][How can i submit my changes so that they can be included in the next release?]]
+  - [[#git-and-github][Git and GitHub]]
+- [[#question-not-answered][Question not answered?]]
+- [[#references][References]]
 
 * How can i test my changes in NVDA?
 
