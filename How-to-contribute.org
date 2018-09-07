@@ -1,4 +1,4 @@
-* How to contibute
+* How to contribute
 
 Making tables does not require any programming knowledge. All it takes
 is knowledge of your braille system.
@@ -71,28 +71,28 @@ embosser.
 
 * How can i submit my changes so that they can be included in the next release?
 
-The best thing would be to create a pull request on github. A simple
-introduction on this process can be found in the [[https://help.github.com/articles/fork-a-repo/][github help pages]].
+The best thing would be to create a pull request on GitHub. A simple
+introduction on this process can be found in the [[https://help.github.com/articles/fork-a-repo/][GitHub help pages]].
 This will allow us to comment on your work, allow you to add more
 stuff if needed and finally will allow us to easily integrate your
 changes.
 
 However, making a pull request with a screen reader is not 100%
 accessible. So if you prefer you can just send your changes to the
-[[https://www.freelists.org/archive/liblouis-liblouisxml/][mailing list]]. The maintainers will hopefuylly be able to integrate
+[[https://www.freelists.org/archive/liblouis-liblouisxml/][mailing list]]. The maintainers will hopefully be able to integrate
 them.
 
 There is a slightly dated article [[https://bats.fyi/2016/08/19/mastering-github-with-a-screen-reader-part-1][Mastering GitHub with a screen
 reader]] by Birkir Gunnarsson the author if the Icelandic braille tables
 that might serve as a starting point.
 
-** Git and github
+** Git and GitHub
 
 Git is a version control system and also a system to manage
 collaboration in projects like Liblouis. I personally use the command
 line version of git under Linux on Windows, but it can also be used on
-clean Windows. The folks atlassian created a [[https://www.atlassian.com/git/tutorials][good tutorial on Git]]. I
-think there also is a gui version for Windows, but I don't know about
+clean Windows. The folks Atlassian created a [[https://www.atlassian.com/git/tutorials][good tutorial on Git]]. I
+think there also is a GUI version for Windows, but I don't know about
 the accessibility.
 
 The website [[https://github.com/][www.github.com]] generally works great with NVDA, except for
