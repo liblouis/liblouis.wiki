@@ -35,7 +35,9 @@ effect.
 * How can I test interactively?
 
 You can also test interactively using the included tools e.g.
-~lou_translate~ using the command line. But beware that in windows builds accented character for some languages will display extraneous results.
+~lou_translate~ using the command line. But beware that in windows
+builds accented character for some languages will display extraneous
+results.
 
 However, you should make [[http://liblouis.org/documentation/liblouis.html#Automated-Testing-of-Translation-Tables][tests in the yaml format]] to test the various
 features of your tables. The yaml tests can test Braille translation,
@@ -70,7 +72,11 @@ NVDA-Ctrl-u and enter Braille like you would in a Liblouis table, e.g.
 1-12-14. Remember to enter 0 instead of space or only enter one word
 at a time.
 
-In case that you have a braille display available for use, you can make a file by using notepad++ and save it as a yaml one. You can type the regular words using your keyboard and then type the expected contracted words using the braille display, choosing the unicode braille table as input under the NVDA braille settings. 
+If you have a braille display available for use, you can make a file
+using Notepad++ and save it as YAML. You can type the regular words
+using your keyboard and then type the expected contracted words using
+the braille display, choosing the unicode braille table as input under
+the NVDA braille settings.
 
 *** Output or display table
 
