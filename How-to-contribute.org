@@ -4,10 +4,9 @@ So you want to change or enhance something in liblouis? Great, read
 on!
 
 Making tables does not require any programming knowledge. All it takes
-is knowledge of your braille system.
-
-You read [[http://liblouis.org/documentation/liblouis.html][the manual]] and now you're starting to understand things. You
-want to make changes to some tables.
+is knowledge of your braille system. You have read [[http://liblouis.org/documentation/liblouis.html][the manual]] and now
+you're starting to understand things. You want to make changes to some
+tables.
 
 * Table of Contents 							:TOC:
 - [[#how-to-contribute][How to contribute]]
