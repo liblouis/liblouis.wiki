@@ -14,6 +14,7 @@ want to make changes to some tables.
 - [[#how-can-i-test-my-changes-in-nvda][How can i test my changes in NVDA?]]
 - [[#how-can-i-test-interactively][How can I test interactively?]]
   - [[#how-do-i-edit-the-yaml-files][How do I edit the YAML files?]]
+- [[#how-can-i-run-the-yaml-tests-locally][How can I run the YAML tests locally?]]
 - [[#how-can-i-submit-my-changes-so-that-they-can-be-included-in-the-next-release][How can i submit my changes so that they can be included in the next release?]]
   - [[#git-and-github][Git and GitHub]]
 - [[#question-not-answered][Question not answered?]]
@@ -92,6 +93,24 @@ ASCII-like tables, some even 7 bit. So, a program using Liblouis will
 probably just convert the Unicode output from Liblouis to 8 bit
 Braille, e.g. US computer Braille, and then send it to the display or
 embosser.
+
+* How can I run the YAML tests locally?
+
+To run your test locally, do the following (I'm assuming you are on
+Windows):
+
+- download the latest Windows version of Liblouis from the [[https://github.com/liblouis/liblouis/releases][downloads page]]
+- unzip the file
+- then run the following from a command line window (~cmd.exe~):
+
+#+BEGIN_SRC shell
+set LOUIS_TABLEPATH=C:\path\to\liblouis-win32\share\liblouis\tables
+C:\path\to\liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\arabic_grade1.yaml
+#+END_SRC
+
+Of course you can replace
+~C:\path\to\liblouis-win32\share\liblouis\tables~ with any other
+location where you want Liblouis to look for tables.
 
 * How can i submit my changes so that they can be included in the next release?
 
