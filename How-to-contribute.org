@@ -36,7 +36,7 @@ effect.
 
 You can also test interactively using the included tools e.g.
 ~lou_translate~ using the command line. But beware that in windows
-builds accented character for some languages will display extraneous
+builds accented characters for some languages will display extraneous
 results.
 
 However, you should make [[http://liblouis.org/documentation/liblouis.html#Automated-Testing-of-Translation-Tables][tests in the yaml format]] to test the various
@@ -74,7 +74,7 @@ at a time.
 
 If you have a braille display available for use, you can make a file
 using Notepad++ and save it as YAML. You can type the regular words
-using your keyboard and then type the expected contracted words using
+using your keyboard and then type the expected braille output (they could be contracted words for example)) using
 the braille display, choosing the unicode braille table as input under
 the NVDA braille settings.
 
@@ -104,7 +104,7 @@ Windows):
 
 #+BEGIN_SRC shell
 set LOUIS_TABLEPATH=C:\path\to\liblouis-win32\share\liblouis\tables
-C:\path\to\liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\arabic_grade1.yaml
+C:\path\to\liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml
 #+END_SRC
 
 Of course you can replace
@@ -125,7 +125,7 @@ accessible. So if you prefer you can just send your changes to the
 them.
 
 There is a slightly dated article [[https://bats.fyi/2016/08/19/mastering-github-with-a-screen-reader-part-1][Mastering GitHub with a screen
-reader]] by Birkir Gunnarsson the author if the Icelandic braille tables
+reader]] by Birkir Gunnarsson, the author of the Icelandic braille tables
 that might serve as a starting point.
 
 ** Git and GitHub
