@@ -107,6 +107,7 @@ set LOUIS_TABLEPATH=C:\path\to\liblouis-win32\share\liblouis\tables
 C:\path\to\liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml
 #+END_SRC
 
+Note that when you run the set LOUIS_TABLEPATH command you will not get any success or confirmation messages, but the prompt will be ready to accept new commands.
 Of course you can replace
 ~C:\path\to\liblouis-win32\share\liblouis\tables~ with any other
 location where you want Liblouis to look for tables.
