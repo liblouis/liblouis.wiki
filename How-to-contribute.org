@@ -127,11 +127,11 @@ the results will then be presented directly as output in the console window (don
 C:\path\to\liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml 2> C:\path\to\test\results.txt
 #+END_SRC
 
-Of course you can replace
+Of course you can replace the regular
 ~C:\path\to\liblouis-win32\share\liblouis\tables~ with any other
 location where you want Liblouis to look for tables by using
 #+BEGIN_SRC shell
-set LOUIS_TABLEPATH=C:\path\to\liblouis-win32\share\liblouis\tables
+set LOUIS_TABLEPATH=C:\path\to\other\tables
 #+END_SRC
 
 Note that when you run the set LOUIS_TABLEPATH command you will not get any success or confirmation messages, but the prompt will be ready to accept new commands.
