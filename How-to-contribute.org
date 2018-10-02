@@ -111,22 +111,30 @@ Windows):
 you will now need to create a custom system variable. This
 procedure is the same for all windows systems. You have to go into the
 system  options by typing sysdm.cpl from a command prompt, or from the run
-dialog (accessed by pressing windows key + r), then going to the advanced tab, then environment variables. Then add a new one (system or user) with the name LOUIS_TABLEPATH and the the path
+dialog (accessed by pressing windows key + r), then going to the advanced tab, then environment variables. Then add a new one (system or user) with the name LOUIS_TABLEPATH and the path
 you want to use. The set command in the command prompt will then let
 you change those values at will just like you would expect from any
 other, more command line friendly system.
 - then run the following from a command line window (~cmd.exe~):
 
 #+BEGIN_SRC shell
-set LOUIS_TABLEPATH=C:\path\to\liblouis-win32\share\liblouis\tables
 C:\path\to\liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml
 #+END_SRC
 
-Note that when you run the set LOUIS_TABLEPATH command you will not get any success or confirmation messages, but the prompt will be ready to accept new commands.
+the results will then be presented directly as output in the console window (don't forget to [[#how-can-i-test-interactively][set your currently used codepage]] if you get extraneous characters). If you wish to save this output to an unicode text file, for easier reviewing with a screen reader for example, then you should use 
+
+#+BEGIN_SRC shell
+C:\path\to\liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml 2> C:\path\to\test\results.txt
+#+END_SRC
+
 Of course you can replace
 ~C:\path\to\liblouis-win32\share\liblouis\tables~ with any other
-location where you want Liblouis to look for tables.
+location where you want Liblouis to look for tables by using
+#+BEGIN_SRC shell
+set LOUIS_TABLEPATH=C:\path\to\liblouis-win32\share\liblouis\tables
+#+END_SRC
 
+Note that when you run the set LOUIS_TABLEPATH command you will not get any success or confirmation messages, but the prompt will be ready to accept new commands.
 
 
 * How can i submit my changes so that they can be included in the next release?
@@ -167,4 +175,4 @@ If you have any question just ask on the [[https://www.freelists.org/list/liblou
 * References
 
 Most of this material has been adapted from [[https://www.freelists.org/post/liblouis-liblouisxml/SV-Re-SV-Re-SV-regarding-spanish-braille][some]] [[https://www.freelists.org/post/liblouis-liblouisxml/SV-Re-arabic-braille-in-LibLouis][emails]] on the mailing
-list. Thanks Bue and Juan Pablo Bello.
+list and [[https://support.microsoft.com/en-us/help/110930/redirecting-error-messages-from-command-prompt-stderr-stdout][some Microsoft resources for command line use]] and [[https://conemu.github.io/en/UnicodeSupport.html][other articles on unicode]]. Thanks Bue and Juan Pablo Bello.
