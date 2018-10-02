@@ -35,9 +35,14 @@ effect.
 * How can I test interactively?
 
 You can also test interactively using the included tools e.g.
-~lou_translate~ using the command line. But beware that in windows
-builds accented characters for some languages will display extraneous
-results.
+~lou_translate~ using the command line.
+When testing text in other languages than English, most likely you will be using the UTF8 character set, or a set that is different from the default Ascii table for Latin-1 charset (codepage 850) -. You need to change this every time you start command prompt by running the command
+#+BEGIN_SRC shell
+chcp 65001 
+#+END_SRC
+if you want UTF8 output to work correctly. Not changing the codepage used will display extraneous results when the command line console prints text on screen and special or accented characters are encountered.
+
+You can also set the default codepage that cm will use by [[https://superuser.com/questions/269818/change-default-code-page-of-windows-console-to-utf-8][chaing a registry setting]]
 
 However, you should make [[http://liblouis.org/documentation/liblouis.html#Automated-Testing-of-Translation-Tables][tests in the yaml format]] to test the various
 features of your tables. The yaml tests can test Braille translation,
@@ -48,6 +53,8 @@ accompanied by yaml tests to test that they do what they are supposed
 to do. This is also a safe guard when the code in Liblouis changes.
 Otherwise, some changes in the code might suddenly break your table
 without anybody knowing.
+
+If you are using a braille display with NVDA you should change the output braille table to English unified computer braille. In any case, if you do have the table set for your language, careful examination of either translated text or yaml test results should not be problematic and will tell you exactly what the errors are. When using jaws for windows there is no need to set or change output tables, (jaws displays braille as is)
 
 ** How do I edit the YAML files?
 
@@ -76,7 +83,7 @@ If you have a braille display available for use, you can make a file
 using Notepad++ and save it as YAML. You can type the regular words
 using your keyboard and then type the expected braille output (they could be contracted words for example)) using
 the braille display, choosing the unicode braille table as input under
-the NVDA braille settings.
+the NVDA braille settings. The [[https://addons.nvda-project.org/addons/brailleExtender.en.html][[braille extender add on]] is recommended for quick switching of tables.
 
 *** Output or display table
 
@@ -95,11 +102,19 @@ embosser.
 
 * How can I run the YAML tests locally?
 
-To run your test locally, do the following (I'm assuming you are on
+To run your test locally, do the following (assuming you are on
 Windows):
 
 - download the latest Windows version of Liblouis from the [[https://github.com/liblouis/liblouis/releases][downloads page]]
-- unzip the file
+- unzip the file to any location (that is hopefully easy to remember and type)
+
+you will now need to create a custom system variable. This
+procedure is the same for all windows systems. You have to go into the
+system  options by typing sysdm.cpl from a command prompt, or from the run
+dialog (accessed by pressing windows key + r), then going to the advanced tab, then environment variables. Then add a new one (system or user) with the name LOUIS_TABLEPATH and the the path
+you want to use. The set command in the command prompt will then let
+you change those values at will just like you would expect from any
+other, more command line friendly system.
 - then run the following from a command line window (~cmd.exe~):
 
 #+BEGIN_SRC shell
@@ -111,6 +126,8 @@ Note that when you run the set LOUIS_TABLEPATH command you will not get any succ
 Of course you can replace
 ~C:\path\to\liblouis-win32\share\liblouis\tables~ with any other
 location where you want Liblouis to look for tables.
+
+
 
 * How can i submit my changes so that they can be included in the next release?
 
