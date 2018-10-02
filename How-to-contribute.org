@@ -42,7 +42,7 @@ chcp 65001
 #+END_SRC
 if you want UTF8 output to work correctly. Not changing the codepage used will display extraneous results when the command line console prints text on screen and special or accented characters are encountered.
 
-You can also set the default codepage that cm will use by [[https://superuser.com/questions/269818/change-default-code-page-of-windows-console-to-utf-8][chaing a registry setting]]
+You can also set the default codepage that the windows command prompt will use by [[https://superuser.com/questions/269818/change-default-code-page-of-windows-console-to-utf-8][changing a registry setting]]
 
 However, you should make [[http://liblouis.org/documentation/liblouis.html#Automated-Testing-of-Translation-Tables][tests in the yaml format]] to test the various
 features of your tables. The yaml tests can test Braille translation,
