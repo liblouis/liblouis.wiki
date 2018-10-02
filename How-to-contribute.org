@@ -108,27 +108,29 @@ Windows):
 - download the latest Windows version of Liblouis from the [[https://github.com/liblouis/liblouis/releases][downloads page]]
 - unzip the file to any location (that is hopefully easy to remember and type)
 
-you will now need to create a custom system variable. This
+you will now need to create a custom system variable to where you unzipped the file. This
 procedure is the same for all windows systems. You have to go into the
 system  options by typing sysdm.cpl from a command prompt, or from the run
-dialog (accessed by pressing windows key + r), then going to the advanced tab, then environment variables. Then add a new one (system or user) with the name LOUIS_TABLEPATH and the path
-you want to use. The set command in the command prompt will then let
+dialog (accessed by pressing windows key + r), then going to the advanced tab, then environment variables. Then add a new one (system or user variable) with the name LOUIS_TABLEPATH and the path
+you want to use, so you can use the browse button to locate the share\liblouis\tables folder inside the unzipped liblouis distribution. The set command in the command prompt will then let
 you change those values at will just like you would expect from any
-other, more command line friendly system.
+other, more command line friendly system for testing of custom or newly made tables.
 - then run the following from a command line window (~cmd.exe~):
 
 #+BEGIN_SRC shell
-C:\path\to\liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml
+C:\path\to\unzipped-liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml
 #+END_SRC
 
 the results will then be presented directly as output in the console window (don't forget to [[#how-can-i-test-interactively][set your currently used codepage]] if you get extraneous characters). If you wish to save this output to an unicode text file, for easier reviewing with a screen reader for example, then you should use 
 
 #+BEGIN_SRC shell
-C:\path\to\liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml 2> C:\path\to\test\results.txt
+C:\path\to\unzipped-liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml 2> C:\path\to\test\results.txt
 #+END_SRC
 
+you will get absolutely no output on screen but a text file in the specified location containing the output will be created.
+
 Of course you can replace the regular
-~C:\path\to\liblouis-win32\share\liblouis\tables~ with any other
+~path\to\imzipped-liblouis-win32\share\liblouis\tables~ with any other
 location where you want Liblouis to look for tables by using
 #+BEGIN_SRC shell
 set LOUIS_TABLEPATH=C:\path\to\other\tables
