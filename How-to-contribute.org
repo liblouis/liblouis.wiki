@@ -36,7 +36,7 @@ effect.
 
 You can also test interactively using the included tools e.g.
 ~lou_translate~ using the command line.
-When testing text in other languages than English, most likely you will be using the UTF8 character set, or a set that is different from the default Ascii table for Latin-1 charset (codepage 850) -. You need to change this every time you start command prompt by running the command
+When testing text in languages other than English you will most likely be using the UTF8 character set, or a set that is different from the default Ascii table for Latin-1 charset (codepage 850) -. You need to change this every time you start command prompt by running the command
 #+BEGIN_SRC shell
 chcp 65001 
 #+END_SRC
