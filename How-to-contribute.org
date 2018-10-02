@@ -130,7 +130,7 @@ C:\path\to\unzipped-liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.ya
 you will get absolutely no output on screen but a text file in the specified location containing the output will be created.
 
 Of course you can replace the regular
-~path\to\imzipped-liblouis-win32\share\liblouis\tables~ with any other
+~path\to\unzipped-liblouis-win32\share\liblouis\tables~ with any other
 location where you want Liblouis to look for tables by using
 #+BEGIN_SRC shell
 set LOUIS_TABLEPATH=C:\path\to\other\tables
