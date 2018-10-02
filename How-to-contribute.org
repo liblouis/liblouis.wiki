@@ -36,13 +36,13 @@ effect.
 
 You can also test interactively using the included tools e.g.
 ~lou_translate~ using the command line.
-When testing text in languages other than English you will most likely be using the UTF8 character set, or a set that is different from the default Ascii table for Latin-1 charset (codepage 850) -. You need to change this every time you start command prompt by running the command
+When testing text in languages other than English you will most likely be using the UTF8 character set, or a set that is different from the default Ascii table for Latin-1 charset (codepage 850 in Europe, 437 in U.S.A) -. You need to [[https://ss64.com/nt/chcp.html][change this every time you start command prompt]] by running the command
 #+BEGIN_SRC shell
 chcp 65001 
 #+END_SRC
 if you want UTF8 output to work correctly. Not changing the codepage used will display extraneous results when the command line console prints text on screen and special or accented characters are encountered.
 
-You can also set the default codepage that the windows command prompt will use by [[https://superuser.com/questions/269818/change-default-code-page-of-windows-console-to-utf-8][changing a registry setting]]
+You can also set the default codepage that the windows command prompt will use by [[https://stackoverflow.com/questions/7432545/change-codepage-in-cmd-permanently][changing a registry setting]]
 
 However, you should make [[http://liblouis.org/documentation/liblouis.html#Automated-Testing-of-Translation-Tables][tests in the yaml format]] to test the various
 features of your tables. The yaml tests can test Braille translation,
