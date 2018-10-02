@@ -83,7 +83,7 @@ If you have a braille display available for use, you can make a file
 using Notepad++ and save it as YAML. You can type the regular words
 using your keyboard and then type the expected braille output (they could be contracted words for example)) using
 the braille display, choosing the unicode braille table as input under
-the NVDA braille settings. The [[https://addons.nvda-project.org/addons/brailleExtender.en.html][[braille extender add on]] is recommended for quick switching of tables.
+the NVDA braille settings. The [[https://addons.nvda-project.org/addons/brailleExtender.en.html][braille extender add on]] is recommended for quick switching of tables.
 
 *** Output or display table
 
