@@ -54,7 +54,7 @@ to do. This is also a safe guard when the code in Liblouis changes.
 Otherwise, some changes in the code might suddenly break your table
 without anybody knowing.
 
-If you are using a braille display with NVDA you should change the output braille table to English unified computer braille. In any case, if you do have the table set for your language, careful examination of either translated text or yaml test results should not be problematic and will tell you exactly what the errors are. When using jaws for windows there is no need to set or change output tables, (jaws displays braille as is)
+If you are using a braille display with NVDA you should change the output braille table to English unified computer braille. In any case, if you do have the table set for your language, careful examination of either translated text or yaml test results should not be problematic and will tell you exactly what the errors are. If you did use unicode braille input  for your expected test results (explained in a moment) then there's no need to switch anything when reviewing test failures. When using jaws for windows there is no need to set or change output tables, (jaws displays braille as is)
 
 ** How do I edit the YAML files?
 
@@ -84,6 +84,13 @@ using Notepad++ and save it as YAML. You can type the regular words
 using your keyboard and then type the expected braille output (they could be contracted words for example)) using
 the braille display, choosing the unicode braille table as input under
 the NVDA braille settings. The [[https://addons.nvda-project.org/addons/brailleExtender.en.html][braille extender add on]] is recommended for quick switching of tables.
+
+A structure for a simple test could be written as:
+two white spaces, a dash, another white space, another dash, then the word in text form 
+then a line break, followed by four white spaces, a dash and the expected Braille translation
+
+In any case, the manual will describe exactly what those elements are. This is of course better understood and done using a braille display, which could e especially helpful for detecting indentation inconsistencies.
+
 
 *** Output or display table
 
@@ -127,7 +134,10 @@ the results will then be presented directly as output in the console window (don
 C:\path\to\unzipped-liblouis-win32\bin\lou_checkyaml.exe C:\path\to\your\test.yaml 2> C:\path\to\test\results.txt
 #+END_SRC
 
-you will get absolutely no output on screen but a text file in the specified location containing the output will be created.
+You will get output such as: 20 tests, 3 failures.
+and a text file in the specified location containing the output will be created.
+Should the yaml test be successful, you will get:
+SUCCESS (20 tests, 0 failures)                                                                                         
 
 Of course you can replace the regular
 ~path\to\unzipped-liblouis-win32\share\liblouis\tables~ with any other
@@ -169,6 +179,25 @@ The website [[https://github.com/][www.github.com]] generally works great with N
 creating a pull request, which is a challenge with both NVDA and JAWS.
 It can be done, but requires you to cheat the automatic selection of
 branches, which usually takes more than a few tries each time.
+However, you can try submitting your changes using the following workflow, at least with NVDA and firefox:
+1. Create an account if you have not done so
+2. Fork your own copy of liblouis. At this point, you will have effectively mirrored everything up to the latest point. This will enable you to work on what you want without interfering with the original liblouis.
+3. If you now go to the github.com site, you will find your forked repositories, along other repositories you might be watching. Select the forked liblouis repository, then
+4. Once inside the forked liblouis repository (the window title will say "your username/liblouis"), select a branch for which you are planning to work on, or create your own if it does not exist. You will find a button called switch branches or tags, which can be located more easily by pressing t to locate a table into the web page, then arrowing up a few times.
+This will bring up a context menu with available choices and a search box. You could type what you want into the search box, you wouldn't need to press enter the list is updated dynamically (using html5) so you will need to reactivate browse mode and arrow down, the branch you want should be presented as a link or a button should exist to make a new one.
+5. Once a branch is selected, you can now upload your files using the link to upload them, which ideally should be your table (.ctb) file and an accompanying yaml test. Then once your files have been uploaded, you can find the link called pull request. Make sure your tests are not failing, or if they are, then leave comments on the provided boxes (extended description)
+6. At this point, Github will ask you to select a base repository  and a destination repository. yoou should select the button called compare across forks, and then select the repositories as such, all using the b or shift B keys to navigate: 
+Press b once and you will hear, "Choose a Base Repository menu button expanded  subMenu". At htis time this button is collapsed, but you can press space bar on it, then disable browse mode. You will be put into a search box which will work exactly the same way as the one described in step 4. Selection is then carried either by pressing tab repeatedly (since the menu is expanded) and then pressing enter on whichever branch or repository you would like to pick. When you press enter or escape to cancel, the menu is collapsed and then you can enter Browse mode again to confirm your selection.
+The liblouis repository should be the first one selected, in other words, the base fork. The second choice (if you press b a second time and hear "base: master   ") is the branch you wish to work on. Select the existing branch or do not select any if your branch is new.
+If you press b once more, you should hear: "Choose a Head Repository". This is your own forked copy of liblouis, so pick that one. Then, pressing b a fourth and final time should announce "compare: master   ". That is the branch you want to merge, known as the compare branch. It can be the one you worked on, or the new one you created. 
+Selecting branches should update the page. When the page is updated, arrowing down past the "Create pull request " button should list or tell you if there are any changes and whether the branches can be merged. 
+7. If everything sounds good, then use the create button and give the pull request (sometimes known as pr) a descriptive name such as "new table and test for english grade 3"
+Your pull request should now be created and working.
+
+You can use the conversation tab accessed after the second heading at level one to post comments, reply to suggestions and so on. 
+You can also use the files changed link to review specific changes to files, or download and or edit them online (editor is fiddly but should be usable with screen readers at least for copying and pasting)
+When browsing changed files you are presented with tables which are giving you a line number, the original text, then the changed text, if any (called difs). There are buttons for adding review comments for each line, they are located before the line in question so keep that in mind when writing review comments. They only show portions of files so if you wish to download a file, you should go to the start of the table, and a link to view the whole file should be there. If you wish to download the file, then you should use that link and then find a link called "raw". It will open the file which then you can copy and paste into your text editor.
+When inserting comments above the edit box for the comment there are two tabs. You should use the preview tab before posting to ensure that citations and other syntax looks OK. Buttons above the edit box work as expected. When you press, for example, the insert quotation button a greater than sign is inserted, followed by a white space  and the edit cursor is placed automatically after that space., which you can verify by exiting browse mode. Whatever you type between that sign and two consecutive blank lines is treated as a citation.
 
 * Question not answered?
 
