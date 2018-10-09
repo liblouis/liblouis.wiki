@@ -86,8 +86,10 @@ the braille display, choosing the unicode braille table as input under
 the NVDA braille settings. The [[https://addons.nvda-project.org/addons/brailleExtender.en.html][braille extender add on]] is recommended for quick switching of tables.
 
 A structure for a simple test could be written as:
-two white spaces, a dash, another white space, another dash, then the word in text form 
-then a line break, followed by four white spaces, a dash and the expected Braille translation
+
+two white spaces, a dash, another white space, another dash, another white space then the word in text form 
+
+then a line break, followed by four white spaces, a dash, a white space  and the expected Braille translation
 
 In any case, the manual will describe exactly what those elements are. This is of course better understood and done using a braille display, which could e especially helpful for detecting indentation inconsistencies.
 
