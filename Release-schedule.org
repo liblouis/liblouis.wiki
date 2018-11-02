@@ -30,8 +30,8 @@ please provide test data.
 
 * Will my improvements be in the next release?
 
-If there is a pull request and all the tests pass then it save to say
-that it will be in the next release. If you send a patch to the
+If there is a pull request and all the tests pass then it is safe to 
+say that it will be in the next release. If you send a patch to the
 mailing list give some extra time, as we have to run the tests
 ourselves and might have some questions before including it. So make
 sure to give us enough time before a release date.
