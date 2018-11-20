@@ -8,8 +8,6 @@ The next few releases will be according to the following table:
 
 | Release | Date             |
 |---------+------------------|
-|     3.5 | March 5 2018     |
-|     3.6 | June 4 2018      |
 |     3.7 | September 3 2018 |
 |     3.8 | December 3 2018  |
 |     3.9 | March 4 2019     |
