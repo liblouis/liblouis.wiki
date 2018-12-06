@@ -38,6 +38,7 @@ There is no official standard for the tags yet. The idea is to start using somet
 Other ideas are:
 
 - `#+system`: Identifier of the implemented braille system as a whole (not identifying specific variants like g1/g2; this info should be encoded in other fields). Ideally this identifier should be in some official braille metadata registry. This could possibly be linked to [DAISY standardisation work](https://github.com/daisy/epub-revision-a11y/wiki/Proposed-approach-for-Braille-metadata).
+- `#+variant`: Variant of the braille system, but not related to contraction grade (e.g. currently used in cmn-Hans-CN table to specify that the code does not convey tone information).
 - `#+version`: Publication year of the braille code.
 - `#+id`: Globally unique identifier (guid) of the Liblouis table (see https://github.com/liblouis/liblouis/issues/285).
 
