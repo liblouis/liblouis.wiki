@@ -1,0 +1,3 @@
+On this page we will explain in which direction we want the project to evolve. What are the long-term goals? Which big changes in the API and table format are we planning? Are there things that could be improved in the project management, the managing of contributions, etc. How to make the project sustainable?
+
+We can use this page as a guidance to prioritize issues, and we should keep the things listed here in mind when finding solutions for issues.
