@@ -85,7 +85,10 @@ using your keyboard and then type the expected braille output (they could be con
 the braille display, choosing the unicode braille table as input under
 the NVDA braille settings. The [[https://addons.nvda-project.org/addons/brailleExtender.en.html][braille extender add on]] is recommended for quick switching of tables.
 
-A structure for a simple test could be written as:
+A concise structure for a simple test could be written as:
+
+two white spaces followed by a dash, then a single white space. After this, you can use brackets and enclose the rest: first the word in text form followed immediately by a comma, another white space, and then the expected braille output, immediately followed by the closing bracket.
+However, another formatting option if this one seems complicated or simply will not fit on a small braille display could be:
 
 two white spaces, a dash, another white space, another dash, another white space then the word in text form 
 
