@@ -199,6 +199,32 @@ Selecting branches should update the page. When the page is updated, arrowing do
 7. If everything sounds good, then use the create button and give the pull request (sometimes known as pr) a descriptive name such as "new table and test for english grade 3"
 Your pull request should now be created and working.
 
+*** using git and tortoise git
+It turns out that there is a windows shell extension which can automate a lot of the commandline work for you. 
+
+[[https://tortoisegit.org/download/][Tortoise git]] is totally free and integrates with the windows explorer context menu. Its dialogs are for the most part very well structured and accessible, and you can commit changes, create pull requests, push changes, and so on. It also features a comprehensive and clear guide to how you can use git and its principles. For the most part, you can apply the instructions detailed above when using tortoise git. You will still need to clone your fork of the repository, as well as clone the original liblouis/liblouis repository in order to resolve conflicts (more on this below).
+
+**** Resolving conflicts
+
+This [[https://www.git-tower.com/learn/git/ebook/en/command-line/advanced-topics/merge-conflicts][has been explained]] elsewhere, but the nutshell is that when there are edits on exactly the same lines and they are different from each other, git will get confused and therefore will not know which line to select for a merge change--whether is the line you have, or the line that someone else has, and you must decide which one to keep. You will then find a resolve conflicts link which will take you to the files in question containing conflicts,or a command line suggestion for this.
+Unfortunately, using the web interface is at best barely doable for manually resolving smaller sets of conflicts, if you plan to examine and review each line closely since it presents confussion to any screen reader user, so it is advisable to implement the following workflow:
+
+Take note of which files are conflicting from the git website.
+then, either
+- if you are sure you have not touched anything in other files, open these using notepad++ locally on your computer from the most recent, latest original liblouis/liblouis clone. 
+or
+- If you are sure that the files should definitely be changed to what you have, with your own edits, then open the ones locally stored into your own repository also using notepad++
+
+
+- Select and copy all text, then on your browser, focus the previous button, disable browse mode and tab until you land into the edit box.
+- Press control home to go to the very beginning of the file, select to the end by pressing control shift end, and then the delete key. Then paste from clipboard. 
+
+When pasting content from the latest clone of the original liblouis repository,  we ensure we have not broken anything and also have told git that we wish to keep the files from the latest original liblouis repository as opposed to our changes.
+In the other case, if you have pasted content from your own files, you have told git to ignore the original liblouis files in their current state and your edits will prevail.
+In either case, you can now enable browse mode again and find the link above the editor (past the next and previous buttons) to mark files as resolved.
+
+If you get the suggestion to use the command line to solve conflicts, your best bet is to use the tortoise git sync command for this. You will be presented with the conflicts and will be given choices between solving with your changes or solving with the other repository's changes and tasks will be carried out automatically. You should then commit after finishing all operations.
+
 *** other git observations
 
 - You can use the conversation tab accessed after the second heading at level one once inside a commit to post comments, reply to suggestions and so on. 
