@@ -46,6 +46,7 @@ Note that various other metadata can be thought of, but is not necessarily suite
 
 - `#-name`: Pretty name/descriptions of braille code/table
 - `#-display-name`: Localized names/descriptions of braille code/table
+- `#-index-name`: For selecting a table from a list fast and efficiently we need the most important information only without any redundant information. Also It should look nice when sorted. This in contrast to the existing `#-display-name` field which is for describing a table accurately and should sound good.
 - `#-author`
 - `#-license`
 - `#-copyright`
