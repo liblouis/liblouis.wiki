@@ -1,3 +1,12 @@
+* Table of Contents 							:TOC:
+- [[#question][Question]]
+- [[#answer][Answer]]
+  - [[#yaml-tests][YAML Tests]]
+  - [[#dictionary-tests][Dictionary Tests]]
+  - [[#editing-yaml][Editing YAML]]
+  - [[#nvda-plug-in-to-enter-braille][NVDA plug-in to enter Braille]]
+  - [[#lou_trace-program-for-debugging][~lou_trace~ program for debugging]]
+
 * Question
 #+begin_quote
 Hi friends
@@ -7,15 +16,6 @@ in Liblouis. I need to learn an effective way to test the changes I
 made to the table. A clear step by step instructions will be
 appreciated.
 #+end_quote
-
-* Table of Contents 							:TOC:
-- [[#question][Question]]
-- [[#answer][Answer]]
-  - [[#yaml-tests][YAML Tests]]
-  - [[#dictionary-tests][Dictionary Tests]]
-  - [[#editing-yaml][Editing YAML]]
-  - [[#nvda-plug-in-to-enter-braille][NVDA plug-in to enter Braille]]
-  - [[#lou_trace-program-for-debugging][~lou_trace~ program for debugging]]
 
 * Answer
 I would say that the most important thing is to have good yaml tests
@@ -67,11 +67,11 @@ its current translation with Liblouis. Other suggestions for this
 problem would be welcome.
 
 ** NVDA plug-in to enter Braille
-Like you, I have used the /NVDA Unicode Braille input/ plug-in for
+Like you, I have used the [[https://addons.nvda-project.org/addons/unicodeBrailleInput.en.html][NVDA Unicode Braille input plug-in]] for
 entering Braille in my test files, but lately, I have started using a
-quicker method.  There is another plug-in called /PC Keyboard Braille
-input/, which is used to enter Braille through the keys on the home
-row of the PC keyboard. Use this plug-in and switch the input Braille
+quicker method. There is another plug-in called [[https://addons.nvda-project.org/addons/pcKeyboardBrailleInput.en.html][PC Keyboard Braille
+input]], which is used to enter Braille through the keys on the home row
+of the PC keyboard. Use this plug-in and switch the input Braille
 table in NVDA to Unicode, and you are good to go.
 
 ** ~lou_trace~ program for debugging
