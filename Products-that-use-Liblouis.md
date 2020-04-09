@@ -1,0 +1,14 @@
+- macOS/iOS VoiceOver
+- Windows Narrator
+- Android BrailleBack
+- JAWS
+- NVDA
+- Orca
+- Index Braille
+- DAISY Pipeline
+- BrailleBlaster
+- Dotify Studio
+- TactileView
+- Sao Mai Braille Viewer
+- Sao Mai Music Reader
+- ...
