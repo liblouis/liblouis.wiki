@@ -24,3 +24,4 @@
 | [Euler 2.0](http://sklep.altix.pl/en/euler-20) | [Altix sp. z o.o.](http://sklep.altix.pl/en/altix) | File conversion software | |
 | [ChromeVox](https://www.chromevox.com/) | | Screen reader | for Chrome OS |
 | [VoiceView](https://www.amazon.com/gp/help/customer/display.html?nodeId=201829330) | | Screen reader | for [Amazon Fire Tablet](https://www.amazon.com/Amazon-Fire-Tablet-Family/b?ie=UTF8&node=6669703011) (Fire OS) |
+| [odt2braille](http://odt2braille.sourceforge.net/) | DocArch, [Bert Frees](https://github.com/bertfrees) | LibreOffice plugin | uses older version of Liblouis |
