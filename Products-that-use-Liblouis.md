@@ -15,3 +15,4 @@
 | [TactileView](https://tactileview.com) | | | |
 | [Sao Mai Braille (SMB)](https://www.saomaicenter.org/en/smsoft/smb) | | | |
 | [Braille Me](http://innovisiontech.co/brailleme) | Innovision | Note taker | older version of Liblouis |
+| [Bookshare.org](https://www.bookshare.org) | Benetech, Inc. | Website | |
