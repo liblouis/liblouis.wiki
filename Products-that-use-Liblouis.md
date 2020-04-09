@@ -2,20 +2,21 @@
 | ---                                 | ---            | ---                | ---               |
 | [macOS/iOS VoiceOver](https://help.apple.com/voiceover/mac) | [Apple](https://www.apple.com) | Screen reader | |
 | [Windows Narrator](https://support.microsoft.com/en-us/help/22798/windows-10-complete-guide-to-narrator) | [Microsoft](https://www.microsoft.com) | Screen reader | |
-| [BrailleBack](https://play.google.com/store/apps/details?id=com.googlecode.eyesfree.brailleback&hl=en) | [Google LLC](https://www.google.com) | Screen reader for Android | |
-| [JAWS](https://www.freedomscientific.com/products/software/jaws/) | [Freedom Scientific](https://www.freedomscientific.com/) | Screen Reader | |
+| [BrailleBack](https://play.google.com/store/apps/details?id=com.googlecode.eyesfree.brailleback&hl=en) | [Google LLC](https://www.google.com) | Screen reader | for Android |
+| [JAWS](https://www.freedomscientific.com/products/software/jaws/) | [Freedom Scientific](https://www.freedomscientific.com/) | Screen reader | |
 | [NVDA](https://www.nvaccess.org) | [NV Access](https://www.nvaccess.org) | | |
-| [Orca](https://wiki.gnome.org/Projects/Orca) | [GNOME](https://www.gnome.org) | Screen Reader | |
+| [Orca](https://wiki.gnome.org/Projects/Orca) | [GNOME](https://www.gnome.org) | Screen reader | |
 | [BRLTTY](https://brltty.app) | | Screen reader | |
 | [Index-direct-Braille (idB)](https://www.indexbraille.com/getdoc/192e326f-cca1-45f5-9204-fd4cec3e7760/idb-index-direct-braille-(1)) | [Index Braille](https://www.indexbraille.com/en-us/braille-embossers) | | |
 | [Index BrailleApp](https://www.indexbraille.com/getdoc/7e149073-62e1-4080-a50f-81d3e17a6741/index-brailleapp) | [Index Braille](https://www.indexbraille.com/en-us/braille-embossers) | Braille editor | |
+| [Tiger Software Suite](https://viewplus.com/product/tiger-software-suite) | [ViewPlus](https://viewplus.com) | | |
 | [DAISY Pipeline](http://daisy.github.io/pipeline) | [DAISY Consortium](https://daisy.org) | File conversion software | |
-| [BrailleBlaster](https://brailleblaster.org) | [American Printing House for the Blind (APH)](https://www.aph.org) | | |
+| [BrailleBlaster](https://brailleblaster.org) | [American Printing House for the Blind (APH)](https://www.aph.org) | Braille editor | |
 | [Dotify Studio](http://brailleapps.github.io/) | [Myndigheten för tillgängliga mediers (MTM)](https://www.mtm.se) | | |
+| [Bookshare.org](https://www.bookshare.org) | [Benetech, Inc.](https://benetech.org) | E-book download service website | |
 | [cups-filters](https://github.com/OpenPrinting/cups-filters) | | | |
 | [TactileView](https://tactileview.com) | [Thinkable](https://thinkable.nl) | Drawing software | |
-| [Sao Mai Braille (SMB)](https://www.saomaicenter.org/en/smsoft/smb) | | | |
+| [Sao Mai Braille (SMB)](https://www.saomaicenter.org/en/smsoft/smb) | [Sao Mai Center](https://www.saomaicenter.org) | | |
 | [Braille Me](http://innovisiontech.co/brailleme) | [Innovision](http://innovisiontech.co/) | Note taker | older version of Liblouis |
-| [Bookshare.org](https://www.bookshare.org) | [Benetech, Inc.](https://benetech.org) | E-book download service website | |
 | [BrailleSense](https://www.hims-inc.com/product/braille-sense-u2) | [HIMS, Inc.](https://www.hims-inc.com/) | Note taker | |
 | [BrailleNote Touch](http://www.humanware.com/microsite/bntouch/index.php) | [Humanware](http://www.humanware.com) | Note taker | |
