@@ -12,7 +12,7 @@
 | [Tiger Software Suite](https://viewplus.com/product/tiger-software-suite) | [ViewPlus](https://viewplus.com) | | |
 | [DAISY Pipeline](http://daisy.github.io/pipeline) | [DAISY Consortium](https://daisy.org) | File conversion software | |
 | [BrailleBlaster](https://brailleblaster.org) | [American Printing House for the Blind (APH)](https://www.aph.org) | Braille editor | |
-| [Dotify Studio](http://brailleapps.github.io/) | [Myndigheten för tillgängliga mediers (MTM)](https://www.mtm.se) | | |
+| [Dotify Studio](http://brailleapps.github.io/) | [Myndigheten för tillgängliga mediers (MTM)](https://www.mtm.se) | File conversion software | |
 | [Bookshare.org](https://www.bookshare.org) | [Benetech, Inc.](https://benetech.org) | E-book download service website | |
 | [cups-filters](https://github.com/OpenPrinting/cups-filters) | | | |
 | [TactileView](https://tactileview.com) | [Thinkable](https://thinkable.nl) | Drawing software | |
@@ -20,3 +20,4 @@
 | [Braille Me](http://innovisiontech.co/brailleme) | [Innovision](http://innovisiontech.co/) | Note taker | older version of Liblouis |
 | [BrailleSense](https://www.hims-inc.com/product/braille-sense-u2) | [HIMS, Inc.](https://www.hims-inc.com/) | Note taker | |
 | [BrailleNote Touch](http://www.humanware.com/microsite/bntouch/index.php) | [Humanware](http://www.humanware.com) | Note taker | |
+| [Euler 2.0](http://sklep.altix.pl/en/euler-20) | [Altix sp. z o.o.](http://sklep.altix.pl/en/altix) | File conversion software | |
