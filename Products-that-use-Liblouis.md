@@ -9,7 +9,7 @@
 - DAISY Pipeline
 - BrailleBlaster
 - Dotify Studio
-- CUPS
+- Cups-filters
 - TactileView
 - Sao Mai Braille Viewer
 - Sao Mai Music Reader
