@@ -20,9 +20,10 @@
 | [Sao Mai Braille (SMB)](https://www.saomaicenter.org/en/smsoft/smb) | [Sao Mai Center](https://www.saomaicenter.org) | File conversion software, editor | |
 | [Braille Me](http://innovisiontech.co/brailleme) | [Innovision](http://innovisiontech.co/) | Note taker | uses older version of Liblouis |
 | [BrailleSense](https://www.hims-inc.com/product/braille-sense-u2) | [HIMS, Inc.](https://www.hims-inc.com/) | Note taker | |
-| [BrailleNote Touch](http://www.humanware.com/microsite/bntouch/index.php) | [Humanware](http://www.humanware.com) | Note taker | |
+| [BrailleNote Touch](http://www.humanware.com/microsite/bntouch/index.php) | [Humanware](http://www.humanware.com) | Note taker, tablet | |
 | [Euler 2.0](http://sklep.altix.pl/en/euler-20) | [Altix sp. z o.o.](http://sklep.altix.pl/en/altix) | File conversion software | |
 | [ChromeVox](https://www.chromevox.com/) | | Screen reader | for Chrome OS |
 | [VoiceView](https://www.amazon.com/gp/help/customer/display.html?nodeId=201829330) | | Screen reader | for [Amazon Fire Tablet](https://www.amazon.com/Amazon-Fire-Tablet-Family/b?ie=UTF8&node=6669703011) (Fire OS) |
 | [odt2braille](http://odt2braille.sourceforge.net/) | DocArch, [Bert Frees](https://github.com/bertfrees) | LibreOffice plugin | uses older version of Liblouis |
 | [HTCom](https://helptech.de/en/service/support/service-software/htcom) | [Help Tech](https://helptech.de) | File conversion software | for use with Help Tech braille devices |
+| [Orbit Reader 20 Plus](https://www.orbitresearch.com/product/orbit-reader-20-plus/) | [Orbit Research](https://www.orbitresearch.com) | Note taker | |
