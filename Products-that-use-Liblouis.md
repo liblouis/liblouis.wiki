@@ -25,3 +25,4 @@
 | [ChromeVox](https://www.chromevox.com/) | | Screen reader | for Chrome OS |
 | [VoiceView](https://www.amazon.com/gp/help/customer/display.html?nodeId=201829330) | | Screen reader | for [Amazon Fire Tablet](https://www.amazon.com/Amazon-Fire-Tablet-Family/b?ie=UTF8&node=6669703011) (Fire OS) |
 | [odt2braille](http://odt2braille.sourceforge.net/) | DocArch, [Bert Frees](https://github.com/bertfrees) | LibreOffice plugin | uses older version of Liblouis |
+| [HTCom](https://helptech.de/en/service/support/service-software/htcom) | [Help Tech](https://helptech.de) | File conversion software for Help Tech braille devices | |
