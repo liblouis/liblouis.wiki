@@ -4,9 +4,9 @@
 - JAWS
 - NVDA
 - Orca
-- BRLTTY
-- Index Braille
-- DAISY Pipeline
+- [BRLTTY](https://brltty.app)
+- [Index Braille](https://www.indexbraille.com/en-us/braille-embossers)
+- [DAISY Pipeline](http://daisy.github.io/pipeline)
 - BrailleBlaster
 - Dotify Studio
 - Cups-filters
