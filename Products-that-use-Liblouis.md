@@ -4,10 +4,12 @@
 - JAWS
 - NVDA
 - Orca
+- BRLTTY
 - Index Braille
 - DAISY Pipeline
 - BrailleBlaster
 - Dotify Studio
+- CUPS
 - TactileView
 - Sao Mai Braille Viewer
 - Sao Mai Music Reader
