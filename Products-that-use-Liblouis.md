@@ -7,17 +7,17 @@
 | [NVDA](https://www.nvaccess.org) | [NV Access](https://www.nvaccess.org) | | |
 | [Orca](https://wiki.gnome.org/Projects/Orca) | [GNOME](https://www.gnome.org) | Screen reader | |
 | [BRLTTY](https://brltty.app) | | Screen reader | |
-| [Index-direct-Braille (idB)](https://www.indexbraille.com/getdoc/192e326f-cca1-45f5-9204-fd4cec3e7760/idb-index-direct-braille-(1)) | [Index Braille](https://www.indexbraille.com/en-us/braille-embossers) | | |
-| [Index BrailleApp](https://www.indexbraille.com/getdoc/7e149073-62e1-4080-a50f-81d3e17a6741/index-brailleapp) | [Index Braille](https://www.indexbraille.com/en-us/braille-embossers) | Editor | |
-| [Tiger Software Suite](https://viewplus.com/product/tiger-software-suite) | [ViewPlus](https://viewplus.com) | | |
+| [Index-direct-Braille (idB)](https://www.indexbraille.com/getdoc/192e326f-cca1-45f5-9204-fd4cec3e7760/idb-index-direct-braille-(1)) | [Index Braille](https://www.indexbraille.com/en-us/braille-embossers) | File conversion software | for use with Index embossers |
+| [Index BrailleApp](https://www.indexbraille.com/getdoc/7e149073-62e1-4080-a50f-81d3e17a6741/index-brailleapp) | [Index Braille](https://www.indexbraille.com/en-us/braille-embossers) | File conversion software, editor | for use with Index embossers |
+| [Tiger Software Suite](https://viewplus.com/product/tiger-software-suite) | [ViewPlus](https://viewplus.com) | File conversion software, editor | for use with Viewplus embossers |
 | [DAISY Pipeline](http://daisy.github.io/pipeline) | [DAISY Consortium](https://daisy.org) | File conversion software | |
-| [BrailleBlaster](https://brailleblaster.org) | [American Printing House for the Blind (APH)](https://www.aph.org) | File conversion software / editor | |
+| [BrailleBlaster](https://brailleblaster.org) | [American Printing House for the Blind (APH)](https://www.aph.org) | File conversion software, editor | |
 | [Send To Braille](https://tech.aph.org/lt/) | [American Printing House for the Blind (APH)](https://www.aph.org) | File conversion software | 
 | [Dotify Studio](http://brailleapps.github.io/) | [Myndigheten för tillgängliga mediers (MTM)](https://www.mtm.se) | File conversion software | |
 | [Bookshare.org](https://www.bookshare.org) | [Benetech, Inc.](https://benetech.org) | E-book download service website | |
-| [cups-filters](https://github.com/OpenPrinting/cups-filters) | | | |
+| [cups-filters](https://github.com/OpenPrinting/cups-filters) | | Printing system | [CUPS](https://www.cups.org/) |
 | [TactileView](https://tactileview.com) | [Thinkable](https://thinkable.nl) | Drawing software | |
-| [Sao Mai Braille (SMB)](https://www.saomaicenter.org/en/smsoft/smb) | [Sao Mai Center](https://www.saomaicenter.org) | | |
+| [Sao Mai Braille (SMB)](https://www.saomaicenter.org/en/smsoft/smb) | [Sao Mai Center](https://www.saomaicenter.org) | File conversion software, editor | |
 | [Braille Me](http://innovisiontech.co/brailleme) | [Innovision](http://innovisiontech.co/) | Note taker | uses older version of Liblouis |
 | [BrailleSense](https://www.hims-inc.com/product/braille-sense-u2) | [HIMS, Inc.](https://www.hims-inc.com/) | Note taker | |
 | [BrailleNote Touch](http://www.humanware.com/microsite/bntouch/index.php) | [Humanware](http://www.humanware.com) | Note taker | |
@@ -25,4 +25,4 @@
 | [ChromeVox](https://www.chromevox.com/) | | Screen reader | for Chrome OS |
 | [VoiceView](https://www.amazon.com/gp/help/customer/display.html?nodeId=201829330) | | Screen reader | for [Amazon Fire Tablet](https://www.amazon.com/Amazon-Fire-Tablet-Family/b?ie=UTF8&node=6669703011) (Fire OS) |
 | [odt2braille](http://odt2braille.sourceforge.net/) | DocArch, [Bert Frees](https://github.com/bertfrees) | LibreOffice plugin | uses older version of Liblouis |
-| [HTCom](https://helptech.de/en/service/support/service-software/htcom) | [Help Tech](https://helptech.de) | File conversion software for Help Tech braille devices | |
+| [HTCom](https://helptech.de/en/service/support/service-software/htcom) | [Help Tech](https://helptech.de) | File conversion software | for use with Help Tech braille devices |
