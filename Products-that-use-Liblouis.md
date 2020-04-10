@@ -27,3 +27,5 @@
 | [odt2braille](http://odt2braille.sourceforge.net/) | DocArch, [Bert Frees](https://github.com/bertfrees) | LibreOffice plugin | uses older version of Liblouis |
 | [HTCom](https://helptech.de/en/service/support/service-software/htcom) | [Help Tech](https://helptech.de) | File conversion software | for use with Help Tech braille devices |
 | [Orbit Reader 20 Plus](https://www.orbitresearch.com/product/orbit-reader-20-plus/) | [Orbit Research](https://www.orbitresearch.com) | Note taker | |
+| [RoboBraille](https://robobraille.org) | [Sensus ApS](https://sensus.dk/en?language=en) | File conversion service website | |
+| [MathPlayer](https://www.dessci.com/en/products/mathplayer) | [Design Science](https://www.dessci.com) | Math reader | |
