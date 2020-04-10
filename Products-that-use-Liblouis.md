@@ -5,16 +5,16 @@
 | [BrailleBack](https://play.google.com/store/apps/details?id=com.googlecode.eyesfree.brailleback&hl=en) | [Google LLC](https://www.google.com) | Screen reader | for Android |
 | [JAWS](https://www.freedomscientific.com/products/software/jaws/) | [Freedom Scientific](https://www.freedomscientific.com/) | Screen reader | |
 | [NVDA](https://www.nvaccess.org) | [NV Access](https://www.nvaccess.org) | | |
-| [Orca](https://wiki.gnome.org/Projects/Orca) | [GNOME](https://www.gnome.org) | Screen reader | |
-| [BRLTTY](https://brltty.app) | | Screen reader | |
+| [Orca](https://wiki.gnome.org/Projects/Orca) |  | Screen reader | [GNOME](https://www.gnome.org) |
+| [BRLTTY](https://brltty.app) | [Dave Mielke](http://mielke.cc), Nicolas Pitre, Stéphane Doyon | Screen reader | |
 | [Index-direct-Braille (idB)](https://www.indexbraille.com/getdoc/192e326f-cca1-45f5-9204-fd4cec3e7760/idb-index-direct-braille-(1)) | [Index Braille](https://www.indexbraille.com/en-us/braille-embossers) | File conversion software | for use with Index embossers |
 | [Index BrailleApp](https://www.indexbraille.com/getdoc/7e149073-62e1-4080-a50f-81d3e17a6741/index-brailleapp) | [Index Braille](https://www.indexbraille.com/en-us/braille-embossers) | File conversion software, editor | for use with Index embossers |
 | [Tiger Software Suite](https://viewplus.com/product/tiger-software-suite) | [ViewPlus](https://viewplus.com) | File conversion software, editor | for use with Viewplus embossers |
 | [DAISY Pipeline](http://daisy.github.io/pipeline) | [DAISY Consortium](https://daisy.org) | File conversion software | |
 | [BrailleBlaster](https://brailleblaster.org) | [American Printing House for the Blind (APH)](https://www.aph.org) | File conversion software, editor | |
 | [Send To Braille](https://tech.aph.org/lt/) | [American Printing House for the Blind (APH)](https://www.aph.org) | File conversion software | 
-| [Dotify Studio](http://brailleapps.github.io/) | [Myndigheten för tillgängliga mediers (MTM)](https://www.mtm.se) | File conversion software | |
-| [Bookshare.org](https://www.bookshare.org) | [Benetech, Inc.](https://benetech.org) | E-book download service website | |
+| [Dotify Studio](http://brailleapps.github.io/) | [Myndigheten för Tillgängliga Mediers (MTM)](https://www.mtm.se) | File conversion software | |
+| [Bookshare.org](https://www.bookshare.org) | [Benetech, Inc.](https://benetech.org) | E-book download service | |
 | [cups-filters](https://github.com/OpenPrinting/cups-filters) | | Printing system | [CUPS](https://www.cups.org/) |
 | [TactileView](https://tactileview.com) | [Thinkable](https://thinkable.nl) | Drawing software | |
 | [Sao Mai Braille (SMB)](https://www.saomaicenter.org/en/smsoft/smb) | [Sao Mai Center](https://www.saomaicenter.org) | File conversion software, editor | |
@@ -27,5 +27,6 @@
 | [odt2braille](http://odt2braille.sourceforge.net/) | DocArch, [Bert Frees](https://github.com/bertfrees) | LibreOffice plugin | uses older version of Liblouis |
 | [HTCom](https://helptech.de/en/service/support/service-software/htcom) | [Help Tech](https://helptech.de) | File conversion software | for use with Help Tech braille devices |
 | [Orbit Reader 20 Plus](https://www.orbitresearch.com/product/orbit-reader-20-plus/) | [Orbit Research](https://www.orbitresearch.com) | Note taker | |
-| [RoboBraille](https://robobraille.org) | [Sensus ApS](https://sensus.dk/en?language=en) | File conversion service website | |
+| [RoboBraille.org](https://robobraille.org) | [Sensus ApS](https://sensus.dk/en?language=en) | File conversion service | |
 | [MathPlayer](https://www.dessci.com/en/products/mathplayer) | [Design Science](https://www.dessci.com) | Math reader | |
+| [Braille to Go (B2G)](https://www.nbp.org/ic/nbp/technology/products.html) | [National Braille Press (NBP)](https://www.nbp.org) | Note taker | [user manual](https://brltty.app/archive/B2G/UserInterface.html) |
