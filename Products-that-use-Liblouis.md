@@ -31,3 +31,6 @@
 | [MathPlayer](https://www.dessci.com/en/products/mathplayer) | [Design Science](https://www.dessci.com) | Math reader | |
 | [Braille to Go (B2G)](https://www.nbp.org/ic/nbp/technology/products.html) | [National Braille Press (NBP)](https://www.nbp.org) | Note taker | [user manual](https://brltty.app/archive/B2G/UserInterface.html) |
 | [Worship for All](http://www.torchtrust.org/smartweb/accessibleworship) | [Torch Trust](http://www.torchtrust.org/) | Online file conversion service | |
+| [EasyConverter Express](https://www.yourdolphin.com/en-gb/products/organisation/easyconverter-express) | [Dolphin](https://yourdolphin.com) | File conversion software | |
+| [Advanced Braille Keyboard](https://play.google.com/store/apps/details?id=abk.keyboard) | Nalin Sathyan | Braille input software | [user manual](https://advanced-braille-keyboard.blogspot.com) |
+| [IBus-Braille](https://tracker.debian.org/pkg/ibus-braille) | Nalin Sathyan | Braille input software | [IBus](https://github.com/ibus/ibus/wiki) |
