@@ -35,7 +35,7 @@ tool queries the licenses and the copyrights:
 #+NAME: LGPLv3-tables
 #+BEGIN_SRC shell :cache yes
 cd ~/src/liblouis/tables
-licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep 'LGPL (v3 or later)'
+licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding utf8 --machine * | grep 'LGPL-3+'
 #+END_SRC
 
 #+RESULTS[985143b627a97b50a64f6067f6d2d29bd4186dc1]: LGPLv3-tables
@@ -62,7 +62,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 #+NAME: LGPLv21-tables
 #+BEGIN_SRC shell :cache yes
 cd ~/src/liblouis/tables
-licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep 'LGPL (v2.1 or later)'
+licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding utf8 --machine * | grep 'LGPL-2.1+'
 #+END_SRC
 
 #+RESULTS[fb9564c6c11a3490c012afb2f7675dc05b11c980]: LGPLv21-tables
@@ -317,7 +317,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --mac
 #+NAME: Other-license-tables
 #+BEGIN_SRC shell :cache yes
 cd ~/src/liblouis/tables
-licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --encoding utf8 --machine * | grep -v 'LGPL (v2.1 or later)' | grep -v 'LGPL (v3 or later)'
+licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding utf8 --machine * | grep -v 'LGPL-2.1+' | grep -v 'LGPL-3+'
 #+END_SRC
 
 #+RESULTS[ace2286a3d62a53ccbeab061495831df5f615a05]: Other-license-tables
