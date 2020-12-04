@@ -388,6 +388,7 @@ copyright holders:
 | The BRLTTY Team                                                                            |
 | Tsengel Maidar tsengel@digitalsunngo.org of Digital Sun Accessible Technology Development  |
 | ViewPlus Technologies, Inc. www.viewplus.com                                               |
+| Igor B. Poretsky <poretsky@mlbox.ru>                                                       |
 
 We can then figure out the copyright holders that we still need
 permission with the respective tables that they own:
