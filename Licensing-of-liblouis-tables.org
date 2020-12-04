@@ -423,35 +423,29 @@ permission with the respective tables that they own:
 | Caterina Avoledo <catery81@yahoo.it>                                                | 1 | (it-it-comp8.utb)                                             |
 | Jürgen Dengo <jyrgen.dengo@gmail.com>                                               | 1 | (et-g0.utb)                                                   |
 
-The above table was created using the following piece of Clojure code:
-
 #+NAME: Copyright-holders-with-tables
-#+BEGIN_SRC clojure :results table :cache yes :var tables=LGPLv3-tables permissions=Permissions
-  (require '[clojure.string :as str])
+#+begin_src python :var tables=LGPLv3-tables permissions=Permissions
+  import re
+  def extract_copyright_holders(copyright_holders):
+      return [re.sub(r'\d|-|,', "", c).strip() for c in copyright_holders.split('/')]
 
-  (def owner-agrees (set (map first permissions)))
+  def owner_and_table(table, copyright_holders):
+      return [[c, table] for c in extract_copyright_holders(copyright_holders)]
 
-  (defn extract-copyright-holders
-    "Extract a sequence of copyright holders from a string as returned
-    by `licensecheck`"
-    [copyright-holders]
-    (->> (str/split copyright-holders #"/")
-         (map str/trim)
-         (map #(str/replace % #"^[-,0-9 ]+" ""))))
+  def flatten(l):
+      return [item for sublist in l for item in sublist]
 
-  (defn owner-and-table
-    "Return a sequence of vectors of owners and the table that they have
-    copyrights on"
-    [[table _ copyright-holders]]
-    (map #(vector % table) (extract-copyright-holders copyright-holders)))
+  def group(l, permissions):
+      from collections import defaultdict
+      res = defaultdict(list)
+      for owner, table in l:
+	  if owner not in flatten(permissions):
+	      res[owner].append(table)
+      return res
 
-  (reverse
-   (sort-by #(second %)
-            (map (fn [[k v]]
-                   (let [tables (map second v)]
-                     [k (count tables) tables]))
-                 (group-by first
-                           (filter (fn [[k v]] (when-not (owner-agrees k) [k v]))
-                                   (mapcat owner-and-table tables))))))
-#+END_SRC
+  def sort(l):
+      return sorted(l, key=lambda copyright_holder: -copyright_holder[1])
+
+  return sort([[k, len(v), ", ".join(v)] for k,v in group(flatten([owner_and_table(t[0], t[2]) for t in tables]),permissions).items()])
+#+end_src
 
