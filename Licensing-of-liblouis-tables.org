@@ -33,12 +33,12 @@ tool queries the licenses and the copyrights:
 ** Tables licensed under LGPLv3+
 
 #+NAME: LGPLv3-tables
-#+BEGIN_SRC shell :cache yes
+#+BEGIN_SRC shell
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding utf8 --machine * | grep 'LGPL-3+'
 #+END_SRC
 
-#+RESULTS[2b6370d5b6bdadde04c7e68559c02844e43411e8]: LGPLv3-tables
+#+RESULTS: LGPLv3-tables
 | Es-Es-G0.utb     | LGPL-3+ | 2012 José Enrique Fernández del Campo and Juan Carlos Buño Suárez <quetzatl@eresmas.net>                                                          |
 | et-g0.utb        | LGPL-3+ | 2012 Mesar Hameed <mesar.hameed@gmail.com> / 2012 Jürgen Dengo <jyrgen.dengo@gmail.com> / 1999-2006 The BRLTTY Team                               |
 | is-chardefs6.cti | LGPL-3+ | 2010 INIB (Iceland National Institute for the Blind)                                                                                              |
@@ -56,12 +56,12 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding 
 ** Tables licensed under LGPLv2.1+
 
 #+NAME: LGPLv21-tables
-#+BEGIN_SRC shell :cache yes
+#+BEGIN_SRC shell
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding utf8 --machine * | grep 'LGPL-2.1+'
 #+END_SRC
 
-#+RESULTS[1d9616dde14b2dfb94a032268e62f42d2f251615]: LGPLv21-tables
+#+RESULTS: LGPLv21-tables
 | afr-za-g1.ctb                            | LGPL-2.1+                 | 2019 South African Braille Authority <http:www.sabrailleauthority.org.za> / 2014, 2019 Greg Kearney <gkearney@gmail.com>                                                                                                                                                                                                  |
 | afr-za-g2.ctb                            | LGPL-2.1+                 | 2019-2020 South African Braille Authority <http:www.sabrailleauthority.org.za> / 2019 Greg Kearney <gkearney@gmail.com>                                                                                                                                                                                                   |
 | ar-ar-comp8.utb                          | LGPL-2.1+                 | 2020 Mada, Qatar Assistive Technology Center <Braille@mada.org.qa> / 2018 Ikrami Ahmad <ikrami.ahmad@gmail.com>                                                                                                                                                                                                           |
@@ -331,7 +331,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding 
 ** Tables licensed under some other license
 
 #+NAME: Other-license-tables
-#+BEGIN_SRC shell :cache yes
+#+BEGIN_SRC shell
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding utf8 --machine * | grep -v 'LGPL-2.1+' | grep -v 'LGPL-3+'
 #+END_SRC
@@ -354,7 +354,7 @@ revision history will reveal who was the author and hence the
 copyright owner
 
 #+NAME: hyphenation-tables
-#+BEGIN_SRC shell :cache yes
+#+BEGIN_SRC shell
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.dic' --machine * | sort -k2
 #+END_SRC
