@@ -359,23 +359,26 @@ cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.dic' --machine * | sort -k2
 #+END_SRC
 
-#+RESULTS[b0433e92167f099b6ec1c00b7dc5ca198bf3cce1]: hyphenation-tables
-| hyph_cs_CZ.dic | UNKNOWN | *No copyright* |
-| hyph_da_DK.dic | UNKNOWN | *No copyright* |
-| hyph_de_DE.dic | UNKNOWN | *No copyright* |
-| hyph_en_US.dic | UNKNOWN | *No copyright* |
-| hyph_eo.dic    | UNKNOWN | *No copyright* |
-| hyph_es_ES.dic | UNKNOWN | *No copyright* |
-| hyph_fr_FR.dic | UNKNOWN | *No copyright* |
-| hyph_hu_HU.dic | UNKNOWN | *No copyright* |
-| hyph_it_IT.dic | UNKNOWN | *No copyright* |
-| hyph_nb_NO.dic | UNKNOWN | *No copyright* |
-| hyph_nl_NL.dic | UNKNOWN | *No copyright* |
-| hyph_nn_NO.dic | UNKNOWN | *No copyright* |
-| hyph_pl_PL.dic | UNKNOWN | *No copyright* |
-| hyph_pt_PT.dic | UNKNOWN | *No copyright* |
-| hyph_ru.dic    | UNKNOWN | *No copyright* |
-| hyph_sv_SE.dic | UNKNOWN | *No copyright* |
+#+RESULTS: hyphenation-tables
+| de-g1-core-patterns.dic | GENERATED FILE | *No copyright* |
+| de-g2-core-patterns.dic | GENERATED FILE | *No copyright* |
+| hyph_hu_HU.dic          | UNKNOWN        | 2r.            |
+| hyph_brl_da_dk.dic      | UNKNOWN        | *No copyright* |
+| hyph_da_DK.dic          | UNKNOWN        | *No copyright* |
+| hyph_de_DE.dic          | UNKNOWN        | *No copyright* |
+| hyph_en_US.dic          | UNKNOWN        | *No copyright* |
+| hyph_eo.dic             | UNKNOWN        | *No copyright* |
+| hyph_es_ES.dic          | UNKNOWN        | *No copyright* |
+| hyph_fr_FR.dic          | UNKNOWN        | *No copyright* |
+| hyph_it_IT.dic          | UNKNOWN        | *No copyright* |
+| hyph_nb_NO.dic          | UNKNOWN        | *No copyright* |
+| hyph_nl_NL.dic          | UNKNOWN        | *No copyright* |
+| hyph_nn_NO.dic          | UNKNOWN        | *No copyright* |
+| hyph_pl_PL.dic          | UNKNOWN        | *No copyright* |
+| hyph_pt_PT.dic          | UNKNOWN        | *No copyright* |
+| hyph_ru.dic             | UNKNOWN        | *No copyright* |
+| hyph_sv_SE.dic          | UNKNOWN        | *No copyright* |
+| hyph_cs_CZ.dic          | UNKNOWN        | vz4nÄ      |
 
 * Copyright holders to ask
 
