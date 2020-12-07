@@ -39,20 +39,19 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding 
 #+END_SRC
 
 #+RESULTS[2b6370d5b6bdadde04c7e68559c02844e43411e8]: LGPLv3-tables
-| Es-Es-G0.utb     | LGPL-3+ | 2012 José Enrique Fernández del Campo and Juan Carlos Buño Suárez <quetzatl@eresmas.net>                                                                                                                   |
-| et-g0.utb        | LGPL-3+ | 2012 Mesar Hameed <mesar.hameed@gmail.com> / 2012 Jürgen Dengo <jyrgen.dengo@gmail.com> / 1999-2006 The BRLTTY Team                                                                                        |
-| is-chardefs6.cti | LGPL-3+ | 2010 INIB (Iceland National Institute for the Blind)                                                                                                                                                       |
-| is-chardefs8.cti | LGPL-3+ | 2009 INIB (Iceland National Institute for the Blind)                                                                                                                                                       |
-| it-it-comp8.utb  | LGPL-3+ | 2012, 2016 Simone Dal Maso <simone.dalmaso@juvox.it> / 2011 Caterina Avoledo <catery81@yahoo.it>                                                                                                           |
-| nl-BE-g0.utb     | LGPL-3+ | 2015-2016, 2018 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010-2011 DocArch <http:www.docarch.be>                                                                     |
-| nl-chardefs.uti  | LGPL-3+ | 2015-2016, 2018-2019 Dedicon <http:www.dedicon.nl> / 2014, 2019 Bert Frees / 2014 CBB <http:www.cbb.nl> / 2010-2011 DocArch <http:www.docarch.be>                                                          |
-| nl-comp8.utb     | LGPL-3+ | 2020 Leonard de Ruijter <alderuijter@gmail.com> / 2019-2020 the Dutch Braille Authority <http:braille-autoriteit.org> / 2019-2020 Dedicon <http:www.dedicon.nl> / 2019 Babbage B.V. <http:www.babbage.com> |
-| nl-g0.uti        | LGPL-3+ | 2015-2016, 2018 Dedicon <http:www.dedicon.nl> / 2014-2015, 2019 Bert Frees / 2014 CBB <http:www.cbb.nl> / 2010-2011 DocArch <http:www.docarch.be>                                                          |
-| nl-NL-g0.utb     | LGPL-3+ | 2015-2016, 2018 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010-2011 DocArch <http:www.docarch.be>                                                                     |
-| pl-pl-comp8.ctb  | LGPL-3+ | 2019 Łukasz Golonka <wulfryk1@gmail.com> / 2015 Harpo Sp. z o. o. <info@harpo.com.pl>                                                                                                                      |
-| pt-pt-g2.ctb     | LGPL-3+ | 2009 Carlos Ferreira <cferreira9886@gmail.com>                                                                                                                                                             |
-| sr-chardefs.cti  | LGPL-3+ | 2011 Peter Engström <peter.engstrom@indexbraille.com> / 2011 Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                                                                                       |
-| sr-g1.ctb        | LGPL-3+ | 2011 Peter Engström <peter.engstrom@indexbraille.com> / 2011 Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                                                                                       |
+| Es-Es-G0.utb     | LGPL-3+ | 2012 José Enrique Fernández del Campo and Juan Carlos Buño Suárez <quetzatl@eresmas.net>                                                          |
+| et-g0.utb        | LGPL-3+ | 2012 Mesar Hameed <mesar.hameed@gmail.com> / 2012 Jürgen Dengo <jyrgen.dengo@gmail.com> / 1999-2006 The BRLTTY Team                               |
+| is-chardefs6.cti | LGPL-3+ | 2010 INIB (Iceland National Institute for the Blind)                                                                                              |
+| is-chardefs8.cti | LGPL-3+ | 2009 INIB (Iceland National Institute for the Blind)                                                                                              |
+| it-it-comp8.utb  | LGPL-3+ | 2012, 2016 Simone Dal Maso <simone.dalmaso@juvox.it> / 2011 Caterina Avoledo <catery81@yahoo.it>                                                  |
+| nl-BE-g0.utb     | LGPL-3+ | 2015-2016, 2018 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010-2011 DocArch <http:www.docarch.be>            |
+| nl-chardefs.uti  | LGPL-3+ | 2015-2016, 2018-2019 Dedicon <http:www.dedicon.nl> / 2014, 2019 Bert Frees / 2014 CBB <http:www.cbb.nl> / 2010-2011 DocArch <http:www.docarch.be> |
+| nl-g0.uti        | LGPL-3+ | 2015-2016, 2018 Dedicon <http:www.dedicon.nl> / 2014-2015, 2019 Bert Frees / 2014 CBB <http:www.cbb.nl> / 2010-2011 DocArch <http:www.docarch.be> |
+| nl-NL-g0.utb     | LGPL-3+ | 2015-2016, 2018 Dedicon <http:www.dedicon.nl> / 2014 CBB <http:www.cbb.nl> / 2014 Bert Frees / 2010-2011 DocArch <http:www.docarch.be>            |
+| pl-pl-comp8.ctb  | LGPL-3+ | 2019 Łukasz Golonka <wulfryk1@gmail.com> / 2015 Harpo Sp. z o. o. <info@harpo.com.pl>                                                             |
+| pt-pt-g2.ctb     | LGPL-3+ | 2009 Carlos Ferreira <cferreira9886@gmail.com>                                                                                                    |
+| sr-chardefs.cti  | LGPL-3+ | 2011 Peter Engström <peter.engstrom@indexbraille.com> / 2011 Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                              |
+| sr-g1.ctb        | LGPL-3+ | 2011 Peter Engström <peter.engstrom@indexbraille.com> / 2011 Monk Jeremiah, Manastir Decani <visokidecani@gmail.com>                              |
 
 ** Tables licensed under LGPLv2.1+
 
@@ -248,6 +247,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding 
 | ne.ctb                                   | LGPL-2.1+                 | 2010 Samuel Thibault <samuel.thibault@ens-lyon.org> / 2010 Leon Ungier <Leon.Ungier@ViewPlus.com>,                                                                                                                                                                                                                        |
 | nemethdefs.cti                           | LGPL-2.1+                 | 2004-2008 ViewPlus Technologies, Inc. www.viewplus.com / 2004-2006 JJB Software, Inc. www.jjb-software.com                                                                                                                                                                                                                |
 | nl-BE.dis                                | LGPL-2.1+                 | 2012 Bert Frees <bertfrees@gmail.com>                                                                                                                                                                                                                                                                                     |
+| nl-comp8.utb                             | LGPL-2.1+                 | 2020 Leonard de Ruijter <alderuijter@gmail.com> / 2019-2020 the Dutch Braille Authority <http:braille-autoriteit.org> / 2019-2020 Dedicon <http:www.dedicon.nl> / 2019 Babbage B.V. <http:www.babbage.com>                                                                                                                |
 | no-no-8dot-fallback-6dot-g0.utb          | LGPL-2.1+                 | 2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/ / 2015 NLB Norwegian library of talking books and braille, http:www.nlb.no/                                                                                                                                                                     |
 | no-no-8dot.utb                           | LGPL-2.1+                 | 2015 Norwegian library of talking books and braille (NLB)                                                                                                                                                                                                                                                                 |
 | no-no-braillo-047-01.dis                 | LGPL-2.1+                 | 2017 Lars Bjørndal <lars@lamasti.net>                                                                                                                                                                                                                                                                                     |
@@ -438,15 +438,13 @@ permission with the respective tables that they own:
 #+end_src
 
 #+RESULTS[14554ce797d489500a98df46048060f22a011800]: Copyright-holders-with-tables
-| Dedicon <http:www.dedicon.nl>                                                       | 5 | nl-BE-g0.utb, nl-chardefs.uti, nl-comp8.utb, nl-g0.uti, nl-NL-g0.utb |
-| INIB (Iceland National Institute for the Blind)                                     | 2 | is-chardefs6.cti, is-chardefs8.cti                                   |
-| Monk Jeremiah Manastir Decani <visokidecani@gmail.com>                              | 2 | sr-chardefs.cti, sr-g1.ctb                                           |
-| José Enrique Fernández del Campo and Juan Carlos Buño Suárez <quetzatl@eresmas.net> | 1 | Es-Es-G0.utb                                                         |
-| Jürgen Dengo <jyrgen.dengo@gmail.com>                                               | 1 | et-g0.utb                                                            |
-| Simone Dal Maso <simone.dalmaso@juvox.it>                                           | 1 | it-it-comp8.utb                                                      |
-| Caterina Avoledo <catery@yahoo.it>                                                  | 1 | it-it-comp8.utb                                                      |
-| Leonard de Ruijter <alderuijter@gmail.com>                                          | 1 | nl-comp8.utb                                                         |
-| the Dutch Braille Authority <http:brailleautoriteit.org>                            | 1 | nl-comp8.utb                                                         |
-| Łukasz Golonka <wulfryk@gmail.com>                                                  | 1 | pl-pl-comp8.ctb                                                      |
-| Harpo Sp. z o. o. <info@harpo.com.pl>                                               | 1 | pl-pl-comp8.ctb                                                      |
-| Carlos Ferreira <cferreira@gmail.com>                                               | 1 | pt-pt-g2.ctb                                                         |
+| Dedicon <http:www.dedicon.nl>                                                       | 4 | nl-BE-g0.utb, nl-chardefs.uti, nl-g0.uti, nl-NL-g0.utb |
+| INIB (Iceland National Institute for the Blind)                                     | 2 | is-chardefs6.cti, is-chardefs8.cti                     |
+| Monk Jeremiah Manastir Decani <visokidecani@gmail.com>                              | 2 | sr-chardefs.cti, sr-g1.ctb                             |
+| José Enrique Fernández del Campo and Juan Carlos Buño Suárez <quetzatl@eresmas.net> | 1 | Es-Es-G0.utb                                           |
+| Jürgen Dengo <jyrgen.dengo@gmail.com>                                               | 1 | et-g0.utb                                              |
+| Simone Dal Maso <simone.dalmaso@juvox.it>                                           | 1 | it-it-comp8.utb                                        |
+| Caterina Avoledo <catery@yahoo.it>                                                  | 1 | it-it-comp8.utb                                        |
+| Łukasz Golonka <wulfryk@gmail.com>                                                  | 1 | pl-pl-comp8.ctb                                        |
+| Harpo Sp. z o. o. <info@harpo.com.pl>                                               | 1 | pl-pl-comp8.ctb                                        |
+| Carlos Ferreira <cferreira@gmail.com>                                               | 1 | pt-pt-g2.ctb                                           |
