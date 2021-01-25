@@ -1,4 +1,0 @@
-- [[How-to-contribute][How to contribute]]
-- [[Release-schedule][Release schedule]]
-- [[Hyphenation-based-translation][Hyphenation based translation]]
-- [[Licensing-of-liblouis-tables][Licensing of liblouis tables]]
