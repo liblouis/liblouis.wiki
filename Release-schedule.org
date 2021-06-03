@@ -13,6 +13,8 @@ The next few releases will be according to the following table:
 |    3.17 | March 8 2021     |
 |    3.18 | June 7 2021      |
 |    3.19 | September 6 2021 |
+|    3.20 | December 6 2021  |
+|    3.21 | March 7 2022     |
 
 * What will be in the next release?
 
