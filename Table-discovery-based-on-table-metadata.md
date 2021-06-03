@@ -44,8 +44,8 @@ Other ideas are:
 
 Note that various other metadata can be thought of, but is not necessarily suited for discovery. For example:
 
-- `#-name`: Pretty name/descriptions of braille code/table
-- `#-display-name`: Localized names/descriptions of braille code/table
+- `#-name`: Pretty name/descriptions of braille code/table (endonym)
+- `#-display-name`: Localized names/descriptions of braille code/table (exonym)
 - `#-index-name`: For selecting a table from a list fast and efficiently we need the most important information only without any redundant information. Also It should look nice when sorted. This in contrast to the existing `#-display-name` field which is for describing a table accurately and should sound good.
 - `#-author`
 - `#-license`
