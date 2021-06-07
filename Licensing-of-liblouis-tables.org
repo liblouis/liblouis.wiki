@@ -33,7 +33,7 @@ tool queries the licenses and the copyrights:
 ** Tables licensed under LGPLv3+
 
 #+NAME: LGPLv3-tables
-#+BEGIN_SRC shell
+#+BEGIN_SRC shell :exports both
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding utf8 --machine * | grep 'LGPL-3+'
 #+END_SRC
@@ -51,7 +51,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding 
 ** Tables licensed under LGPLv2.1+
 
 #+NAME: LGPLv21-tables
-#+BEGIN_SRC shell
+#+BEGIN_SRC shell :exports both
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding utf8 --machine * | grep 'LGPL-2.1+'
 #+END_SRC
@@ -354,7 +354,7 @@ licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding 
 ** Tables licensed under some other license
 
 #+NAME: Other-license-tables
-#+BEGIN_SRC shell
+#+BEGIN_SRC shell :exports both
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.(ctb|utb|cti|uti|dis)' --deb-fmt --encoding utf8 --machine * | grep -v 'LGPL-2.1+' | grep -v 'LGPL-3+'
 #+END_SRC
@@ -369,7 +369,7 @@ revision history will reveal who was the author and hence the
 copyright owner
 
 #+NAME: hyphenation-tables
-#+BEGIN_SRC shell
+#+BEGIN_SRC shell :exports both
 cd ~/src/liblouis/tables
 licensecheck --copyright --check='\.dic' --machine * | sort -k2
 #+END_SRC
@@ -430,7 +430,7 @@ We can then figure out the copyright holders that we still need
 permission with the respective tables that they own:
 
 #+NAME: Copyright-holders-with-tables
-#+begin_src python :var tables=LGPLv3-tables permissions=Permissions
+#+begin_src python :var tables=LGPLv3-tables permissions=Permissions :exports both
   import re
   def extract_copyright_holders(copyright_holders):
       return [re.sub(r'\d|-|,', "", c).strip() for c in copyright_holders.split('/')]
