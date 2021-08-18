@@ -1,0 +1,89 @@
+#+title: Macro Opcode
+#+date: <2021-08-18 Mi>
+#+author: Christian Egli
+#+language: en
+
+* Abstract
+The liblouis "language" has evolved over time with new users bringing
+in new requirements. Some of the growth has been kind ad-hoc and we
+have in the past tried to make the opcodes more ergonomic and
+consistent (for example the emphasis opcodes).
+
+A major idea is that we could try to simplify the opcodes and try to
+implement some more complicated opcodes in terms of simpler more basic
+opcodes. Sort of moving from a [[https://cs.stanford.edu/people/eroberts/courses/soco/projects/risc/risccisc/][CISC approach to a RISC approach]].
+
+If I understand correctly the macro feature is a first step in that
+direction.
+
+[A short (~200 word) description of the technical issue being
+addressed.]
+
+* Motivation
+- what problems are we trying to solve?
+
+[Clearly explain why the existing language specification is inadequate
+to address the problem that this feature solves.]
+
+* Terminology
+The term /macro/ can refer to different things. There are [[http://wiki.c2.com/?LispMacro][lisp macros]]
+that transform lisp code. They are very different from [[https://gcc.gnu.org/onlinedocs/cpp/Macros.html][C macros]]. These
+are merely text based replacements.
+
+C macros have a number of [[https://gcc.gnu.org/onlinedocs/cpp/Macro-Pitfalls.html#Macro-Pitfalls][well known flaws]] so people generally stay
+away from them.
+
+* Rationale
+[Describe why particular design decisions were made.]
+
+* Specification
+#+begin_src
+macro myletter
+letter $1 $2
+attribute myletter $1
+eom
+
+myletter a 1
+#+end_src
+[Describe the syntax and semantics of any new language feature.]
+
+* Backwards Compatibility
+Does not impact any existing opcodes
+
+[Describe potential impact and severity on pre-existing code.]
+
+* Security Implications
+Not known
+
+[How could a malicious user take advantage of this new feature?]
+
+* How to Teach This
+[How to teach users, new and experienced, how to apply this feature to
+their work.]
+
+* Reference Implementation
+https://github.com/liblouis/liblouis/pull/1093
+
+[Link to any existing implementation and details about its state, e.g.
+proof-of-concept.]
+
+* Rejected Ideas
+[Why certain ideas that were brought while discussing this feature
+were not ultimately pursued.]
+
+* Open Issues
+- Language extensions :: One of my major reservations is that we have
+  to be very careful with /language extensions/. You can always add
+  but you can never go back.
+- Global namespace clobbering :: Another problem I have is that macros
+  clobber up the global namespace. If we ever want to add another
+  opcode we have to be extra careful not to step on some users toes as
+  they might have a macro with that name already.
+- $12 as arg :: This is a minor technical issue but right now ~$12~
+  will not work as the code only handles one char after the ~$~.
+
+[Any points that are still being decided/discussed.]
+
+* References
+
+
