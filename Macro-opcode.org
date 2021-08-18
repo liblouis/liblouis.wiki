@@ -5,13 +5,14 @@
 
 * Abstract
 The liblouis "language" has evolved over time with new users bringing
-in new requirements. Some of the growth has been kind ad-hoc and we
-have in the past tried to make the opcodes more ergonomic and
-consistent (for example the emphasis opcodes).
+in new requirements. Some of the growth has been kind ad-hoc and not
+very cosnistent. So we have over time tried to make the opcodes more
+ergonomic and consistent (for example the emphasis opcodes).
 
-A major idea is that we could try to simplify the opcodes and try to
-implement some more complicated opcodes in terms of simpler more basic
-opcodes. Sort of moving from a [[https://cs.stanford.edu/people/eroberts/courses/soco/projects/risc/risccisc/][CISC approach to a RISC approach]].
+A major idea is that we could try to simplify implementation of the
+opcodes and try to implement some opcodes in terms of general, more
+powerful opcodes. Some of it might be compared to moving from a [[https://cs.stanford.edu/people/eroberts/courses/soco/projects/risc/risccisc/][CISC
+approach to a RISC approach]].
 
 If I understand correctly the macro feature is a first step in that
 direction.
@@ -32,6 +33,8 @@ are merely text based replacements.
 
 C macros have a number of [[https://gcc.gnu.org/onlinedocs/cpp/Macro-Pitfalls.html#Macro-Pitfalls][well known flaws]] so people generally stay
 away from them.
+
+There are also [[https://www.gnu.org/software/make/manual/html_node/Call-Function.html#Call-Function][user defined functions in Make]].
 
 * Rationale
 [Describe why particular design decisions were made.]
