@@ -5,9 +5,9 @@
 
 * Abstract
 The liblouis "language" has evolved over time with new users bringing
-in new requirements. Some of the growth has been kind ad-hoc and not
-very cosnistent. So we have over time tried to make the opcodes more
-ergonomic and consistent (for example the emphasis opcodes).
+in new requirements. Some of the growth has been kind of ad-hoc and
+not very consistent. So we have over time tried to make the opcodes
+more ergonomic and consistent (for example the emphasis opcodes).
 
 A major idea is that we could try to simplify implementation of the
 opcodes and try to implement some opcodes in terms of general, more
