@@ -2,3 +2,4 @@
 - [[Release-schedule][Release schedule]]
 - [[Hyphenation-based-translation][Hyphenation based translation]]
 - [[Licensing-of-liblouis-tables][Licensing of liblouis tables]]
+- [[Macro-opcode][Macro opcode]]
