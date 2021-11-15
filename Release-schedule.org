@@ -8,13 +8,11 @@ The next few releases will be according to the following table:
 
 | Release | Date             |
 |---------+------------------|
-|    3.15 | August 31 2020   |
-|    3.16 | November 30 2020 |
-|    3.17 | March 8 2021     |
-|    3.18 | June 7 2021      |
-|    3.19 | September 6 2021 |
 |    3.20 | December 6 2021  |
 |    3.21 | March 7 2022     |
+|    3.22 | June 6 2022      |
+|    3.23 | September 5 2022 |
+|    3.24 | December 5 2022  |
 
 * What will be in the next release?
 
