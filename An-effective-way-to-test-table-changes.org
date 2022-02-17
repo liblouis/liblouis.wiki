@@ -66,6 +66,18 @@ quick and dirty Python script to make a yaml file from a text file and
 its current translation with Liblouis. Other suggestions for this
 problem would be welcome.
 
+** Running the YAML tests automatically on save
+
+You can use the ~entr~ utility to run the YAML tests automatically
+every time you save the YAML file.
+
+#+begin_src shell
+  echo scratch.yaml | entr -c ./tools/lou_checkyaml /_
+#+end_src
+
+Run above command in a shell and it will run the tests every time you
+save the file from your editor.
+
 ** NVDA plug-in to enter Braille
 Like you, I have used the [[https://addons.nvda-project.org/addons/unicodeBrailleInput.en.html][NVDA Unicode Braille input plug-in]] for
 entering Braille in my test files, but lately, I have started using a
