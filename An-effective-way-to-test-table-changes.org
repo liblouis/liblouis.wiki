@@ -4,6 +4,7 @@
   - [[#yaml-tests][YAML Tests]]
   - [[#dictionary-tests][Dictionary Tests]]
   - [[#editing-yaml][Editing YAML]]
+  - [[#running-the-yaml-tests-automatically-on-save][Running the YAML tests automatically on save]]
   - [[#nvda-plug-in-to-enter-braille][NVDA plug-in to enter Braille]]
   - [[#lou_trace-program-for-debugging][~lou_trace~ program for debugging]]
 
