@@ -11,7 +11,7 @@ API:
 
 There is no official standard for the tags yet. The idea is to start using something and adapt if needed. More real use is needed to know the full requirements. Below is a tentative list of possible tags and their meaning. It's the tags that are currently being used in tables. Note that the same tag may appear multiple times in a table (with different values).
 
-- `#+locale` (deprecated): The locale the braille code applies to. Must be a [RFC 5646](https://tools.ietf.org/html/rfc5646) language tag. In short this means:
+- `#+locale` (*deprecated*): The locale the braille code applies to. Must be a [RFC 5646](https://tools.ietf.org/html/rfc5646) language tag. In short this means:
   - two-letter language subtag (ISO 639-1) or three-letter tag ([ISO 639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php), [ISO 639-3](https://en.wiktionary.org/wiki/Appendix:ISO_639-3_codes/Others) or [ISO 639-5](https://en.wikipedia.org/wiki/List_of_ISO_639-5_codes)) if no two-letter tag exists (see [list of tags](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry))
   - zero or more additional subtags separated with '-'
   
