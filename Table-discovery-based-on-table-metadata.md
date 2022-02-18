@@ -9,13 +9,19 @@ API:
 
 ## Standard metadata tags
 
-There is no official standard for the tags yet. The idea is to start using something and adapt if needed. More real use is needed to know the full requirements. Below is a tentative list of possible tags and their meaning. It's the tags that are currently being used in tables.
+There is no official standard for the tags yet. The idea is to start using something and adapt if needed. More real use is needed to know the full requirements. Below is a tentative list of possible tags and their meaning. It's the tags that are currently being used in tables. Note that the same tag may appear multiple times in a table (with different values).
 
-- `#+locale`: The locale the braille code applies to. According to [RFC 5646](https://tools.ietf.org/html/rfc5646). In short this means:
+- `#+locale` (deprecated): The locale the braille code applies to. Must be a [RFC 5646](https://tools.ietf.org/html/rfc5646) language tag. In short this means:
   - two-letter language subtag (ISO 639-1) or three-letter tag ([ISO 639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php), [ISO 639-3](https://en.wiktionary.org/wiki/Appendix:ISO_639-3_codes/Others) or [ISO 639-5](https://en.wikipedia.org/wiki/List_of_ISO_639-5_codes)) if no two-letter tag exists (see [list of tags](http://www.iana.org/assignments/language-subtag-registry/language-subtag-registry))
   - zero or more additional subtags separated with '-'
   
-  A region subtag ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)) should only be added if the braille code is specific to that region and a distinction must be made with other regions. A script subtag refers to the input script (the output script is assumed to be "Brai") and should only be added if the language can be written in different scripts and the table does not support all of them.
+  A region subtag ([ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)) should only be specified if the braille code is specific to that region and a distinction must be made with other regions. A script subtag refers to the input script (the output script is assumed to be "Brai") and should only be specified if the language can be written in different scripts and the table does not support all of them.
+
+  `#+locale` is a shorthand for `#+language` and `#+region`. It is preferred to use those tags instead.
+
+- `#+language`: The primary target language of braille code, the language for which the table is designed. Must be a [RFC 5646](https://tools.ietf.org/html/rfc5646) language tag. A region subtag should only be specified if needed to identify the language itself (which is very unlikely). Use the `#+region` tag to specify the region where the braille code applies.
+
+- `#+region`: The region or community in which the braille code applies. Must be a [RFC 5646](https://tools.ietf.org/html/rfc5646) language tag. This means a mandatory language subtag and an optional region subtag. In other words, the region is expressed as a "language community" rather than a geographical location. If this tag is not specified it is assumed to be equal to `#+language` (primary target language).
 
 - `#+type`: Type of braille code. Possible values are
   - `literary` for regular text
