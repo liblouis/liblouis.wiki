@@ -5,6 +5,7 @@
   - [[#dictionary-tests][Dictionary Tests]]
   - [[#editing-yaml][Editing YAML]]
   - [[#running-the-yaml-tests-automatically-on-save][Running the YAML tests automatically on save]]
+  - [[#running-only-one-specific-test][Running only one specific test]]
   - [[#nvda-plug-in-to-enter-braille][NVDA plug-in to enter Braille]]
   - [[#lou_trace-program-for-debugging][~lou_trace~ program for debugging]]
 
@@ -79,6 +80,16 @@ every time you save the YAML file.
 Run above command in a shell and it will run the tests every time you
 save the file from your editor.
 
+** Running only one specific test
+
+When working on a specific YAML test file you might not want to run
+the entire test suite of Liblouis all the time. With the following
+command you can run just a single test:
+
+#+begin_src shell
+  make check TESTS='braille-specs/de-g2-sbs.yaml'
+#+end_src
+
 ** NVDA plug-in to enter Braille
 Like you, I have used the [[https://addons.nvda-project.org/addons/unicodeBrailleInput.en.html][NVDA Unicode Braille input plug-in]] for
 entering Braille in my test files, but lately, I have started using a
@@ -94,6 +105,3 @@ works like the ~lou_translate~ program, but tells you what rules have
 been applied during the translation or back-translation. Use it
 whenever you think your table is doing something it shouldn't be
 doing.
-                                                                                                                                                                                                                                                                                                                             
-HTH Bue                                                                                                                                                                                                                                                                                                                      
-
