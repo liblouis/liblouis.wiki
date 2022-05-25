@@ -8,7 +8,7 @@ The next few releases will be according to the following table:
 
 | Release | Date             |
 |---------+------------------|
-|    3.22 | June 6 2022      |
+|    3.22 | June 7 2022      |
 |    3.23 | September 5 2022 |
 |    3.24 | December 5 2022  |
 |    3.25 | March 6 2023     |
