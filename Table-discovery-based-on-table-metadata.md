@@ -53,10 +53,8 @@ Note that various other metadata can be thought of, but is not necessarily suite
 - `#-name`: Pretty name/descriptions of braille code/table (endonym)
 - `#-display-name`: Localized names/descriptions of braille code/table (exonym)
 - `#-index-name`: For selecting a table from a list fast and efficiently we need the most important information only without any redundant information. Also It should look nice when sorted. This in contrast to the existing `#-display-name` field which is for describing a table accurately and should sound good.
-- `#-author-name`
-- `#-author-email`
-- `#-maintainer-name`
-- `#-maintainer-email`
+- `#-maintainer`: Current maintainer(s) of the table. This is the person that should be contacted when changes to the table are proposed or when there is a question about the table. The name of the person can be followed by the contact information (email or URL) within angle brackets. Multiple `#-maintainer` fields are allowed.
+- `#-author`: All people that have contributed to the table. Multiple fields are allowed. Contact information may be included within angle brackets.
 - `#-license`
 - `#-copyright`
 - `#-updated`: Date when table was last updated.
