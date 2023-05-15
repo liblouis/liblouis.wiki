@@ -8,10 +8,12 @@ The next few releases will be according to the following table:
 
 | Release | Date             |
 |---------+------------------|
-|    3.24 | December 5 2022  |
-|    3.25 | March 6 2023     |
 |    3.26 | June 5 2023      |
 |    3.27 | September 4 2023 |
+|    3.28 | December 4 2023  |
+|    3.29 | March 4 2024     |
+|    3.30 | June 3 2024      |
+
 
 * What will be in the next release?
 
