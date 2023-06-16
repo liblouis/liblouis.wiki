@@ -1,0 +1,93 @@
+#+COLUMNS: %72ITEM %SCOPE %IMPORTANCE %TAGS
+#+PROPERTY: SCOPE_ALL S M L
+#+PROPERTY: IMPORTANCE_ALL Required NiceToHave Optional
+
+* Introduction
+If we'd ever want to move away from github we'd have to migrate a
+number of services. In order to understand the effort involved, here
+is a list of github services that we currently use.
+
+* Services
+  :PROPERTIES:
+  :ID:       4be1aa74-f31c-436b-9561-b32abb86c441
+  :END:
+** git hosting
+   :PROPERTIES:
+   :SCOPE:    S
+   :IMPORTANCE: Required
+   :END:
+- https://github.com/liblouis/liblouis
+** Issues
+   :PROPERTIES:
+   :SCOPE:    L
+   :IMPORTANCE: Required
+   :END:
+- https://github.com/liblouis/liblouis/issues
+** Pull Requests
+   :PROPERTIES:
+   :SCOPE:    M
+   :IMPORTANCE: Required
+   :END:
+- https://github.com/liblouis/liblouis/pulls
+** Milestones
+   :PROPERTIES:
+   :IMPORTANCE: Required
+   :END:
+- https://github.com/liblouis/liblouis/milestones
+** Releases (asset hosting)
+   :PROPERTIES:
+   :IMPORTANCE: Required
+   :END:
+- https://github.com/liblouis/liblouis/releases
+** Pages (liblouis website)
+   :PROPERTIES:
+   :IMPORTANCE: Required
+   :SCOPE:    S
+   :END:
+- https://github.com/liblouis/liblouis.github.io
+** Actions (CI)
+   :PROPERTIES:
+   :IMPORTANCE: NiceToHave
+   :END:
+- https://github.com/liblouis/liblouis/actions
+** Wiki
+   :PROPERTIES:
+   :IMPORTANCE: Required
+   :SCOPE:    S
+   :END:
+- https://github.com/liblouis/liblouis/wiki
+** Security
+   :PROPERTIES:
+   :IMPORTANCE: NiceToHave
+   :END:
+- private issue submission
+- OSSF Scorecard
+- Code scanning
+** Sponsorship
+   :PROPERTIES:
+   :IMPORTANCE: NiceToHave
+   :END:
+** Command line
+   :PROPERTIES:
+   :IMPORTANCE: NiceToHave
+   :END:
+- for release upload
+- https://hub.github.com/
+
+* Summary
+#+BEGIN: columnview :hlines 1 :id "4be1aa74-f31c-436b-9561-b32abb86c441"
+| ITEM                     | SCOPE | IMPORTANCE | TAGS |
+|--------------------------+-------+------------+------|
+| Services                 |       |            |      |
+| git hosting              | S     | Required   |      |
+| Issues                   | L     | Required   |      |
+| Pull Requests            | M     | Required   |      |
+| Milestones               |       | Required   |      |
+| Releases (asset hosting) |       | Required   |      |
+| Pages (liblouis website) | S     | Required   |      |
+| Actions (CI)             |       | NiceToHave |      |
+| Wiki                     | S     | Required   |      |
+| Security                 |       | NiceToHave |      |
+| Sponsorship              |       | NiceToHave |      |
+| Command line             |       | NiceToHave |      |
+#+END:
