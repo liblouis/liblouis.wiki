@@ -1,6 +1,7 @@
-#+COLUMNS: %72ITEM %SCOPE(Migration Effort) %IMPORTANCE
+#+COLUMNS: %72ITEM %SCOPE(Migration Effort) %IMPORTANCE %SourceHut
 #+PROPERTY: SCOPE_ALL Small Medium Large
 #+PROPERTY: IMPORTANCE_ALL Required NiceToHave Optional
+#+PROPERTY: SourceHut_ALL Yes No NotSure
 
 * Introduction
 If we'd ever want to move away from github we'd have to migrate a
@@ -9,27 +10,28 @@ is a list of github services that we currently use.
 
 * Services
 #+BEGIN: columnview :hlines 1
-| ITEM                         | Migration Effort | IMPORTANCE |
-|------------------------------+------------------+------------|
-| Services                     |                  |            |
-| git hosting                  | Small            | Required   |
-| Issues                       | Large            | Required   |
-| Pull Requests                | Medium           | Required   |
-| Milestones                   |                  | Required   |
-| Releases (asset hosting)     |                  | Required   |
-| Pages (liblouis website)     | Small            | Required   |
-| Actions (CI)                 |                  | NiceToHave |
-| Wiki                         | Small            | Required   |
-| Security                     |                  | NiceToHave |
-| Sponsorship                  |                  | NiceToHave |
-| Org-mode for Readme and wiki |                  | NiceToHave |
-| Command line                 |                  | NiceToHave |
+| ITEM                         | Migration Effort | IMPORTANCE | SourceHut |
+|------------------------------+------------------+------------+-----------|
+| Services                     |                  |            |           |
+| git hosting                  | Small            | Required   | Yes       |
+| Issues                       | Large            | Required   | Yes       |
+| Pull Requests                | Medium           | Required   | NotSure   |
+| Milestones                   |                  | Required   | No        |
+| Releases (asset hosting)     |                  | Required   | No        |
+| Pages (liblouis website)     | Small            | Required   | Yes       |
+| Actions (CI)                 |                  | NiceToHave | Yes       |
+| Wiki                         | Small            | Required   | Yes       |
+| Security                     |                  | NiceToHave | No        |
+| Sponsorship                  |                  | NiceToHave | No        |
+| Org-mode for Readme and wiki |                  | NiceToHave | No        |
+| Command line                 |                  | NiceToHave | NotSure   |
 #+END:
 
 ** git hosting
    :PROPERTIES:
    :SCOPE:    Small
    :IMPORTANCE: Required
+   :SOURCEHUT: Yes
    :END:
 - https://github.com/liblouis/liblouis
 
@@ -37,44 +39,52 @@ is a list of github services that we currently use.
    :PROPERTIES:
    :SCOPE:    Large
    :IMPORTANCE: Required
+   :SOURCEHUT: Yes
    :END:
 - https://github.com/liblouis/liblouis/issues
 ** Pull Requests
    :PROPERTIES:
    :SCOPE:    Medium
    :IMPORTANCE: Required
+   :SOURCEHUT: NotSure
    :END:
 - https://github.com/liblouis/liblouis/pulls
 ** Milestones
    :PROPERTIES:
    :IMPORTANCE: Required
+   :SOURCEHUT: No
    :END:
 - https://github.com/liblouis/liblouis/milestones
 ** Releases (asset hosting)
    :PROPERTIES:
    :IMPORTANCE: Required
+   :SOURCEHUT: No
    :END:
 - https://github.com/liblouis/liblouis/releases
 ** Pages (liblouis website)
    :PROPERTIES:
    :IMPORTANCE: Required
    :SCOPE:    Small
+   :SOURCEHUT: Yes
    :END:
 - https://github.com/liblouis/liblouis.github.io
 ** Actions (CI)
    :PROPERTIES:
    :IMPORTANCE: NiceToHave
+   :SOURCEHUT: Yes
    :END:
 - https://github.com/liblouis/liblouis/actions
 ** Wiki
    :PROPERTIES:
    :IMPORTANCE: Required
    :SCOPE:    Small
+   :SOURCEHUT: Yes
    :END:
 - https://github.com/liblouis/liblouis/wiki
 ** Security
    :PROPERTIES:
    :IMPORTANCE: NiceToHave
+   :SOURCEHUT: No
    :END:
 - private issue submission
 - OSSF Scorecard
@@ -82,14 +92,17 @@ is a list of github services that we currently use.
 ** Sponsorship
    :PROPERTIES:
    :IMPORTANCE: NiceToHave
+   :SOURCEHUT: No
    :END:
 ** Org-mode for Readme and wiki
    :PROPERTIES:
    :IMPORTANCE: NiceToHave
+   :SOURCEHUT: No
    :END:
 ** Command line
    :PROPERTIES:
    :IMPORTANCE: NiceToHave
+   :SOURCEHUT: NotSure
    :END:
 - for release upload
 - https://hub.github.com/
