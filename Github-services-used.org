@@ -23,6 +23,7 @@ is a list of github services that we currently use.
 | Wiki                         | Small            | Required   | Yes       |
 | Security                     |                  | NiceToHave | No        |
 | Sponsorship                  |                  | NiceToHave | No        |
+| Organisation                 |                  | Required   | NotSure   |
 | Org-mode for Readme and wiki |                  | NiceToHave | No        |
 | Command line                 |                  | NiceToHave | NotSure   |
 #+END:
@@ -94,6 +95,12 @@ is a list of github services that we currently use.
    :IMPORTANCE: NiceToHave
    :SOURCEHUT: No
    :END:
+** Organisation
+   :PROPERTIES:
+   :IMPORTANCE: Required
+   :SOURCEHUT: NotSure
+   :END:
+- more than one repo under one organisation
 ** Org-mode for Readme and wiki
    :PROPERTIES:
    :IMPORTANCE: NiceToHave
