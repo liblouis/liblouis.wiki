@@ -1,5 +1,5 @@
-#+COLUMNS: %72ITEM %SCOPE %IMPORTANCE %TAGS
-#+PROPERTY: SCOPE_ALL S M L
+#+COLUMNS: %72ITEM %SCOPE(Effort) %IMPORTANCE
+#+PROPERTY: SCOPE_ALL Small Medium Large
 #+PROPERTY: IMPORTANCE_ALL Required NiceToHave Optional
 
 * Introduction
@@ -8,24 +8,39 @@ number of services. In order to understand the effort involved, here
 is a list of github services that we currently use.
 
 * Services
-  :PROPERTIES:
-  :ID:       4be1aa74-f31c-436b-9561-b32abb86c441
-  :END:
+#+BEGIN: columnview :hlines 1
+| ITEM                     | Effort | IMPORTANCE |
+|--------------------------+--------+------------|
+| Services                 |        |            |
+| git hosting              | Small  | Required   |
+| Issues                   | Large  | Required   |
+| Pull Requests            | Medium | Required   |
+| Milestones               |        | Required   |
+| Releases (asset hosting) |        | Required   |
+| Pages (liblouis website) | Small  | Required   |
+| Actions (CI)             |        | NiceToHave |
+| Wiki                     | Small  | Required   |
+| Security                 |        | NiceToHave |
+| Sponsorship              |        | NiceToHave |
+| Command line             |        | NiceToHave |
+#+END:
+
 ** git hosting
    :PROPERTIES:
-   :SCOPE:    S
+   :SCOPE:    Small
    :IMPORTANCE: Required
    :END:
 - https://github.com/liblouis/liblouis
+
 ** Issues
    :PROPERTIES:
-   :SCOPE:    L
+   :SCOPE:    Large
    :IMPORTANCE: Required
    :END:
 - https://github.com/liblouis/liblouis/issues
 ** Pull Requests
    :PROPERTIES:
-   :SCOPE:    M
+   :SCOPE:    Medium
    :IMPORTANCE: Required
    :END:
 - https://github.com/liblouis/liblouis/pulls
@@ -42,7 +57,7 @@ is a list of github services that we currently use.
 ** Pages (liblouis website)
    :PROPERTIES:
    :IMPORTANCE: Required
-   :SCOPE:    S
+   :SCOPE:    Small
    :END:
 - https://github.com/liblouis/liblouis.github.io
 ** Actions (CI)
@@ -53,7 +68,7 @@ is a list of github services that we currently use.
 ** Wiki
    :PROPERTIES:
    :IMPORTANCE: Required
-   :SCOPE:    S
+   :SCOPE:    Small
    :END:
 - https://github.com/liblouis/liblouis/wiki
 ** Security
@@ -74,20 +89,3 @@ is a list of github services that we currently use.
 - for release upload
 - https://hub.github.com/
 
-* Summary
-#+BEGIN: columnview :hlines 1 :id "4be1aa74-f31c-436b-9561-b32abb86c441"
-| ITEM                     | SCOPE | IMPORTANCE | TAGS |
-|--------------------------+-------+------------+------|
-| Services                 |       |            |      |
-| git hosting              | S     | Required   |      |
-| Issues                   | L     | Required   |      |
-| Pull Requests            | M     | Required   |      |
-| Milestones               |       | Required   |      |
-| Releases (asset hosting) |       | Required   |      |
-| Pages (liblouis website) | S     | Required   |      |
-| Actions (CI)             |       | NiceToHave |      |
-| Wiki                     | S     | Required   |      |
-| Security                 |       | NiceToHave |      |
-| Sponsorship              |       | NiceToHave |      |
-| Command line             |       | NiceToHave |      |
-#+END:
