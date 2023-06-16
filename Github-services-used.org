@@ -1,4 +1,4 @@
-#+COLUMNS: %72ITEM %SCOPE(Effort) %IMPORTANCE
+#+COLUMNS: %72ITEM %SCOPE(Migration Effort) %IMPORTANCE
 #+PROPERTY: SCOPE_ALL Small Medium Large
 #+PROPERTY: IMPORTANCE_ALL Required NiceToHave Optional
 
@@ -9,20 +9,20 @@ is a list of github services that we currently use.
 
 * Services
 #+BEGIN: columnview :hlines 1
-| ITEM                     | Effort | IMPORTANCE |
-|--------------------------+--------+------------|
-| Services                 |        |            |
-| git hosting              | Small  | Required   |
-| Issues                   | Large  | Required   |
-| Pull Requests            | Medium | Required   |
-| Milestones               |        | Required   |
-| Releases (asset hosting) |        | Required   |
-| Pages (liblouis website) | Small  | Required   |
-| Actions (CI)             |        | NiceToHave |
-| Wiki                     | Small  | Required   |
-| Security                 |        | NiceToHave |
-| Sponsorship              |        | NiceToHave |
-| Command line             |        | NiceToHave |
+| ITEM                     | Migration Effort | IMPORTANCE |
+|--------------------------+------------------+------------|
+| Services                 |                  |            |
+| git hosting              | Small            | Required   |
+| Issues                   | Large            | Required   |
+| Pull Requests            | Medium           | Required   |
+| Milestones               |                  | Required   |
+| Releases (asset hosting) |                  | Required   |
+| Pages (liblouis website) | Small            | Required   |
+| Actions (CI)             |                  | NiceToHave |
+| Wiki                     | Small            | Required   |
+| Security                 |                  | NiceToHave |
+| Sponsorship              |                  | NiceToHave |
+| Command line             |                  | NiceToHave |
 #+END:
 
 ** git hosting
