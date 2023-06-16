@@ -109,4 +109,5 @@ is a list of github services that we currently use.
 
 * References
 - [[https://benbusby.com/gh-vs-gl-vs-sh/][Ben Busby: GitHub vs GitLab vs SourceHut]]
+- [[https://timharek.no/blog/switching-to-sourcehut-builds/][Switching to SourceHut Builds]]
 
