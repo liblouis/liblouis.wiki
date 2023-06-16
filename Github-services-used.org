@@ -94,3 +94,6 @@ is a list of github services that we currently use.
 - for release upload
 - https://hub.github.com/
 
+* References
+- [[https://benbusby.com/gh-vs-gl-vs-sh/][Ben Busby: GitHub vs GitLab vs SourceHut]]
+
