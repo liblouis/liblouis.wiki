@@ -4,9 +4,10 @@
 #+PROPERTY: SourceHut_ALL Yes No NotSure
 
 * Introduction
-If we'd ever want to move away from github we'd have to migrate a
+If we'd ever want to move away from GitHub we'd have to migrate a
 number of services. In order to understand the effort involved, here
-is a list of github services that we currently use.
+is a list of GitHub services that we currently use.
+
 * Committer profile
 The work on liblouis can be separated in two areas of expertise:
 
