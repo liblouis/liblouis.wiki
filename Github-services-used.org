@@ -7,6 +7,27 @@
 If we'd ever want to move away from github we'd have to migrate a
 number of services. In order to understand the effort involved, here
 is a list of github services that we currently use.
+* Committer profile
+The work on liblouis can be separated in two areas of expertise:
+
+- braille tables :: the braille tables define the braille for a
+  certain language and locale
+- interpreter :: the interpreter uses above tables to translate some
+  text into braille or some braille into text
+
+This separation is also reflected in the types of committers that work
+on liblouis:
+
+- Committers for the braille tables :: these re typically drive-by
+  committers that want their table included. They are usually blind,
+  mostly non-developers and windows users. They are not super-savvy
+  when it comes to development (how to use git, how to submit a PR,
+  etc) and often need some hand-holding.
+
+- Committers working on the interpreter :: As the interpreter is
+  mostly feature complete there is not that much work involved, mostly
+  security related fixes. Mostly Bert and Christian work in this area.
+
 
 * Services
 #+BEGIN: columnview :hlines 1
