@@ -1,7 +1,8 @@
-#+COLUMNS: %72ITEM %SCOPE(Migration Effort) %IMPORTANCE %SourceHut
+#+COLUMNS: %72ITEM %SCOPE(Migration Effort) %IMPORTANCE %SourceHut %GitLab
 #+PROPERTY: SCOPE_ALL Small Medium Large
 #+PROPERTY: IMPORTANCE_ALL Required NiceToHave Optional
 #+PROPERTY: SourceHut_ALL Yes No NotSure
+#+PROPERTY: GitLab_ALL Yes No NotSure
 
 * Introduction
 If we'd ever want to move away from GitHub we'd have to migrate a
@@ -32,22 +33,21 @@ on liblouis:
 
 * Services
 #+BEGIN: columnview :hlines 1
-| ITEM                         | Migration Effort | IMPORTANCE | SourceHut |
-|------------------------------+------------------+------------+-----------|
-| Services                     |                  |            |           |
-| git hosting                  | Small            | Required   | Yes       |
-| Issues                       | Large            | Required   | Yes       |
-| Pull Requests                | Medium           | Required   | NotSure   |
-| Milestones                   |                  | Required   | No        |
-| Releases (asset hosting)     |                  | Required   | No        |
-| Pages (liblouis website)     | Small            | Required   | Yes       |
-| Actions (CI)                 |                  | NiceToHave | Yes       |
-| Wiki                         | Small            | Required   | Yes       |
-| Security                     |                  | NiceToHave | No        |
-| Sponsorship                  |                  | NiceToHave | No        |
-| Organisation                 |                  | Required   | NotSure   |
-| Org-mode for Readme and wiki |                  | NiceToHave | No        |
-| Command line                 |                  | NiceToHave | NotSure   |
+| ITEM                         | Migration Effort | IMPORTANCE | SourceHut | GitLab |
+|------------------------------+------------------+------------+-----------+--------|
+| git hosting                  | Small            | Required   | Yes       |        |
+| Issues                       | Large            | Required   | Yes       |        |
+| Pull Requests                | Medium           | Required   | NotSure   |        |
+| Milestones                   |                  | Required   | No        |        |
+| Releases (asset hosting)     |                  | Required   | No        |        |
+| Pages (liblouis website)     | Small            | Required   | Yes       |        |
+| Actions (CI)                 |                  | NiceToHave | Yes       |        |
+| Wiki                         | Small            | Required   | Yes       |        |
+| Security                     |                  | NiceToHave | No        |        |
+| Sponsorship                  |                  | NiceToHave | No        |        |
+| Organisation                 |                  | Required   | NotSure   |        |
+| Org-mode for Readme and wiki |                  | NiceToHave | No        |        |
+| Command line                 |                  | NiceToHave | NotSure   |        |
 #+END:
 
 ** git hosting
