@@ -34,3 +34,4 @@
 | [EasyConverter Express](https://www.yourdolphin.com/en-gb/products/organisation/easyconverter-express) | [Dolphin](https://yourdolphin.com) | File conversion software | |
 | [Advanced Braille Keyboard](https://play.google.com/store/apps/details?id=abk.keyboard) | Nalin Sathyan | Braille input software | [user manual](https://advanced-braille-keyboard.blogspot.com) |
 | [IBus-Braille](https://tracker.debian.org/pkg/ibus-braille) | Nalin Sathyan | Braille input software | [IBus](https://github.com/ibus/ibus/wiki) |
+| [PaigeBraille](https://paigebraille.com/) | | Note taker | |
