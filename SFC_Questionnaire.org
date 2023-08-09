@@ -452,37 +452,6 @@ you feel we should review with your application.
 - The original author of liblouis, John J. Boyer, passed away at the
   beginning of 2023.
 
-* Notes                                                            :noexport:
-Please note that your answers will be shared with Conservancy's Board of
-Directors, its Evaluation Committee (the membership of which is
-published on Conservancy's website), and with some of Conservancy's
-existing member projects leaders.  We like to get as much input as
-possible from Conservancy's existing project base when evaluating new
-projects for membership.
-
-Please submit the application in pure ASCII format, with paragraph fills
-and line breaks designed for 80 column viewing.  You don't need to
-impress us with formatting; what will actually impress us is if you make
-the information presented in a simple and clear way that is easily read
-and understood when edited with GNU Emacs and emailed around internally
-at Conservancy via standard email forwarding tools.
-
-Before completing your application, please be sure to read our
-application FAQ at: http://sfconservancy.org/members/apply/
-
-Feel free to include any additional information you'd like us to review
-in considering an application, but please try to be brief as possible.
-
-Please note that Conservancy does require that projects consider donating
-a percentage of their funding to the general operating costs of the
-Conservancy.  This is a way to assure we can continue providing a high
-level of service to all Conservancy projects.  We'll discuss this further
-and in detail after the evaluation process.
-
-Please be advised that you may get follow-up clarification questions on
-your application.  Please be prepared to respond to these inquiries
-quickly to assure timely processing of your application.
-
 * Footnotes
 
 [fn:2] https://brltty.app/
