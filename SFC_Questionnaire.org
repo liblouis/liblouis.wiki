@@ -9,7 +9,7 @@
 #+creator: Emacs 27.1 (Org mode 9.6.1)
 #+cite_export:
 
-* Conservancy Application Questions [27/27] [100%]
+* Questions
 ** DONE How does your project advance the cause of software freedom?
 #+begin_comment
 How does your project advance the cause of software freedom? If your
