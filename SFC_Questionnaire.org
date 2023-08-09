@@ -1,0 +1,495 @@
+#+options: toc:nil todo:nil stat:nil author:nil
+#+title: Conservancy Application Questions
+#+date: <2023-04-24 Mo>
+#+author: Christian Egli
+#+email: christian.egli@sbs.ch
+#+language: en
+#+select_tags: export
+#+exclude_tags: noexport
+#+creator: Emacs 27.1 (Org mode 9.6.1)
+#+cite_export:
+
+* Conservancy Application Questions [27/27] [100%]
+** DONE How does your project advance the cause of software freedom?
+#+begin_comment
+How does your project advance the cause of software freedom? If your
+project provides a critical free software alternative to a proprietary
+tool, works to bring new people into the free software movement or
+helps ensure that an important tool remains free software and vendor
+neutral, please tell us.
+#+end_comment
+
+Liblouis is a free software library that translates both text into
+braille and braille into text. It is an important component in many
+open-source screen readers, such as NVDA and Orca. It is also used in
+Android and iOS for braille support, in braille printers, in braille
+note takers and in the DAISY Pipeline, which is a framework for the
+production of accessible content for people with print disabilities. As
+such, liblouis is a crucial component in any braille-reader's computing
+experience.
+
+** DONE Why does your project want to join the Conservancy?
+#+begin_comment
+Why does your project want to join Conservancy? Specifically, what
+benefits do you expect to take advantage of immediately and within a
+few years?
+#+end_comment
+
+We have been operating as individuals for a long time successfully.
+Christian is employed by the Swiss Library for the Blind and Visually
+Impaired (SBS) and works on liblouis as part of his work hours. Bert is
+self-employed and his work on liblouis is partly paid through the DAISY
+Consortium. Therefore, we haven't seen an immediate need for a legal
+umbrella for our activities up to now.
+
+But a few events as of late made us realize that a legal entity would
+be beneficial:
+
+- The original maintainer recently passed away, making it apparent
+  that we need some formal way to pass the baton to the next
+  generation.
+- One of the original sponsors mistakenly let go of our domain
+  (~liblouis.org~). Our attempts to get the domain back were not
+  successful and we were forced to migrate to a new domain
+  (~liblouis.io~). Clearly, it would be better if our assets were held
+  by some legal entity.
+- We assume that the liblouis library is used in many devices and yet
+  we have no way of knowing if they all comply with the license. But
+  even if we were by chance to find out about a license violation, we
+  would not have the legal clout to act on this. We're hoping that the
+  backing of SFC would give us more leverage in that regard.
+- A legal entity and status as a non-profit would make it easier to
+  collect donations and to take part in events such as the Google
+  Summer of Code.
+
+** DONE Conservancy does encourage projects to apply to multiple non-profit homes
+#+begin_comment
+Conservancy does encourage projects to apply to multiple non-profit
+homes to find the best fit.  Does your project have an application
+pending with any other non-profit homes?  What do you see as the pros
+and cons of the various organizations you've applied to?
+#+end_comment
+
+- We have no other applications pending.
+- We are looking for more than just asset holding and accounting. We
+  are also interested in copyleft compliance. That is why we prefer
+  SFC over SPI.
+- Theoretically, we could join the GNU project, which would offer
+  support for copyleft compliance and maybe asset stewardship. We are
+  a fairly GNUish project given the license, build tools and texinfo
+  documentation. However, we are afraid that we'd have to comply with
+  a lot of additional requirements (coding standards, migration of
+  code and website to the GNU infrastructure), which we're presently
+  not able to handle.
+
+** DONE Detailed description of the project.
+#+begin_comment
+Please give a detailed description of the project.
+#+end_comment
+
+Liblouis is an open-source library that provides a braille translator
+(text to braille) and back-translator (braille to text). It consists of
+the library itself, a few associated binaries for testing and debugging,
+and around 200 so-called /tables/, which provide definitions for the
+braille for specific languages. There is no universal braille; it
+usually differs from language to language. It is likely that liblouis
+has the most comprehensive language support of all existing braille
+translators. Limited support for math braille is also included.
+
+Due to its nature as a library, liblouis is embedded in many user-facing
+programs, such as screen readers (NVDA or Orca), braille embossers (from
+ViewPlus or from Index Braille), braille note takers and mobile devices
+(Android and iOS). See also the wiki page for a list of products that
+use liblouis[fn:1].
+
+** DONE What FLOSS License(s) does your project use?
+#+begin_comment
+What FLOSS License(s) does your project use? Please include the
+primary license, and list other licenses for code that is included.
+(e.g., "The project as a whole is GPLv3-or-later, but about a dozen
+files in the directory src/external/ are under the Apache-2.0
+license"). Please be sure to include information on documentation
+licensing as well as software licensing.
+#+end_comment
+
+| Part          | License                           |
+|---------------+-----------------------------------|
+| Library       | LGPLv2.1+                         |
+| Tables        | mostly LGPLv2.1+; a few LGPLv3+   |
+| Tools         | GPLv3+                            |
+| Tests         | mostly GNU All-Permissive License |
+| Documentation | LGPLv3+                           |
+
+** DONE Roadmap
+#+begin_comment
+Please give us your roadmap and plans for future development of the
+project, including both code and community plans.
+#+end_comment
+
+The liblouis project attempts to handle incoming feature requests with
+as much flexibility and speed as possible. We take whatever
+contributions come in and integrate them into the system. We also fix
+the occasional (security) bug. We'd like to improve the math support
+and rewrite the library in Rust, but neither of the maintainers really
+has that much time to spare for these larger projects.
+
+** DONE Main link to the project's primary website.
+#+begin_comment
+Please give us the main link to the projects primary website.
+#+end_comment
+
+- http://liblouis.io/
+
+** DONE URL to a code repository
+- https://github.com/liblouis/liblouis
+
+** DONE Existing Funds
+#+begin_comment
+Have you ever had funds held by the project, or by any individual on
+behalf of the project? How and for what did you spend those funds? Are
+there funds remaining? If so, who is holding them now?
+#+end_comment
+
+- We do not have any funds.
+- We expect some money to come in for our efforts spent in a security
+  audit with OSTIF.
+
+** DONE Ongoing fundraising programs for your project?
+#+begin_comment
+Do you have any ongoing fundraising programs for your project? How do
+they operate, and how much funding is brought in through these
+mechanisms currently? Where do you expect most of your donor base to
+be geographically?
+#+end_comment
+
+- We do not have any ongoing fundraising programs for our project.
+- Bert set up Github sponsoring for himself and earns around 20 to 25
+  Euros a month.
+
+** DONE How do you expect to spend funds
+#+begin_comment
+Going forward, once inside Conservancy, how do you expect to spend funds
+that you raise?  What types of activity do you want to ask Conservancy to
+take on your behalf?  Where geographically do you want those activities
+to take place?
+#+end_comment
+
+- Aside from paying for the domain name, we don't really have any
+  expenses.
+- If we had any money, we could envision paying for:
+  - some of the developer effort
+  - security audits
+  - license compliance efforts
+  - help with a migration to Rust
+
+** DONE Willing to participate in fundraising campaigns
+#+begin_comment
+Is your project able and willing to participate in fundraising
+campaigns with Conservancy on an annual or perhaps more frequent
+basis?
+#+end_comment
+
+- Yes, we'd most likely be willing to participate, but are not sure
+  exactly what the participation entails.
+
+** DONE Does your project owe funds to anyone?
+- No.
+
+** DONE Trademarks
+#+begin_comment
+Who currently holds your projects' trademarks, if any? When was your
+projects' name first used, and who used it?
+#+end_comment
+
+- We do not hold any trademarks.
+- The name /liblouis/ was coined by the original author John Boyer
+  probably around 2002 when the project was started.
+- The domain name registration for ~liblouis.org~ dates back to
+  2010-12-27
+
+** DONE Logo
+#+begin_comment
+Does you project have a logo? If so, who drew it, when did they draw
+it, where is it displayed and what is its license?
+#+end_comment
+
+- We do not have a logo.
+
+** DONE Patents
+#+begin_comment
+Are you aware of anyone in your project, individual or company,
+holding a patent in any jurisdiction that are in any way related to
+your project?
+#+end_comment
+
+No, we are not aware of anyone in our project, individual or company,
+holding a patent related to liblouis.
+
+** DONE Legal trouble
+#+begin_comment
+Has your project ever had legal trouble, been involved in legal
+proceedings or received a letter accusing your project of patent,
+copyright, trademark or other types of infringement?
+#+end_comment
+
+- No.
+
+** DONE History
+#+begin_comment
+Please give a brief history of the project, focusing on how the
+community developed and the general health of the community. Be sure
+to include information on any forks or other disputes that have
+occurred in the community.
+#+end_comment
+
+ViewPlus is a manufacturer of braille embossers. In 2002 they had
+licensed a commercial product to translate text to braille. Since they
+were not happy with the product, they approached John Boyer in 2004 to
+write a braille translation software. John Boyer was a well known
+braille expert and software developer. The initial development was
+based of BTLTTY[fn:2], the Linux driver for refreshable braille
+displays. John Boyer negotiated with Dave Mielke, the author of
+BRLTTY, to be able to license the new project liblouis under the LGPL.
+
+In 2006 ViewPlus engaged John Boyer again to work on what would become
+liblouisxml, a tool to convert xml into formatted braille.
+
+Soon liblouis was picked up by Linux distributions and was integrated
+into open source screen readers such as Orca (by Eitan Isaacson, funded
+by the Mozilla Foundation) and NVDA (by James Teh of NVAccess).
+
+In 2009 Christian Egli at the SBS picked liblouis to replace a legacy
+system to produce braille books. He soon began to contribute to the
+documentation and the build scripts.
+
+In 2010 Bert Frees used liblouis to create a plugin for OpenOffice to
+print documents to a braille embosser and to export documents as braille
+files.
+
+In 2012 Mesar Hameed started to work with table contributors to
+incorporate their languages into liblouis. Thanks to him, liblouis
+gained support for many more languages. He also created a test suite to
+test tables against braille translations that are known to be correct.
+This later evolved into the YAML-based test suite as we have it today.
+
+In 2014 when John Boyer wanted to step down, Christian Egli and Bert
+Frees took over maintenance. They migrated to GitHub and instated a
+time-based release schedule with four releases a year.
+
+In 2015 Mike Gray of American Printing House for the Blind (APH)
+provided a major update to liblouis so that it finally supported UEB,
+the new standard for English braille. This led to the release of
+liblouis 3.0 in 2016.
+
+In 2017 we re-licensed liblouis from LGPLv3 to LGPLv2.1+ on request from
+Amazon.
+
+In 2017 Reiner Dolph used emscripten to transpile liblouis to
+Javascript and managed to create a version of liblouis that runs
+inside the browser.
+
+In 2021 Mike Gray died and in 2023 John Boyer passed away.
+
+Due to a mishap, we lost the domain ~liblouis.org~ in 2023 and had to
+migrate to ~liblouis.io~.
+
+At FOSDEM 2023 Bert and Christian had a meeting and decided that the
+liblouis project deserves a solid legal foundation. That is when they
+started to look for an umbrella organization to ensure the continuity of
+the project.
+
+** DONE Governance
+#+begin_comment
+Please explain how your project is governed. Who makes the decisions
+in the project? How do you resolve disputes, particularly about
+non-code issues?
+#+end_comment
+
+- Bert and Christian are the maintainers and make all the decisions.
+  We sometimes have lengthy discussions but we always find a
+  compromise. We have a long working relationship and resolve issues
+  by consensus. Sometimes we involve the original sponsor in the
+  discussions and ask for his advice.
+
+** DONE Distribution of binaries
+#+begin_comment
+Does your project distribute binary (pre-compiled) software of any type?
+If so, what form does this take are all binaries reproduciblely buildable
+from your public FOSS source code using standard equipment that everyone
+has?  If not, what challenges prevent that from being true?
+#+end_comment
+
+- We distribute Windows binaries.
+- The binaries are built using ~mingw~, running in standard Debian
+  images inside docker containers. Thus anyone should be able to
+  reproduce those.
+
+** DONE Consulting
+#+begin_comment
+Does your project currently offer, or wish to offer any consulting or
+training services (such as deployment, administration or other such
+services of the software for users) to your user base? If so, how do
+you structure (or seek to structure) this work?
+#+end_comment
+
+- We do not offer consulting of any kind.
+
+** DONE SaaS offering
+#+begin_comment
+Is anyone in the project currently offering a Software as a Service
+system based on project? If so, how is that offering governed,
+coordinated and is the software that runs the service made fully
+available to your users?
+#+end_comment
+
+- We do not have a SaaS offering.
+
+** DONE Distros including project
+#+begin_comment
+If your project runs on Linux-based systems, please list all the
+distributions that include your project, and what "repository area"
+the package appears in. If you aren't packaged for any major
+distributions, please tell us why you believe your project hasn't been
+packaged yet.
+#+end_comment
+
+- Debian :: packaged in "main" (https://tracker.debian.org/pkg/liblouis)
+- Ubuntu :: (https://packages.ubuntu.com/search?suite=all&section=all&arch=any&searchon=sourcenames&keywords=liblouis)
+- Fedora :: (https://src.fedoraproject.org/rpms/liblouis)
+- Arch :: (https://aur.archlinux.org/packages/liblouis-git)
+- Guix :: (https://packages.guix.gnu.org/packages/liblouis/)
+
+** DONE Existing affiliations
+#+begin_comment
+Does your project have any existing for-profit or non-profit
+affiliations, funding relationships, or other agreements between the
+project and/or key leaders of your project and other organizations?
+Has the project had such affiliations in the past?  Please list of all
+of them in detail and explain their nature. Even tangential
+affiliations and relationships, or potential affiliations that you
+plan to create should be included.
+#+end_comment
+
+- There is an informal agreement between the SBS (Christian's
+  employer) and Christian that he is allowed to work a few hours per
+  month on liblouis during work hours.
+- There is a formal agreement between SBS and Bert Frees, which pays
+  for a maximum 10 hours of work on liblouis per month.
+- Formerly, ViewPlus was paying for the domain name. Since 2023 SBS
+  holds the domain name and is paying for it.
+- ViewPlus has had several contracts where they paid the original
+  author John Boyer for the creation of liblouis and a companion
+  project liblouisutdml to handle formatting of braille.
+- To our knowledge there are no other affiliations.
+
+** DONE Number of users
+#+begin_comment
+Approximately how many users does your project have, and what items
+lead you to believe your userbase is of a particular size (e.g., post
+counts to your user mailing list)?
+#+end_comment
+
+- Liblouis is a library and does not have a user-facing API. Most real
+  users use liblouis indirectly via a screen reader, or the Android
+  accessibility tools, so it is really hard to come up with an
+  estimate of the user base.
+- There are also indirect users who benefit from braille books that
+  were generated with the help of liblouis.
+- According to the Debian Popularity contest statistics, liblouis has
+  around 3000 regular (Debian) users[fn:3].
+- According to Musée Louis Braille there are six million braille
+  readers around the world[fn:4].
+- If we assume that 5% of them benefit from liblouis in some direct or
+  indirect form, we would have 300 000 users.
+
+** DONE Key developers and major contributors
+#+begin_comment
+Please list the names, email addresses, and affiliations (e.g.,
+employer) of key developers and major contributors.  Include both
+current and past contributors and developers.  Please include date
+ranges of when those developers/contributors were active.
+
+Please make this list as extensive and complete as possible.  You need
+not include every last person who sent one patch, but please include
+at least those who regularly sent patches or were/are regular
+contributors.  If you project has contributors who have been inactive
+for more than five years, you need only to list such inactive
+contributors if they made substantial contributions.
+#+end_comment
+
+- John J. Boyer <john.boyer@abilitiessoft.org> from Abilitiessoft
+  Inc., 2002-2014
+- Christian Egli <christian.egli@sbs.ch>, SBS, 2009-now
+- Bert Frees <bertfrees@gmail.com>, DAISY Consortium (www.daisy.org),
+  2012-now
+- Mesar Hameed <mesar.hameed@gmail.com>, University of Bath, 2012-2016
+- Bue Vester-Andersen <bue@vester-andersen.dk>, LVI Danmark, 2014-now
+- Dave Mielke <dave@mielke.cc>, BRLTTY, 2017-2019
+- Davy Kager <mail@davykager.nl>, Dedicon, 2015-2019
+- Eitan Isaacson <eitan@ascender.com>, Mozilla, 2009
+- James Teh <jamie@jantrid.net>, NV Access, 2009-2017
+- Mike Gray <mgray@aph.org>, American Printing House for the Blind,
+  2015-2019
+- Reiner Dolp <hallo@reinerdolp.com>, Karlsruhe Institute of
+  Technology, 2017
+- see also https://github.com/liblouis/liblouis/blob/master/AUTHORS
+
+** DONE Other pertinent information
+#+begin_comment
+Please include any other pertinent information not given above that
+you feel we should review with your application.
+#+end_comment
+
+- In 2023 due to a mishap the domain ~liblouis.org~ expired and was
+  acquired by a domain squatter. We offered to buy it back but got no
+  response. So we had to migrate to ~liblouis.io~.
+- In 2014 Amazon approached us about changing the license from LGPLv3
+  to LGPLv2.1. They wanted to use liblouis in their Kindle devices. We
+  agreed and contacted all contributors. All library contributors
+  agreed and also the majority of the table contributors. So liblouis
+  is mostly LGPLv2.1. A handful of tables remain LGPLv3 as we could
+  not reach the respective authors (see [fn:5]).
+- The original author of liblouis, John J. Boyer, passed away at the
+  beginning of 2023.
+
+* Notes                                                            :noexport:
+Please note that your answers will be shared with Conservancy's Board of
+Directors, its Evaluation Committee (the membership of which is
+published on Conservancy's website), and with some of Conservancy's
+existing member projects leaders.  We like to get as much input as
+possible from Conservancy's existing project base when evaluating new
+projects for membership.
+
+Please submit the application in pure ASCII format, with paragraph fills
+and line breaks designed for 80 column viewing.  You don't need to
+impress us with formatting; what will actually impress us is if you make
+the information presented in a simple and clear way that is easily read
+and understood when edited with GNU Emacs and emailed around internally
+at Conservancy via standard email forwarding tools.
+
+Before completing your application, please be sure to read our
+application FAQ at: http://sfconservancy.org/members/apply/
+
+Feel free to include any additional information you'd like us to review
+in considering an application, but please try to be brief as possible.
+
+Please note that Conservancy does require that projects consider donating
+a percentage of their funding to the general operating costs of the
+Conservancy.  This is a way to assure we can continue providing a high
+level of service to all Conservancy projects.  We'll discuss this further
+and in detail after the evaluation process.
+
+Please be advised that you may get follow-up clarification questions on
+your application.  Please be prepared to respond to these inquiries
+quickly to assure timely processing of your application.
+
+* Footnotes
+
+[fn:2] https://brltty.app/
+[fn:1] https://github.com/liblouis/liblouis/wiki/Products-that-use-Liblouis
+
+[fn:3] https://qa.debian.org/popcon.php?package=liblouis
+
+[fn:4] https://museelouisbraille.com/en/le-braille-aujourd-hui
+
+[fn:5] https://github.com/liblouis/liblouis/issues/26
