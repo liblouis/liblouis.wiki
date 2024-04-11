@@ -47,6 +47,7 @@ There is no official standard for the tags yet. The idea is to start using somet
 Other ideas are:
 
 - `#+id`: Globally unique identifier (guid) of the Liblouis table (see https://github.com/liblouis/liblouis/issues/285).
+- `#+authority`: The braille authority that maintains the braille code. Closely related to `#+system`.
 
 Note that various other metadata can be thought of, but is not necessarily suited for discovery. For example:
 
