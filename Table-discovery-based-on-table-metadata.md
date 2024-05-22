@@ -35,7 +35,6 @@ There is no official standard for the tags yet. The idea is to start using somet
   Only relevant for type `literary`.
 - `#+grade`: Contraction grade, according to the local meaning, as a number. For example, for English braille `0` means computer braille and `1` means (literary) uncontracted, `1.5` means partially contracted and `2` is fully contracted. But for German braille `0` means (literary) uncontracted, `1` is partially contracted and `2` is fully contracted.
 - `#+dots`: `6` or `8`.
-- ~~`#+hyphenation`: Whether or not the table includes a hyphenation table. `yes` or `no`.~~ (should be removed, see https://github.com/liblouis/liblouis/issues/334)
 - `#+direction`: Whether the table is suited for forward or backward translation or both.
   - `forward`
   - `backward`
@@ -43,11 +42,16 @@ There is no official standard for the tags yet. The idea is to start using somet
 - `#+system`: Identifier of the implemented braille system as a whole (not identifying specific variants like g1/g2; this info should be encoded in other fields). Ideally this identifier should be in some official braille metadata registry. This could possibly be linked to [DAISY standardisation work](https://github.com/daisy/epub-revision-a11y/wiki/Proposed-approach-for-Braille-metadata).
 - `#+variant`: Variant of the braille system, but not related to contraction grade (e.g. currently used in cmn-Hans-CN table to specify that the code does not convey tone information).
 - `#+version`: Publication year of the braille code.
+- `#+unicode-range`: whether the characters used in this table all fall inside the 0-U+FFFF Unicide range (`ucs2`), or whether some characters are in the U+10000-U+10FFFF range (`ucs4`). This metadata field exists because the latter category of tables will not work with versions of Liblouis compiled for 16-bit.
 
 Other ideas are:
 
 - `#+id`: Globally unique identifier (guid) of the Liblouis table (see https://github.com/liblouis/liblouis/issues/285).
 - `#+authority`: The braille authority that maintains the braille code. Closely related to `#+system`.
+
+These are deprecated:
+
+- ~~`#+hyphenation`: Whether or not the table includes a hyphenation table. `yes` or `no`.~~ (see https://github.com/liblouis/liblouis/issues/334)
 
 Note that various other metadata can be thought of, but is not necessarily suited for discovery. For example:
 
