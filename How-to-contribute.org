@@ -4,7 +4,7 @@ So you want to change or enhance something in liblouis? Great, read
 on!
 
 Making tables does not require any programming knowledge. All it takes
-is knowledge of your braille system. You have read [[http://liblouis.org/documentation/liblouis.html][the manual]] and now
+is knowledge of your braille system. You have read [[http://liblouis.io/documentation/liblouis.html][the manual]] and now
 you're starting to understand things. You want to make changes to some
 tables.
 
@@ -44,7 +44,7 @@ if you want UTF8 output to work correctly. Not changing the codepage used will d
 
 You can also set the default codepage that the windows command prompt will use by [[https://stackoverflow.com/questions/7432545/change-codepage-in-cmd-permanently][changing a registry setting]]
 
-However, you should make [[http://liblouis.org/documentation/liblouis.html#Automated-Testing-of-Translation-Tables][tests in the yaml format]] to test the various
+However, you should make [[http://liblouis.io/documentation/liblouis.html#Automated-Testing-of-Translation-Tables][tests in the yaml format]] to test the various
 features of your tables. The yaml tests can test Braille translation,
 both forwards and backwards. You can read about these tests in the
 manual, and it is also a good idea to study the [[https://github.com/liblouis/liblouis/tree/master/tests/braille-specs][existing yaml]] tests.

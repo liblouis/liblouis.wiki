@@ -1,10 +1,10 @@
 ## Documentation about metadata format and search API
 
-Metadata format: http://liblouis.org/documentation/liblouis.html#Table-Metadata
+Metadata format: http://liblouis.io/documentation/liblouis.html#Table-Metadata
 
 API:
-- [`lou_findTable`](http://liblouis.org/documentation/liblouis.html#lou_005ffindTable)
-- [`lou_indexTables`](http://liblouis.org/documentation/liblouis.html#lou_005findexTables)
+- [`lou_findTable`](http://liblouis.io/documentation/liblouis.html#lou_005ffindTable)
+- [`lou_indexTables`](http://liblouis.io/documentation/liblouis.html#lou_005findexTables)
 - `lou_getTableInfo`
 
 ## Standard metadata tags
