@@ -197,6 +197,25 @@ data is there, in whatever form, and it is correct, we are happy.
   before and after you change the table, and confirm it changes from
   failing to passing.
 
+### Checklist for pull requests
+
+To summarize: before you send us your contribution, to save reviewers
+time, make sure these boxes are ticked:
+
+- [ ] I added or updated tests covering all intended functional
+  changes (including bug fixes). If the contribution contains changes
+  that are not covered by tests, at least mention this and explain
+  why.
+
+Strongly recommended:
+
+- [ ] Tests pay special attention to edge cases, interactions between
+  rules, and potential side effects
+- [ ] Where intended behavior is known but not yet fully implemented,
+  tests are marked as such ("expected failures")
+- [ ] I have tested my changes locally
+- [ ] The test suite passes for every commit
+
 ## Table metadata
 
 ### Why metadata is important
