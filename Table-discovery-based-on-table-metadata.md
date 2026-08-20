@@ -47,7 +47,6 @@ There is no official standard for the tags yet. The idea is to start using somet
 Other ideas are:
 
 - `#+id`: Globally unique identifier (guid) of the Liblouis table (see https://github.com/liblouis/liblouis/issues/285).
-- `#+authority`: The braille authority that maintains the braille code. Closely related to `#+system`.
 
 These are deprecated:
 
@@ -60,6 +59,7 @@ Note that various other metadata can be thought of, but is not necessarily suite
 - `#-index-name`: For selecting a table from a list fast and efficiently we need the most important information only without any redundant information. Also It should look nice when sorted. This in contrast to the existing `#-display-name` field which is for describing a table accurately and should sound good.
 - `#-maintainer`: Current maintainer(s) of the table. This is the person that should be contacted when changes to the table are proposed or when there is a question about the table. The name of the person can be followed by the contact information (email or URL) within angle brackets. Multiple `#-maintainer` fields are allowed.
 - `#-author`: All people that have contributed to the table. Multiple fields are allowed. Contact information may be included within angle brackets.
+- `#-authority`: The braille authority that maintains the braille code. Closely related to `#+system`.
 - `#-license`
 - `#-copyright`
 - `#-updated`: Date when table was last updated.
