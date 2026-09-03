@@ -13,6 +13,21 @@ of these things is in fact more important than the implementation itself.
 This guide explain why these things are so important, and how they can
 be achieved practically.
 
+#### Table of contents:
+
+- [Tests](#tests)
+  - [Why tests matter in Liblouis](#why-tests-matter-in-liblouis)
+    - [Tests are useful for contributors](#tests-are-useful-for-contributors)
+    - [Tests are useful for reviewers](#tests-are-useful-for-reviewers)
+    - [Tests are useful for maintainers](#tests-are-useful-for-maintainers)
+  - [The Liblouis test suite](#the-liblouis-test-suite)
+  - [How to add tests for Liblouis](#how-to-add-tests-for-liblouis)
+  - [Checklist for pull requests](#checklist-for-pull-requests)
+- [Table metadata](#table-metadata)
+  - [Why metadata is important](#why-metadata-is-important)
+  - [Liblouis' metadata syntax and standard metadata tags](#liblouis-metadata-syntax-and-standard-metadata-tags)
+
+
 ## Tests
 
 ### Why tests matter in Liblouis
