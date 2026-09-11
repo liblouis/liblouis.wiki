@@ -8,7 +8,10 @@ will be accepted in a timely manner.
 
 A good contribution contains tests for all intended functional
 changes, clear documentation, and accurate metadata. The combination
-of these things is in fact more important than the implementation itself.
+of these things is in fact more important than the implementation
+itself. In addition, the communication around a contribution is
+expected to be to the point and without fluff. We prefer to talk to
+humans, not LLMs.
 
 This guide explain why these things are so important, and how they can
 be achieved practically.
@@ -26,7 +29,7 @@ be achieved practically.
 - [Table metadata](#table-metadata)
   - [Why metadata is important](#why-metadata-is-important)
   - [Liblouis' metadata syntax and standard metadata tags](#liblouis-metadata-syntax-and-standard-metadata-tags)
-
+- [Use of AI in communication](#use-of-ai-in-communication)
 
 ## Tests
 
@@ -268,3 +271,38 @@ The minimal required metadata for a table consists of a `language`
 field and a `type` field, and depending on which other tables exist
 with the same `language` and `type` metadata, any other fields that
 are needed to distinguish the table from those other tables.
+
+## Use of AI in communication
+
+We value human connection, clarity, and our maintainers' limited
+time. While AI tools can help brainstorm or refine ideas, their
+unedited output often leads to unnecessary verbosity, generic
+phrasing, and a high review burden. To maintain a high signal-to-noise
+ratio in our community, we try to follow these rules:
+
+1. **The "Value vs. review time" standard**
+
+   Every comment, issue, and pull request description must provide
+   clear value. AI tools are naturally verbose. Before submitting text
+   coming from an AI, ask yourself: "Can I say this in half the
+   words?". Strip out automated apologies, introductory pleasantries,
+   and concluding summaries. Avoid text that simply states the obvious
+   or repeats what the code already shows. If your submission consists
+   of unedited text generated in seconds by an AI, requiring our
+   maintainers to spend minutes reading through filler and fluff, it
+   will be closed.
+
+2. **Mandatory transparency**
+
+   If any part of your text or code was generated or heavily rephrased
+   by an AI tool, you are expected to communicate this.
+
+3. **Full human responsibility**
+
+   You are 100% accountable for what you post. If an AI hallucinates a
+   fact, references a non-existent feature, or injects incorrect
+   technical reasoning into a discussion, the blame lies with the
+   human contributor who posted it, not the tool. Review and
+   understand every single word before sharing it with the community.
+
+ 
