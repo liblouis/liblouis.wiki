@@ -8,12 +8,11 @@ The next few releases will be according to the following table:
 
 | Release | Date             |
 |---------+------------------|
-|    3.39 | August 31 2026   |
 |    3.40 | November 30 2026 |
 |    3.41 | March 8 2027     |
 |    3.42 | June 7 2027      |
-|    3.43 | September 6      |
-|    3.44 | December 6       |
+|    3.43 | September 6 2027 |
+|    3.44 | December 6 2027  |
 
 * What will be in the next release?
 
